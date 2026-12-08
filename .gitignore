@@ -11,3 +11,4 @@ __pycache__/
 .DS_Store
 corpus/raw/
 runs/*.tmp.json
+# corpus/sources.tsv ไม่ ignore — เป็นแหล่งที่มา ต้องอยู่ใน repo
