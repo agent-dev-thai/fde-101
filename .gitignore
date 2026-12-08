@@ -1,0 +1,11 @@
+.env
+.env.*
+private/
+HANDOFF.md
+progress.md
+docs/learning-path.md
+tutor/brief.txt
+CLAUDE.md
+__pycache__/
+*.pyc
+.DS_Store
