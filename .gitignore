@@ -9,3 +9,5 @@ CLAUDE.md
 __pycache__/
 *.pyc
 .DS_Store
+corpus/raw/
+runs/*.tmp.json

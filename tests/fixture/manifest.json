@@ -1,0 +1,22 @@
+{
+  "docs": [
+    {
+      "id": "acme-th",
+      "ticker": "ACME",
+      "lang": "th",
+      "pages": 3,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "source_url": "https://example.invalid/acme.pdf",
+      "retrieved_at": "2026-12-08"
+    },
+    {
+      "id": "acme-en",
+      "ticker": "ACME",
+      "lang": "en",
+      "pages": 3,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "source_url": "https://example.invalid/acme.pdf",
+      "retrieved_at": "2026-12-08"
+    }
+  ]
+}
