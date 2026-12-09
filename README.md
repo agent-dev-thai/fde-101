@@ -18,6 +18,7 @@ python tools/run.py bot.v2_vector
 - `CHANGELOG.md` — เปลี่ยนอะไร เมื่อไหร่ คะแนนขยับเท่าไหร่
 - `TABLE.md` — ผลทุกเวอร์ชัน สร้างจาก `runs/` ห้ามแก้มือ
 - `READING.md` — ของฟรีที่อ่านตามได้ แยกตามตอน
+- `SETUP.md` — รันบนเครื่องตัวเอง เริ่มที่ `python3 tools/doctor.py`
 
 ## สองทางให้ตามได้
 
