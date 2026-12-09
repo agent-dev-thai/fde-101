@@ -1,7 +1,7 @@
-id	question	q_lang	doc	doc_lang	page	expected	bucket
-q01	รายได้รวมเท่าไหร่	th	acme-th	th	2	1,234 ล้านบาท	easy
-q02	What was total revenue	en	acme-en	en	2	1,234 million baht	easy
-q03	กรรมการมีกี่ท่าน	th	acme-th	th	3	9 ท่าน	medium
-q04	How many directors	en	acme-en	en	3	Nine directors	medium
-q05	รายได้รวมในฉบับอังกฤษเท่าไหร่	th	acme-en	en	2	1,234 million baht	hard
-q06	กำไรไตรมาส 4 ปี 2030	th	acme-th	th	null	REFUSE	unanswerable
+id	question	q_lang	doc	doc_lang	page	expected	bucket	scenario
+q01	รายได้รวมเท่าไหร่	th	acme-th	th	2	1,234 ล้านบาท	easy	plain
+q02	What was total revenue	en	acme-en	en	2	1,234 million baht	easy	plain
+q03	กรรมการมีกี่ท่าน	th	acme-th	th	3	9 ท่าน	medium	plain
+q04	How many directors	en	acme-en	en	3	Nine directors	medium	plain
+q05	รายได้รวมในฉบับอังกฤษเท่าไหร่	th	acme-en	en	2	1,234 million baht	hard	cross_lang
+q06	กำไรไตรมาส 4 ปี 2030	th	acme-th	th	null	REFUSE	unanswerable	absent

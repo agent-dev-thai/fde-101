@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from lib.corpus import Corpus
-from lib.evalset import load, validate
+from lib.evalset import load, sha256, validate
 from lib.score import score, write_run
 from lib.table import build as build_table
 
@@ -44,7 +44,7 @@ m = score(rows, mod.build(c), k=a.k)
 
 runs = Path(a.runs)
 out = runs / f"{a.retriever.split('.')[-1]}.json"
-art = write_run(out, a.retriever, mod.NAME, mod.CONFIG, m)
+art = write_run(out, a.retriever, mod.NAME, mod.CONFIG, m, sha256(a.questions))
 print(f"{mod.NAME}: recall@{a.k} = {art['metrics'][f'recall@{a.k}']} (n={art['metrics']['n']})")
 
 table = build_table(sorted(str(p) for p in runs.glob("*.json")))

@@ -24,7 +24,9 @@ def _recall(rows, retrieve, k):
         hit = any(c.doc == r.doc and c.page == r.page for c in got[:k])
         hits += hit
         per_q.append({"id": r.id, "hit": hit, "q_lang": r.q_lang, "doc_lang": r.doc_lang,
-                      "got": [[c.doc, c.page] for c in got[:k]]})
+                      "scenario": r.scenario, "gold": [r.doc, r.page],
+                      "got": [[c.doc, c.page] for c in got[:k]],
+                      "note": ""})  # กรอกจาก tools/view.py — critique คู่กับ pass/fail
     return (hits / len(rows) if rows else 0.0), per_q
 
 
@@ -46,12 +48,27 @@ def score(rows, retrieve, k=5):
     return out
 
 
-def write_run(path, session, retriever, config, metrics):
+def by_scenario(rows, per_q):
+    """นับ hit/miss แยกตาม scenario — bottom-up ไม่ใช่ metric ลอยๆ"""
+    out = {}
+    for q in per_q:
+        d = out.setdefault(q["scenario"], {"n": 0, "hit": 0})
+        d["n"] += 1
+        d["hit"] += bool(q["hit"])
+    for d in out.values():
+        d["rate"] = round(d["hit"] / d["n"], 4) if d["n"] else 0.0
+    return out
+
+
+def write_run(path, session, retriever, config, metrics, evalset_sha=None):
     """runs/NN-name.json — รูปเดียวกันทุก EP ตาราง EP 08 จึงประกอบเองได้"""
     per_q = metrics.pop("_per_question", [])
+    if per_q:
+        metrics["by_scenario"] = by_scenario(None, per_q)
     art = {
         "run_id": path.stem,
         "session": session,
+        "evalset_sha256": evalset_sha,
         "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "retriever": retriever,
         "config": config,
