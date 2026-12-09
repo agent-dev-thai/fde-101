@@ -1,0 +1,37 @@
+                                                                                                                               81
+
+
+
+
+                                                                                                      Limited
+                                                                                                      Company
+                                                                                                      Public
+                                                                                                      SERVICES
+                                                                                                      MEDICAL
+                                                                                                      DUSIT
+                                                                                                      BANGKOK
+Risk Management Measures                                           trends and enforcement of laws related to medical facilities
+    • Provide training to personnel at all organizational levels   and personal data, such as the Consumer Case Procedure
+to impart knowledge and skills in applying AI technology to        Act B.E. 2551, the Act on the Establishment of and Procedure
+support the Company's work, aiming to increase work                for Consumer Protection Organizations B.E. 2562, the Personal
+efﬁciency and reduce operational costs.                            Data Protection Act B.E. 2562 (PDPA), the Hospital Act B.E.
+    • Exchange knowledge with exemplary organizations              2541, and the Medical Council Regulations B.E. 2565. Due
+using AI technology to facilitate knowledge transfer to            to the nature of operations involving sensitive personal
+personnel, who can then apply this knowledge to their              data and complex treatment processes, the Company
+work for maximum organizational beneﬁt.                            faces risks of litigation or scrutiny from regulatory agencies
+    • Provide training and raise awareness among personnel         if practices are non-compliant, data management is incorrect,
+at all levels regarding the ethics of using AI technology to       or treatment discrepancies affect patient rights.
+ensure its proper use, considering key principles: fairness,
+transparency, accountability, safety, privacy, and societal        Risk Impact
+impact, which will sustainably beneﬁt humanity and society.             • Legal liabilities, such as consumer lawsuits, civil cases,
+    Through risk management regarding personnel by                 or liabilities under other laws.
+building understanding and fostering a correct culture for              • Financial impact from compensation, ﬁnes, or legal
+using Artiﬁcial Intelligence (AI) technology among employees,      expenses.
+the impact of the risk from personnel lacking understanding             • Impact on service user conﬁdence, organizational
+in applying AI technology in work is at an acceptable and          reputation, and business image.
+manageable level.                                                       • Risk to business continuity if services must be halted
+                                                                   or processes revised.
+    2.2.1.6 Litigation Risk                                             • Governance risk from regulatory scrutiny or penalties.
+Nature of Risk                                                          • Impact on personnel's mental well-being and job
+    BDMS operates in the healthcare service industry,              security.
+which is experiencing increasingly strong consumer protection

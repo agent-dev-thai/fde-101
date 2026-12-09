@@ -1,0 +1,40 @@
+98
+
+
+
+
+     Liabilities and Equity (THB mm)                                 Dec 25              Dec 24              %Chg
+
+     Short-term loans                                                 3,500              2,500                 40%
+     Trade & Other payables                                           7,522              8,113                (7%)
+     Accrued expenses                                                 6,333              6,296                  1%
+     Debentures *                                                     3,000              4,999               (40%)
+     Long-term loans *                                                3,000              3,000                  0%
+     Liabilities under lease agreements *                             7,987              7,859                  2%
+     Provision for life long medical care programs                    3,051              2,467                 24%
+     Non-current provision for employee beneﬁts                       5,502              4,986                 10%
+     Other liabilities                                                8,058              7,368                  9%
+     Total liabilities                                               47,952             47,588                  1%
+     Equity attributable to equity holder of the Company            105,894            100,037                  6%
+     Non-controlling interests                                        4,114              3,890                  6%
+     Total equity                                                   110,009            103,927                  6%
+* Including current portion
+
+Total consolidated liabilities as of 31 December 2025 were Baht 47,952 million, slightly increased by 1% from 31 December
+2024 due mainly to an increase in short-term loan from ﬁnancial institutions of Baht 1,000 million, provision for life long
+medical care programs of Baht 584 million and non-current provision for employee beneﬁts of Baht 516 million, netted
+with a decrease in debentures of Baht 2,000 million and trade & other payables of Baht 592 million.
+
+Total consolidated shareholders’ equity as of 31 December 2025 was Baht 110,009 million, increased by 6% from 31
+December 2024.
+
+Liquidity and Capital Management
+     Cash Flow (THB mm)                                                                                     2025
+
+     Net cash from operating activities                                                                      23,355
+     Net cash used in investing activities                                                                 (10,608)
+     Net cash used in ﬁnancing activities                                                                  (13,725)
+     Exchange differences on translation                                                                        (53)
+     Net decrease in cash and cash equivalents                                                              (1,031)
+     Beginning cash and cash equivalents                                                                      7,373
+     Ending cash and cash equivalents                                                                         6,342

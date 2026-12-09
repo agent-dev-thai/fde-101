@@ -1,0 +1,66 @@
+                                                                                                                         77
+
+
+
+
+                                                                                                 Limited
+                                                                                                 Company
+                                                                                                 Public
+                                                                                                 SERVICES
+                                                                                                 MEDICAL
+                                                                                                 DUSIT
+                                                                                                 BANGKOK
+ Cybersecurity Risk from Evolving Cyber Threats
+                                                                Risk Management Measures
+ Nature of Risk                                                      • Establish the BDMS IT Governance Committee to
+     BDMS continuously adopts digital technologies to           oversee information technology security, including treviewing
+ enhance user experience and improve service efﬁciency          and updating cybersecurity management policies in line
+ and operations, e.g., platforms like My B+, Health Up,         with business direction and international standards.
+ Well by Samitivej, and BeDee Application, or the use                • Adopt international principles and standards such as
+                                                                ISO 27001 (Information Security Management System) and
+ of artiﬁcial intelligence and data analytics to enhance
+                                                                ISO 27799 (Security of health information) as frameworks
+ service efﬁciency, such as AI systems for chest
+                                                                for managing cyber risks and data protection.
+ disease screening and integrating medical data with
+                                                                     • Regularly conduct Vulnerability Assessments and
+ comprehensive healthcare service systems. While
+                                                                Penetration Tests to evaluate system readiness.
+ such technological advancements increase service
+                                                                     • Develop a Cyber Incident Response Plan to enable
+ convenience, they also introduce risks from new,
+                                                                timely detection, response, and system recovery in case
+ rapidly evolving, and complex forms of cyber-attacks,
+                                                                of incidents.
+ such as Malware, Ransomware, or Phishing & Spooﬁng.
+                                                                     • Continuously provide training and raise awareness
+ Additionally, reliance on cloud systems and external
+                                                                (e.g., through Security Awareness Tests) on cybersecurity
+ service providers for storing and processing large
+                                                                risks and data protection for employees at all levels, using
+ amounts of data increases the chance of unauthorized
+                                                                activities and simulated scenario courses (Cybersecurity
+ data access without stringent security management.
+                                                                Awareness & Drills) to ensure understanding and skill
+ This risk may directly impact BDMS's information
+                                                                development.
+ technology systems and the continuity of services at
+ network hospitals.
+                                                                 Climate Change Risk Leading to Increased
+                                                                 Frequency and Severity of Natural Disasters
+                                                                 Nature of Risk
+                                                                     Global warming and "Global Boiling" phenomena are
+                                                                 causing climate change to become increasingly severe
+                                                                 and frequent. This includes more intense storms, ﬂash
+                                                                 ﬂoods in low-lying areas (especially Bangkok and high-risk
+                                                                 provinces), prolonged droughts causing water shortages
+                                                                 for operations and services, and rising sea levels
+                                                                 potentially affecting coastal healthcare facilities.
+                                                                 Additionally, haze and air pollution increase health risks
+Risk Impact                                                      for employees, service users, and patients, along with
+    Successful cyber-attacks may disrupt hospital                earthquake risks in some regions, necessitating hospital
+information systems, leading to unauthorized access or           preparedness regarding building structure systems and
+disclosure of service users', patients', and employees' data.    emergency response plans. These physical risks are highly
+This could directly impact user safety and cause ﬁnancial        uncertain and may directly impact BDMS's business
+damage from system recovery, data loss, and compensation.        operations concerning assets, infrastructure, services, and
+                                                                 the safety of service users and employees.

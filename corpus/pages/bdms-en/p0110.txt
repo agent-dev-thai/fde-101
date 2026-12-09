@@ -1,0 +1,35 @@
+108
+
+
+
+
+Comparative Statements of cash ﬂows for 3 years
+
+                                                                       2023        2024        2025
+                                                                        MB          MB          MB
+
+ Cash ﬂows from operating activities
+ Proﬁt before income tax expense                                      18,652.1    20,331.3    20,062.5
+ Adjustments to reconcile proﬁt before income tax expense to
+ net cash provided by (paid from) operating activities:
+   Depreciation and amortisation                                       5,848.0     6,131.7     6,848.2
+   Write-off of assets                                                     31.0        15.2        25.4
+   (Gain) loss from lease agreement amendment                             (3.4)         2.8      (11.4)
+   Loss (reversal) on impairment of assets                                  1.0       (0.8)        65.7
+   Loss on diminution in value and written-off of withholding tax           5.5        10.7         4.4
+   Bad debt and expected credit losses                                   177.3       186.2       186.4
+   Allowance to reduce cost to net realisable value - inventories          30.6        24.4        21.5
+   Amortisation of deferred income - membership                        (260.9)     (253.5)     (268.0)
+   (Gain) loss on fair value measurement of other ﬁnancial assets         (5.2)         4.9         7.3
+   Share of income from investments in associates                        (89.4)      (76.0)      (77.7)
+   Amortisation of debentures issuance fee                                  1.0         0.7         0.5
+   (Gain) loss on disposal of property, premises and equipment            (5.3)      (26.5)        20.9
+   Loss on fair value adjustment of investment properties                  10.1        11.4         3.6
+   (Gain) loss on foreign exchange                                          3.6       (1.1)         1.0
+   Provision for life long medical care programs                         526.1       411.2       683.2
+   Non-current provision for employee beneﬁt expenses                    357.5       404.2       544.9
+   Finance income                                                      (173.5)     (174.8)     (113.4)
+   Dividend income                                                       (43.4)      (61.7)      (66.1)
+   Finance cost                                                          546.6       433.4       356.6
+ Proﬁt from operating activities before changes in operating assets
+   and liabilities                                                    25,609.3    27,373.6    28,295.5

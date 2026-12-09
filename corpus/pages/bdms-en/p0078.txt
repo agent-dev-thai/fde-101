@@ -1,0 +1,42 @@
+76
+
+
+
+
+                                                     Personal Data Protection Risk
+
+                                                     Nature of Risk
+                                                          As a leading healthcare service provider, BDMS collects, uses, and
+                                                     processes a large volume of personal data from service users, patients,
+                                                     employees, partners, and related parties, especially health data
+                                                     considered "sensitive data" under the Personal Data Protection Act B.E.
+                                                     2562 (PDPA). Collecting, using, or disclosing personal data not in
+                                                     compliance with legal requirements may lead to violations of data
+                                                     subjects' privacy rights and cause Data Breach incidents. Additionally,
+                                                     risks may arise from employee errors, unauthorized access, insecure
+                                                     technology systems, or outsourcing data processing to external parties
+                                                     with insufﬁcient data protection standards.
+
+
+
+Risk Impact
+    Collecting, using, or disclosing personal data not in
+compliance with the PDPA, including personal data breach
+incidents, may subject the Company to legal penalties
+(criminal and administrative) and obligations to directly
+compensate data subjects. It may also damage the
+reputation and conﬁdence of service users, patients,
+investors, and the public in BDMS's operational standards.
+
+Risk Management Measures
+     • Announce and enforce a Data Privacy Policy covering         authorities, and report promptly to the Information Security
+all BDMS network units.                                            Management Policy Committee.
+     • Appoint a Data Protection Ofﬁcer (DPO) to continuously          • Regularly and continuously conduct data security
+oversee, supervise, and provide guidance on PDPA                   system testing and employee training to assess preparedness
+compliance.                                                        against data risks, enhance awareness of personal data
+     • Implement data Access Control systems and data              protection, and educate employees at all levels on
+security technologies, such as Encryption and Audit Trail          ethical data usage.
+systems.                                                               • Regularly conduct compliance assessments of the
+     • Develop a Data Breach Response Plan to enable               personal data management system to ensure operations
+real-time detection and tracking of data breach incidents,         align with legal requirements and international standards.
+ensuring preparedness to respond, notify relevant

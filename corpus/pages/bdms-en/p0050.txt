@@ -1,0 +1,43 @@
+48
+
+
+
+     ARTIS Pheno
+     Cutting-edge robotic imaging that provides high resolution and detailed 3D imaging
+     to drive minimally invasive orthopedic surgery with more precision, accuracy, and
+     prevention of potential side effects.
+
+     3-dimension x-ray computer or O-arm Navigation System
+     with the latest series called "O2", introducing Stealth 8 and IntraOperative Neuro
+     Monitoring - IOM which helps monitor the brain and spinal cord during surgery.
+     This technology promotes more safety during spinal cord surgery while giving
+     clearer pictures, coupled with more accurate and efﬁcient data processing to
+     minimize the risk of injury to the nervous and spinal cord systems as well as
+     increase safety levels during spinal cord surgery.
+
+     Hybrid OR
+     An innovation of an operation room that combines imaging systems; for example,
+     CT scan and MRI with the navigation system and other surgical equipment within
+     the same operation room.
+
+     Biplane Interventional Suite
+     An operation room for cardiovascular disease with the installation of an angiogram
+     which enables 3D imaging of nervous and vascular systems, including other operation
+     tracing tools of the nervous system during surgery.
+
+     3-Tesla MRI scan
+     A non-invasive tool that uses strong magnetic ﬁelds at 3.0 Tesla provides excellent
+     image quality and superb diagnostic capabilities to see more detailed organs,
+     including tissues, bones, and body structure.
+
+     Robot-assisted gait training (RAGT)
+     A physical therapy assisted by a robot to improve mobility of patients suffering
+     from stroke or other neurological disorders.
+
+     The robotic-assisted knee replacement system
+     (Velys Robotic-Assisted Solutions: VRAS)
+     utilizes advanced technology to assist orthopedic surgeons in performing knee
+     replacement surgeries. It ensures safety without exposing patients to radiation
+     from CT scans through CT-Free Technology. This enhances surgical precision,
+     minimizes incision size, promotes faster recovery, reduces pain, improves mobility,
+     and, most importantly, extends the lifespan of the knee replacement.

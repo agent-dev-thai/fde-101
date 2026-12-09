@@ -1,0 +1,36 @@
+36
+
+
+                                                                                            Size           Total    % of
+  No.                Hospital                                Company                       (Beds)          Beds    Holding
+
+ Phyathai Hospital Group
+ 42 Phyathai 1 Hospital                  Phyathai 1 Hospital Co., Ltd.(2)                   174                     98.64
+ 43 Phyathai 2 Hospital                  The Phya Thai II Hospital Co., Ltd..(2)            262                     97.83
+ 44 Phyathai 3 Hospital                  PhyaThai 3 Hospital Co., Ltd.(2)                   230                     97.60
+ 45 Phyathai Sriracha Hospital           Phyathai Sriracha Hospital PCL.(2)                 295                     78.11
+ 46 Phyathai Sriracha 2 Hospital         Phyathai Sriracha Hospital PCL.(2)                 113                     78.11
+ 47 Phyathai Bowin Hospital              Phyathai Sriracha Hospital PCL.(2)                 220                     78.11
+ 48 Phyathai Hospital Nawamin            Phyathai Nawamin Hospital PCL.                     140                     99.76
+ 49 Phyathai Hospital Phaholyothin       Paolo Medic Co., Ltd.                              220        1,654       100.00
+ Paolo Hospital Group
+ 50 Paolo Hospital Rangsit               Paolo Medic Co., Ltd.                              128                    100.00
+ 51 Paolo Hospital Kaset                 Paolo Medic Co., Ltd.                              162                    100.00
+ 52 Paolo Hospital Samutprakarn          Paolo Hospital SamutPrakran Co., Ltd.              200                     93.65
+ 53 Paolo Hospital Chokchai 4            Paolo Hospital Chokchai 4 Co., Ltd.                169                     85.71
+ 54 Paolo Hospital Chokchai 4 Building 3 Paolo Hospital Chokchai 4 Co., Ltd.                 29                     85.71
+ 55 Paolo Hospital Chokchai 4 Building 5 Paolo Hospital Chokchai 4 Co., Ltd.                 59                     85.71
+ 56 Paolo Hospital Phrapradaeng          Paolo Hospital Phrapradaeng Co., Ltd.               60             807     84.00
+ Community Hospitals
+ 57 Tepakorn Hospital                    Thepakorn Hospital Company Limited(3)              100                     50.03
+ 58 Sri Rayong Hospital                  Bangkok Rayong Hospital Co., Ltd.                  195                    100.00
+ 59 Jomtien Hospital                     Bangkok Pattaya Hospital Co., Ltd.                 232                     97.27
+ 60 Dibuk Hospital                       Bangkok Phuket Hospital Co., Ltd.                   75          602        99.72
+       Total Number of Beds                                                                            9,345
+ Investment in Other Hospitals which BDMS has not managed
+ 1 Aek Udon International Hospital       Udon Pattana (1994) Co., Ltd.(4)                   350                     25.12
+Remark:
+(1) 35.01% held by BDMS and 29.02% held by Royal Bangkok Healthcare Co., Ltd., a 100% subsidiary of BDMS
+(2) Held by Prasit Pattana Pcl., a 98.64% subsidiary of BDMS
+(3) Held by Bangkok Hospital Sanamchan Co., Ltd., a 100% subsidiary of BDMS
+(4) 15.26% held by BDMS and 10.00% held by Phyathai 1 Hospital Co., Ltd.

@@ -1,0 +1,40 @@
+84
+
+
+
+     • For collecting medical fees from contract companies,            Risk Management Measures
+       the Company has a cautious credit policy, conducting                The Company has an interest rate risk hedging policy,
+       credit and ﬁnancial analysis of contract companies              which includes entering into Interest Rate Swap contracts to
+       beforehand, regularly reviewing their payment per-              hedge against interest rate volatility. The Company will
+       formance, and suspending additional credit if out-              consider such actions based on prevailing market conditions.
+       standing amounts exceed set limits. This policy helps
+       the Company reduce collection risks.                              Impact from Foreign Economic Conditions
+                                                                         and Foreign Exchange Rate Volatility
+    In this regard, the Company has a Receivables Management             Nature of Risk
+Committee comprising ﬁnancial and operational executives.                    The Company derives a portion of its revenue from
+The committee considers arising risk management issues,                  serving foreign service recipients traveling to Thailand.
+reviews and deﬁnes preventive measures, and ﬁnds                         Therefore, the economic conditions of the home
+appropriate solutions for both the Company and patients                  countries of these foreign service recipients affect the
+in case of payment problems, to mitigate this risk.                      number of foreigners using the Company's hospital
+                                                                         network services, similar to how domestic economic
+  Interest Rate Volatility Risk                                          factors affect domestic service recipient numbers.
+  Nature of Risk                                                         Consequently, the Company's business, ﬁnancial position,
+      As of December 31, 2025, the Company's ﬁnancial                    operating results, and opportunities may be impacted
+  liabilities with ﬂoating interest rates constituted 17%                by the economic conditions in the home countries of
+  of total ﬁnancial liabilities.                                         foreign service recipients.
+
+                                                                       Risk Impact
+                                                                             Volatility in foreign exchange rates against the Thai Baht,
+                                                                       which determines the Company's price competitiveness
+                                                                       compared to healthcare service providers in other countries,
+                                                                       is a factor that may impact the Company's revenue. Therefore,
+                                                                       the Company faces risks from foreign exchange rate volatility,
+                                                                       an external factor beyond its control.
+
+                                                                       Risk Management Measures
+Risk Impact                                                                • Maintain an appropriate proportion of domestic and
+    Interest rate volatility may impact the Company's ﬁnancial         foreign service recipients to reduce potential risks.
+costs, directly affecting net proﬁt if there are signiﬁcant                • Structure foreign currency income and expenses
+ﬂoating-rate liabilities and interest rates rise. It may also affect   appropriately (Natural Hedge).
+the economic value of the enterprise.                                      • Use ﬁnancial instruments for hedging, such as Forward
+                                                                       Contracts, Cross Currency Swaps (CCS), Options.

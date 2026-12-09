@@ -1,0 +1,40 @@
+96
+
+
+
+Special Items
+In 2024 and 2025, the Company recorded special items (net of income tax) as follows:
+
+     (THB mm)                                                                              2025                 2024
+
+     1. Impact from ﬂooding in Hat Yai                                                        (75)                -
+     2. Provision for lifelong medical care programs                                         (229)               189
+     3. Provision for employee long service awards                                            (40)                27
+     4. Write off unused assets                                                               (72)                -
+     Total                                                                                  (416)                216
+     Total net of taxes                                                                     (339)                173
+* Insurance partially reimbursed, the rest is expected within 2026
+** Accounting adjustments due to changes in actuarial assumptions, such as the discount rate and gold price
+Other Major Items
+     • Finance expenses decreased to Baht 357 million or decreased by 18% YoY from debentures redemption and declining
+       interest rate.
+     • Corporate income tax was Baht 3,694 million, decreased by 3% YoY due to tax privileges from the Board of Investment
+       (BOI) for the Digital Core Transformation Project aimed at enhancing efﬁciency, as well as energy-saving initiatives and
+       other investment promotion measures.
+     Proﬁtability Analysis (THB mm)                                     2025                 2024                %Chg
+
+     EBITDA                                                             27,010              26,584                 2%
+     EBITDA margin                                                      23.9%               24.3%
+     EBITDA*                                                            27,426              26,368                 4%
+     EBITDA margin*                                                     24.2%               24.1%
+     Corporate income tax                                                3,694               3,792                (3%)
+     Net proﬁt                                                          15,848              15,987                (1%)
+     Net proﬁt margin                                                   14.0%               14.6%
+     Net proﬁt*                                                         16,187              15,814                 2%
+     Net proﬁt margin*                                                  14.3%               14.5%
+     EPS (THB)                                                            1.00                1.01                (1%)
+     EPS (THB)*                                                           1.02                1.00                  2%
+     Weighted average number of ordinary shares (mm shares)             15,892              15,892
+* Excluded special items
+Remarks: EBITDA = Total operating income – Total operating expenses (Excluding depreciation and amortization)
+          Proﬁtability margin calculated based on operating income

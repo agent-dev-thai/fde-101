@@ -1,0 +1,49 @@
+40
+
+
+
+
+1. Cardiac Center                  2. Special Cardiac Center        3. Cardiothoracic Surgery Center 8. Cardiac Ward
+   - Cardiology Clinic                - Arrhythmia and AF Clinic    4. Cardiothoracic Operating Room 9. Non-invasive Cardiology
+   - Cardiac Intervention Clinic      - Anticoagulant Clinic        5. Cardiac Care Unit                 Laboratory
+   - Pediatric Cardiology Clinic      - Heart Failure Clinic           (CCU-1 Surgery)               10. Cardiac Rehabilitation
+   - Cardiovascular                   - Preventive Cardiology       6. Cardiac Care Unit                 Clinic
+     Genetic Clinic                     and Lipid Clinic               (CCU-2 Medicine)              11. Cardiac Catheterization
+                                                                    7. Intermediate Cardiac Care         Laboratory
+                                                                       Unit (ICCU)                   12. Cardiac Imaging Laboratory
+
+   With its world-class medical services, coupled with the outstanding experiences in providing treatment of
+cardiovascular disease in the region, Bangkok Heart Hospital is well-equipped with a full range of state-of-the-art
+and high-quality innovations and medical equipment as detailed below:
+
+
+                                              Hybrid Operating Room
+                                              combines a cardiac catheterization lab and cardiac surgery room in a case where
+                                              the patient has some complications owing to cardiac catheterization or when
+                                              the coil is being inserted in the aorta, the surgery can be done instantly without
+                                              moving the patient's bed or room to ensure the utmost accuracy and safety of
+                                              treatment for a patient with heart valve malfunction or the elderly with a high
+                                              risk of complicated cardiac disease.
+
+                                              Multidetector Computed Tomography 256-slice
+                                              with new technology equipped with Dual Energy (spectral) system. This machine
+                                              helps with a more accurate diagnosis of calciﬁed plaque under the intima layer
+                                              in patients with coronary artery disease. Software dual energy helps in the
+                                              subtraction of calcium, enabling clearer visibility of coronary arteries. Besides, this
+                                              machine helps detect the area where myocardial ischemia takes place which
+                                              relates to the coronary artery. This is the state-of-the-art innovation whereby
+                                              MDCT has been employed in CAD diagnosis, allowing for one-time diagnosis.
+
+                                              Cardiac Magnetic Resonance (CMR)
+                                              An innovation in the diagnosis of cardiac and coronary artery diseases without
+                                              an x-ray, enabling the physician to detect any abnormalities of coronary arteries
+                                              and cardiac muscles, including any abnormalities of the structure and heart valve.
+
+                                              Wireless Electrocardiogram Monitoring
+                                              used for continuous heart rhythm recording from 24 hours up to 7 days, and wired
+                                              devices connected to a recorder (Holter Monitoring) for 24-hour monitoring, to
+                                              assess cardiac rhythm during daily activities; evaluate ECG abnormalities in patients
+                                              with palpitations, sensations of skipped heartbeats, and dizziness or syncope;
+                                              and to differentiate whether symptoms are caused by cardiac arrhythmias.
+                                              Convenient, no hospitalization required, and patients can continue normal daily
+                                              activities.

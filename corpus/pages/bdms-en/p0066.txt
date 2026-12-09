@@ -1,0 +1,58 @@
+ 64
+
+
+                                                         More than   90%
+
+   BDMS Inter 100.00                                                  PPCL 98.64                          PT1 98.64
+
+
+   RPH 100.00                                                         PLP 100.00                          PT2 97.83
+
+
+   BML 95.00                                                          PLS 93.65                           PT3 97.60
+
+
+   GLS 100.00                                                         PTN 99.76                           PTS 78.11
+
+
+   BSD 100.00                         Save Drug 100.00                BPM 100.00
+
+
+   BHI 100.00                                                         BDMS Arabia 100.00
+
+
+   BPIB 100.00                                                        BHS 100.00
+
+
+   BDMS Acc 100.00
+
+
+   BTC 100.00
+
+
+   BWC 100.00
+
+
+   BWR 100.00                         ANB 100.00
+
+
+   HPZ 100.00                         N Health Patho 95.00
+
+
+   RBH 100.00                         GHP 47.17
+
+
+                                                         Company Name
+BSR             Bangkok Hospital Surat Co., Ltd.                     Irving           Irving Sheridan SE Co., Ltd.
+BSW             BDMS Silver Co., Ltd.                                KDH              Thonburi Medical Centre PCL.
+BTC             BDMS Training Co., Ltd.                              Lansing          Lansing Business Systems Co., Ltd.
+BTH             Bangkok Trat Hospital Co., Ltd.                      MP               The Medic Pharma Co., Ltd.
+BWC             BDMS Wellness Clinic Co., Ltd.                       N Cambodia       N Health Cambodia Co., Ltd.
+BWR             BDMS Wellness Resort Co., Ltd.                       N Health         National Healthcare Systems Co., Ltd.
+BUD             Bangkok Udon Hospital Co., Ltd.                      N Health Asia    N Health Asia Pte. Ltd.
+DHV             Digital Health Venture Co., Ltd.                     N Myanmar        N Health Myanmar Co., Ltd.
+DPM             Dr. Pharma Health Technology Co., Ltd.               N Health Patho   N Health Pathology Co., Ltd.
+First Health    First Health Food Co., Ltd.                          NNG              N Health Novogene Genomics Co., Ltd.
+GHP             General Hospital Products PCL.                       PLC              Paolo Hospital Chokchai 4 Co., Ltd.
+GLS             Greenline Synergy Co., Ltd.                          PLD              Paolo Hospital Phrapradaeng Co., Ltd.
+HPZ             Health Plaza Co., Ltd.                               PLP              Paolo Medic Co., Ltd.

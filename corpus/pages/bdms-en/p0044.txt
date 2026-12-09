@@ -1,0 +1,46 @@
+42
+
+
+
+     ECMO (Extra Corporal Membrane Oxygenator)
+     and TRANSPORT ECMO
+     are devices that function as an artiﬁcial heart and lung, helping to pump blood
+     in place of the heart and exchange gases in place of the lungs. They work by
+     removing deoxygenated blood from the body to be oxygenated by the ECMO
+     machine, converting it into oxygen-rich blood. These devices are used for critically
+     ill patients who cannot be treated with conventional methods. They also enhance
+     safety during the transport of critically ill patients who previously could not be
+     moved, with the support of a highly specialized team of doctors, nurses, and
+     critical care transport professionals.
+
+     ROTABLATION ATHERECTOMY
+     a procedure to treat coronary artery stenosis using a tiny diamond-tipped drill
+     passed through a catheter. This technique addresses complex coronary artery
+     disease (Complex PCI) by breaking down hardened calcium deposits that block
+     coronary arteries, without the need for surgery.
+
+     INTRAVASCULAR LITHOTRIPSY (IVL)
+     A catheter-based shockwave therapy for breaking down calcium deposits in the
+     coronary arteries. This new technique enhances the effectiveness of treating complex
+     coronary artery stenosis via percutaneous coronary intervention (Complex PCI)
+     without causing injury to surrounding tissues or the vascular endothelium. It
+     increases the success rate of balloon angioplasty or stent implantation in patients
+     with heavily calciﬁed coronary artery lesions.
+
+     TAVI/TAVR
+     (Transcatheter Aortic Valve Implantation/Replacement)
+     a minimally invasive procedure to repair or replace the aortic valve via a catheter
+     without opening the chest. It reduces risks in elderly patients, offering less pain,
+     faster recovery, and fewer complications.
+
+     TRANSCATHETER MITRAL VALVE REPAIR WITH MITRAL
+     VALVE CLIP
+     a catheter-based procedure using the Mitral Clip to repair a leaky mitral valve.
+     It avoids the need for sternotomy, minimizes blood loss, reduces complications,
+     and allows rapid recovery. Patients experience reduced shortness of breath,
+     improved ability to lie ﬂat, better cardiac function, and a return to normal activities.
+
+     CAROTID ENDARTERECTOMY (CEA)
+     a surgical procedure to remove fatty deposits clogging the carotid arteries, which
+     supply blood to the brain. It reduces the risk of stroke in patients with mini-strokes
+     or transient ischemic attacks (TIAs).

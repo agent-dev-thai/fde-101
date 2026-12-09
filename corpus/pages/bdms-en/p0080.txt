@@ -1,0 +1,29 @@
+78
+
+
+
+Risk Impact
+    Severe and unpredictable natural disasters such as          standard, covering governance structure, strategy, risk
+ﬂoods, storms, earthquakes, or droughts may cause damage        management, and climate-related targets and metrics.
+to hospital buildings, utilities, and medical equipment,             • Implement sustainable water management based on
+disrupting normal services and directly affecting patients.     the 3R principle: Reduce (water usage reduction), Reuse/
+It may also increase operational costs from repairs,            Recycle (treating and reusing water in non-patient-related
+restoration, and sourcing alternative resources like water      areas) to reduce drought and water shortage risks.
+or backup power. Particularly, earthquakes may cause                 • Enhance the preparedness of healthcare facilities in
+sudden damage to building structures, electrical systems,       risk areas, such as installing backup drainage systems,
+medical gas systems, and critical medical equipment,            backup power generators, and storing backup medical
+immediately impacting the safety of service recipients,         supplies in safe areas.
+patients, and employees. Such damage may affect Business             • Implement air quality monitoring and establish
+Continuity and long-term user conﬁdence, as well as hinder      guidelines to protect employee health from air pollution,
+the achievement of the organization's environmental and         e.g., providing protective equipment, installing air puriﬁers
+sustainability goals.                                           in key areas, and offering health advisories during critical
+                                                                haze periods.
+Risk Management Measures                                             • Establish emergency alerts for climate-related
+    • Continuously monitor and assess climate                   conditions such as ﬂoods, thunderstorms, and haze, along
+change-related risks, developing response plans and a           with regular disaster response drills to ensure employee
+Business Continuity Plan (BCP) for disasters such as ﬂoods,     preparedness for effective real-event response.
+storms, or droughts, reporting results to the BDMS                   • Conduct assessments of building structure security
+Sustainability Development Committee for effective climate      and critical engineering systems to mitigate earthquake
+governance aligned with the organization's Net Zero strategy.   risks, including developing contingency plans for patient
+    • Develop plans and reports following the international     evacuation and critical medical care in case of tremors
+Task Force on Climate-related Financial Disclosures (TCFD)      affecting service delivery.

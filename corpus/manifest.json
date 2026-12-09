@@ -1,0 +1,40 @@
+{
+  "docs": [
+    {
+      "id": "ptt-th",
+      "ticker": "PTT",
+      "lang": "th",
+      "pages": 233,
+      "sha256": "928985e70f72a82978244c0b288fa3b6b89c369e6981f33f7cc63c056a86c980",
+      "source_url": "https://ptt.listedcompany.com/misc/one-report/ptt-one-report-2025-th.pdf",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "id": "ptt-en",
+      "ticker": "PTT",
+      "lang": "en",
+      "pages": 233,
+      "sha256": "00fa47cf2a320a04228dbbf5bf2ffc4630843b12bc58c30f7b9d034a4b101c05",
+      "source_url": "https://ptt.listedcompany.com/misc/one-report/ptt-one-report-2025-en.pdf",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "id": "bdms-th",
+      "ticker": "BDMS",
+      "lang": "th",
+      "pages": 198,
+      "sha256": "bca77141ac5207d75c712667d8ef5620444f223820279a866e2a1e24d0adcdba",
+      "source_url": "https://bdms.listedcompany.com/misc/one-report/bdms-one-report-2025-th.pdf",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "id": "bdms-en",
+      "ticker": "BDMS",
+      "lang": "en",
+      "pages": 198,
+      "sha256": "abb70a454ef6e58d966b96ae82a1886dd3798417b99eb1f20642a54277b6c03d",
+      "source_url": "https://bdms.listedcompany.com/misc/one-report/bdms-one-report-2025-en.pdf",
+      "retrieved_at": "2026-12-09"
+    }
+  ]
+}
