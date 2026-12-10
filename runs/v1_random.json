@@ -1,0 +1,907 @@
+{
+  "run_id": "v1_random",
+  "session": "bot.v1_random",
+  "evalset_sha256": "33ead13077cd",
+  "date": "2026-12-09",
+  "retriever": "random",
+  "config": {
+    "seed": 1337
+  },
+  "metrics": {
+    "k": 5,
+    "n": 25,
+    "recall@5": 0.0,
+    "by_lang": {
+      "q_lang=th": {
+        "n": 11,
+        "recall@5": 0.0
+      },
+      "q_lang=en": {
+        "n": 14,
+        "recall@5": 0.0
+      },
+      "doc_lang=th": {
+        "n": 8,
+        "recall@5": 0.0
+      },
+      "doc_lang=en": {
+        "n": 17,
+        "recall@5": 0.0
+      }
+    },
+    "by_scenario": {
+      "table": {
+        "n": 14,
+        "hit": 0,
+        "rate": 0.0
+      },
+      "numeric": {
+        "n": 3,
+        "hit": 0,
+        "rate": 0.0
+      },
+      "cross_lang": {
+        "n": 3,
+        "hit": 0,
+        "rate": 0.0
+      },
+      "plain": {
+        "n": 5,
+        "hit": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-en",
+          126
+        ],
+        [
+          "ptt-th",
+          128
+        ],
+        [
+          "ptt-th",
+          88
+        ],
+        [
+          "ptt-th",
+          186
+        ],
+        [
+          "ptt-th",
+          80
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q02",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "ptt-th",
+          104
+        ],
+        [
+          "bdms-en",
+          48
+        ],
+        [
+          "bdms-en",
+          96
+        ],
+        [
+          "bdms-th",
+          119
+        ],
+        [
+          "bdms-en",
+          103
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q03",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "ptt-en",
+          6
+        ],
+        [
+          "ptt-th",
+          107
+        ],
+        [
+          "bdms-en",
+          65
+        ],
+        [
+          "ptt-en",
+          2
+        ],
+        [
+          "ptt-en",
+          179
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q04",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-en",
+          113
+        ],
+        [
+          "bdms-th",
+          180
+        ],
+        [
+          "bdms-th",
+          39
+        ],
+        [
+          "bdms-en",
+          104
+        ],
+        [
+          "ptt-en",
+          164
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q05",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "ptt-en",
+          59
+        ],
+        [
+          "bdms-en",
+          118
+        ],
+        [
+          "ptt-en",
+          175
+        ],
+        [
+          "bdms-th",
+          83
+        ],
+        [
+          "ptt-th",
+          5
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q06",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          67
+        ],
+        [
+          "bdms-en",
+          31
+        ],
+        [
+          "ptt-en",
+          58
+        ],
+        [
+          "ptt-th",
+          155
+        ],
+        [
+          "bdms-en",
+          72
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q07",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "ptt-en",
+          106
+        ],
+        [
+          "bdms-th",
+          69
+        ],
+        [
+          "bdms-th",
+          1
+        ],
+        [
+          "ptt-en",
+          83
+        ],
+        [
+          "ptt-th",
+          46
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q08",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "ptt-en",
+          53
+        ],
+        [
+          "ptt-th",
+          181
+        ],
+        [
+          "bdms-en",
+          147
+        ],
+        [
+          "ptt-th",
+          2
+        ],
+        [
+          "bdms-th",
+          114
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q09",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "numeric",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          90
+        ],
+        [
+          "ptt-th",
+          52
+        ],
+        [
+          "ptt-en",
+          197
+        ],
+        [
+          "bdms-en",
+          108
+        ],
+        [
+          "ptt-th",
+          111
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q10",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "numeric",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-en",
+          157
+        ],
+        [
+          "bdms-en",
+          188
+        ],
+        [
+          "bdms-en",
+          80
+        ],
+        [
+          "ptt-en",
+          34
+        ],
+        [
+          "bdms-th",
+          133
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q11",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "en",
+      "scenario": "cross_lang",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "ptt-en",
+          10
+        ],
+        [
+          "bdms-en",
+          94
+        ],
+        [
+          "bdms-th",
+          172
+        ],
+        [
+          "bdms-th",
+          121
+        ],
+        [
+          "bdms-en",
+          92
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q12",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "numeric",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "ptt-th",
+          138
+        ],
+        [
+          "ptt-en",
+          66
+        ],
+        [
+          "bdms-th",
+          146
+        ],
+        [
+          "ptt-th",
+          192
+        ],
+        [
+          "ptt-th",
+          181
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q13",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          149
+        ],
+        [
+          "bdms-th",
+          93
+        ],
+        [
+          "ptt-th",
+          23
+        ],
+        [
+          "bdms-th",
+          10
+        ],
+        [
+          "ptt-en",
+          60
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q14",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "ptt-en",
+          101
+        ],
+        [
+          "ptt-th",
+          189
+        ],
+        [
+          "bdms-th",
+          121
+        ],
+        [
+          "bdms-en",
+          165
+        ],
+        [
+          "ptt-en",
+          156
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q15",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "bdms-th",
+          149
+        ],
+        [
+          "ptt-en",
+          127
+        ],
+        [
+          "bdms-th",
+          59
+        ],
+        [
+          "ptt-th",
+          16
+        ],
+        [
+          "bdms-en",
+          188
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q16",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "en",
+      "scenario": "cross_lang",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "bdms-en",
+          93
+        ],
+        [
+          "ptt-en",
+          225
+        ],
+        [
+          "bdms-th",
+          184
+        ],
+        [
+          "ptt-th",
+          100
+        ],
+        [
+          "ptt-th",
+          228
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q17",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "ptt-th",
+          215
+        ],
+        [
+          "ptt-th",
+          120
+        ],
+        [
+          "bdms-th",
+          89
+        ],
+        [
+          "ptt-en",
+          174
+        ],
+        [
+          "bdms-th",
+          196
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q18",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "ptt-th",
+          11
+        ],
+        [
+          "bdms-th",
+          92
+        ],
+        [
+          "ptt-en",
+          222
+        ],
+        [
+          "bdms-th",
+          139
+        ],
+        [
+          "bdms-en",
+          83
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q19",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        31
+      ],
+      "got": [
+        [
+          "bdms-en",
+          66
+        ],
+        [
+          "bdms-en",
+          55
+        ],
+        [
+          "bdms-th",
+          161
+        ],
+        [
+          "bdms-en",
+          150
+        ],
+        [
+          "bdms-th",
+          85
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q20",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-th",
+          46
+        ],
+        [
+          "ptt-th",
+          199
+        ],
+        [
+          "ptt-th",
+          131
+        ],
+        [
+          "ptt-en",
+          189
+        ],
+        [
+          "bdms-th",
+          127
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q21",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "plain",
+      "gold": [
+        "bdms-th",
+        28
+      ],
+      "got": [
+        [
+          "ptt-en",
+          23
+        ],
+        [
+          "ptt-th",
+          181
+        ],
+        [
+          "bdms-en",
+          159
+        ],
+        [
+          "bdms-en",
+          138
+        ],
+        [
+          "ptt-en",
+          49
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q22",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-th",
+          182
+        ],
+        [
+          "ptt-en",
+          52
+        ],
+        [
+          "ptt-en",
+          201
+        ],
+        [
+          "ptt-en",
+          33
+        ],
+        [
+          "ptt-en",
+          140
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q23",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-en",
+          51
+        ],
+        [
+          "bdms-en",
+          155
+        ],
+        [
+          "ptt-en",
+          224
+        ],
+        [
+          "bdms-th",
+          121
+        ],
+        [
+          "bdms-th",
+          10
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q24",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-th",
+          142
+        ],
+        [
+          "ptt-th",
+          116
+        ],
+        [
+          "ptt-th",
+          181
+        ],
+        [
+          "ptt-en",
+          140
+        ],
+        [
+          "ptt-en",
+          145
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q25",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "en",
+      "scenario": "cross_lang",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "ptt-en",
+          191
+        ],
+        [
+          "ptt-th",
+          97
+        ],
+        [
+          "ptt-th",
+          28
+        ],
+        [
+          "bdms-th",
+          155
+        ],
+        [
+          "bdms-en",
+          127
+        ]
+      ],
+      "note": ""
+    }
+  ]
+}

@@ -1,1 +1,31 @@
-id	question	q_lang	doc	doc_lang	page	expected	bucket
+id	question	q_lang	doc	doc_lang	page	expected	bucket	scenario
+q01	BDMS มีรายได้รวมปี 2568 เท่าไหร่	th	bdms-th	th	108	113,272.5	easy	table
+q02	What were BDMS total revenues in 2025	en	bdms-en	en	108	113,272.5	easy	table
+q03	รายได้ค่ารักษาพยาบาลของ BDMS ปี 2568	th	bdms-th	th	108	107,513.7	easy	table
+q04	BDMS revenue from hospital operations 2025	en	bdms-en	en	108	107,513.7	easy	table
+q05	กำไรสำหรับปี 2568 ของ BDMS	th	bdms-th	th	108	16,368.3	medium	table
+q06	BDMS profit for the year 2025	en	bdms-en	en	108	16,368.3	medium	table
+q07	ค่าใช้จ่ายในการบริหารของ BDMS ปี 2568	th	bdms-th	th	108	21,783.7	medium	table
+q08	BDMS administrative expenses in 2025	en	bdms-en	en	108	21,783.7	medium	table
+q09	BDMS ต้นทุนทางการเงินปี 2568	th	bdms-th	th	108	(356.6)	hard	numeric
+q10	BDMS finance costs 2025	en	bdms-en	en	108	(356.6)	hard	numeric
+q11	จำนวนหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนักของ BDMS	th	bdms-en	en	108	15,892.0	hard	cross_lang
+q12	BDMS income tax expense 2025	en	bdms-en	en	108	(3,694.2)	medium	numeric
+q13	กำไรก่อนค่าใช้จ่ายภาษีเงินได้ของ BDMS ปี 2568	th	bdms-th	th	108	20,062.5	medium	table
+q14	BDMS กำไรจากการดำเนินงานปี 2568 เท่าไหร่	th	bdms-th	th	108	20,228.0	medium	table
+q15	What was PTT total revenue from gas products in 2025	en	ptt-en	en	30	386,219	medium	table
+q16	รายได้จากผลิตภัณฑ์ก๊าซรวมของ ปตท. ปี 2568	th	ptt-en	en	30	386,219	hard	cross_lang
+q17	PTTEP revenue in 2025 from the PTT revenue structure	en	ptt-en	en	30	34,637	hard	table
+q18	PTT revenue from PTT Oil and Retail Business in 2025	en	ptt-en	en	30	39,632	medium	table
+q19	PTT total revenue from services in 2025	en	ptt-en	en	31	11,987	medium	table
+q20	When was BDMS established	en	bdms-en	en	28	October 30, 1969	easy	plain
+q21	BDMS จดทะเบียนจัดตั้งเมื่อปี พ.ศ. ใด	th	bdms-th	th	28	2512	easy	plain
+q22	How many hospitals does BDMS operate	en	bdms-en	en	28	60 hospitals	easy	plain
+q23	What is BDMS registered capital	en	bdms-en	en	28	1,758.22	medium	plain
+q24	In which year did BDMS list on the Stock Exchange of Thailand	en	bdms-en	en	28	October 2, 1991	medium	plain
+q25	BDMS มีโรงพยาบาลในเครือกี่แห่ง	th	bdms-en	en	28	60 hospitals	hard	cross_lang
+q26	ปตท. มีกำไรสุทธิปี 2570 เท่าไหร่	th	ptt-th	th		REFUSE	unanswerable	absent
+q27	What is BDMS market share in Vietnam	en	bdms-en	en		REFUSE	unanswerable	absent
+q28	เงินเดือนรายเดือนของกรรมการผู้อำนวยการใหญ่ BDMS	th	bdms-th	th		REFUSE	unanswerable	absent
+q29	How many BDMS employees resigned in 2025	en	bdms-en	en		REFUSE	unanswerable	absent
+q30	ราคาหุ้น BDMS วันที่ 9 ธันวาคม 2569	th	bdms-th	th		REFUSE	unanswerable	absent
