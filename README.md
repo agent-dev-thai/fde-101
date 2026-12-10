@@ -32,6 +32,7 @@ python tools/run.py bot.v2_vector
 - `TABLE.md` — ผลทุกเวอร์ชัน สร้างจาก `runs/` ห้ามแก้มือ
 - `READING.md` — ของฟรีที่อ่านตามได้ แยกตามตอน
 - `SETUP.md` — รันบนเครื่องตัวเอง เริ่มที่ `python3 tools/doctor.py`
+- `HANDOFF.md` — ย้ายไปรันบนเครื่องแรงกว่า + ทำไม embed ใช้ local เป็นค่าเริ่มต้น
 
 ## สองทางให้ตามได้
 
