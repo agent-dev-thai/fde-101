@@ -1,0 +1,188 @@
+{
+ "claude-opus-5-5": {
+  "ptt-th": {
+   "pages": 233,
+   "chars": 1373454,
+   "junk_chars": 32183,
+   "tokens": 1634491,
+   "chars_per_token": 0.84,
+   "usd_to_send_once": 6.538
+  },
+  "ptt-en": {
+   "pages": 233,
+   "chars": 1165666,
+   "junk_chars": 3,
+   "tokens": 697384,
+   "chars_per_token": 1.67,
+   "usd_to_send_once": 2.7895
+  },
+  "bdms-th": {
+   "pages": 198,
+   "chars": 369159,
+   "junk_chars": 18370,
+   "tokens": 330035,
+   "chars_per_token": 1.12,
+   "usd_to_send_once": 1.3201
+  },
+  "bdms-en": {
+   "pages": 198,
+   "chars": 369137,
+   "junk_chars": 3,
+   "tokens": 175393,
+   "chars_per_token": 2.1,
+   "usd_to_send_once": 0.7016
+  },
+  "same_report_other_pdf": {
+   "ptt-th": {
+    "doc": "ptt-2025-th",
+    "pages": 464,
+    "chars": 1211813,
+    "junk_chars": 23562,
+    "tokens": 1228477,
+    "chars_per_token": 0.99,
+    "usd_to_send_once": 4.9139
+   },
+   "ptt-en": {
+    "doc": "ptt-2025-en",
+    "pages": 464,
+    "chars": 1027301,
+    "junk_chars": 118,
+    "tokens": 516942,
+    "chars_per_token": 1.99,
+    "usd_to_send_once": 2.0678
+   }
+  },
+  "page_ratio_th_over_en": [
+   0.95,
+   1.17,
+   1.18,
+   1.24,
+   1.27,
+   1.4,
+   1.41,
+   1.47,
+   1.51,
+   1.52,
+   1.63,
+   1.66,
+   1.67,
+   1.8,
+   1.83,
+   1.86,
+   1.86,
+   1.87,
+   1.89,
+   1.93,
+   1.97,
+   1.98,
+   2.17,
+   2.24,
+   2.27,
+   2.37,
+   2.49,
+   2.54,
+   2.6,
+   2.63,
+   2.64,
+   2.69,
+   2.71,
+   2.72,
+   2.83,
+   2.87,
+   2.91
+  ]
+ },
+ "claude-haiku-5-5": {
+  "ptt-th": {
+   "pages": 233,
+   "chars": 1373454,
+   "junk_chars": 32183,
+   "tokens": 1634491,
+   "chars_per_token": 0.84,
+   "usd_to_send_once": 0.1634
+  },
+  "ptt-en": {
+   "pages": 233,
+   "chars": 1165666,
+   "junk_chars": 3,
+   "tokens": 697384,
+   "chars_per_token": 1.67,
+   "usd_to_send_once": 0.0697
+  },
+  "bdms-th": {
+   "pages": 198,
+   "chars": 369159,
+   "junk_chars": 18370,
+   "tokens": 330035,
+   "chars_per_token": 1.12,
+   "usd_to_send_once": 0.033
+  },
+  "bdms-en": {
+   "pages": 198,
+   "chars": 369137,
+   "junk_chars": 3,
+   "tokens": 175393,
+   "chars_per_token": 2.1,
+   "usd_to_send_once": 0.0175
+  },
+  "same_report_other_pdf": {
+   "ptt-th": {
+    "doc": "ptt-2025-th",
+    "pages": 464,
+    "chars": 1211813,
+    "junk_chars": 23562,
+    "tokens": 1228477,
+    "chars_per_token": 0.99,
+    "usd_to_send_once": 0.1228
+   },
+   "ptt-en": {
+    "doc": "ptt-2025-en",
+    "pages": 464,
+    "chars": 1027301,
+    "junk_chars": 118,
+    "tokens": 516942,
+    "chars_per_token": 1.99,
+    "usd_to_send_once": 0.0517
+   }
+  },
+  "page_ratio_th_over_en": [
+   0.95,
+   1.17,
+   1.18,
+   1.24,
+   1.27,
+   1.4,
+   1.41,
+   1.47,
+   1.51,
+   1.52,
+   1.63,
+   1.66,
+   1.67,
+   1.8,
+   1.83,
+   1.86,
+   1.86,
+   1.87,
+   1.89,
+   1.93,
+   1.97,
+   1.98,
+   2.17,
+   2.24,
+   2.27,
+   2.37,
+   2.49,
+   2.54,
+   2.6,
+   2.63,
+   2.64,
+   2.69,
+   2.71,
+   2.72,
+   2.83,
+   2.87,
+   2.91
+  ]
+ }
+}

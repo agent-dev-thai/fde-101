@@ -1,0 +1,546 @@
+{
+ "claude-opus-5-5": {
+  "q01": {
+   "question": "BDMS มีรายได้รวมปี 2568 เท่าไหร่",
+   "expected": "113,272.5",
+   "answer": "ขออภัย ผมไม่มีข้อมูล**รายได้รวมทั้งปี 2568 (2025)** ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) ที่ยืนยันได้ งบการเงินทั้งปีมักประกาศช่วงประมาณกุมภาพันธ์ของปีถัดไป ซึ่งอาจอยู่นอกช่วงข้อมูลที่ผมมี\n\n**ข้อมูลอ้างอิงปีก่อนหน้า (ตัวเลขโดยประมาณ ควรตรวจสอบอีกครั้ง):**\n- ปี 2567 (2024): รายได้จากการดำเนินงานประมาณ 1.06 แสนล้านบาท และกำไรสุทธิประมาณ 1.59 หมื่นล้านบาท\n\n**แหล่งข้อมูลที่ตรวจสอบตัวเลขล่าสุดได้:**\n1. **เว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย (SET)**: www.set.or.th ค้นหาหุ้น \"BDMS\" แล้วดูหัวข้องบการเงินหรือข่าวบริษัท\n2. **ฝ่ายนักลงทุนสัมพันธ์ของ BDMS**: www.bangkokhospital.com หรือเว็บไซต์ IR ของ BDMS ซึ่งมีรายงาน MD&A และเอกสารนำเสนอผลประกอบการ\n3. **ระบบ SETSMART** หรือแอปของโบรกเกอร์หลักทรัพย์\n\nหากคุณต้องการข้อมูลรายไตรมาสหรือการวิเคราะห์แนวโน้มรายได้ แจ้งได้เลยครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 35,
+   "out": 1136
+  },
+  "q02": {
+   "question": "What were BDMS total revenues in 2025",
+   "expected": "113,272.5",
+   "answer": "I don't have reliable figures for **Bangkok Dusit Medical Services' (BDMS) full-year 2025 revenue**. Its 2025 annual results would have been released in early 2026, which may be after my training data ends.\n\nFor context, BDMS reported **total revenues of roughly THB 110–112 billion for 2024**, most of it from hospital operations, with net profit of around THB 16 billion. Please verify these figures against official sources.\n\nYou can find the official 2025 numbers here:\n- **BDMS Investor Relations**: bdms.co.th, under the Investor Relations section\n- **Stock Exchange of Thailand (SET)**: set.or.th, ticker *BDMS*\n- **The annual report (Form 56-1 One Report)** or the Management Discussion & Analysis (MD&A) filed with the SET",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 22,
+   "out": 501
+  },
+  "q03": {
+   "question": "รายได้ค่ารักษาพยาบาลของ BDMS ปี 2568",
+   "expected": "107,513.7",
+   "answer": "# รายได้ค่ารักษาพยาบาลของ BDMS ปี 2568\n\nผมไม่มีตัวเลขงบการเงินทั้งปี 2568 ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) ที่ยืนยันได้ เพราะข้อมูลของผมอาจไม่ครอบคลุมถึงช่วงที่บริษัทประกาศงบ ซึ่งปกติจะประกาศราวเดือนกุมภาพันธ์ของปีถัดไป\n\n## ข้อมูลอ้างอิงที่พอให้ได้ (ตัวเลขโดยประมาณ ควรตรวจสอบอีกครั้ง)\n\n**ปี 2567**\n- รายได้ค่ารักษาพยาบาลประมาณ **1 แสนล้านบาท** เติบโตราว 5% จากปีก่อน\n- รายได้จากการดำเนินงานรวมประมาณ 1.06 แสนล้านบาท\n- กำไรสุทธิประมาณ 1.5 หมื่นล้านบาท\n\n**แนวโน้มช่วงต้นปี 2568**\n- รายได้ยังเติบโต แต่ชะลอลงเมื่อเทียบกับปีก่อน\n- กลุ่มผู้ป่วยไทยได้รับผลจากเศรษฐกิจที่ชะลอตัว\n- กลุ่มผู้ป่วยต่างชาติ (เช่น ตะวันออกกลาง และ CLMV) ยังเป็นแรงขับสำคัญ\n\n## แหล่งข้อมูลที่แนะนำสำหรับตัวเลขที่ถูกต้องล่าสุด\n\n1. **เว็บไซต์ตลาดหลักทรัพย์ฯ (set.or.th)** ค้นหาหุ้น BDMS แล้วดูงบการเงินปี 2568\n2. **ฝ่ายนักลงทุนสัมพันธ์ของ BDMS (bangkokhospital.com/bdms หรือ ir.bdms.co.th)** ดูเอกสาร MD&A (คำอธิบายและบทวิเคราะห์ของฝ่ายจัดการ)\n3. **แบบ 56-1 One Report ปี 2568**\n\nหากต้องการ ผมช่วยอธิบายวิธีอ่านงบการเงินหรือ MD&A ของ BDMS ได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 38,
+   "out": 1492
+  },
+  "q04": {
+   "question": "BDMS revenue from hospital operations 2025",
+   "expected": "107,513.7",
+   "answer": "I don't have reliable figures for **Bangkok Dusit Medical Services (BDMS)'s full-year 2025 revenue from hospital operations**. Full-year results would typically be published around **February 2026**, which may be after my knowledge was last updated, and I can't confirm specific 2025 numbers without risking inaccuracy.\n\n**Context I can offer (approximate, please verify):**\n- BDMS is Thailand's largest private hospital operator, with brands such as Bangkok Hospital, Samitivej, BNH, Phyathai, and Paolo.\n- In 2024, total operating revenue was roughly **THB 105–106 billion**. Hospital operations made up the large majority (about 95%+), with the rest from sales of goods (e.g., A.N.B. Laboratories, Save Drug).\n- During 2025, quarterly results reportedly showed **slower growth than in prior years**. Factors cited included softer international patient volumes (notably from the Middle East and Myanmar), Thai economic weakness, and changes to Thai insurance co-payment rules.\n\n**Where to find the exact 2025 figure:**\n1. **BDMS Investor Relations**: bangkokhospital.com/bdms or the BDMS IR site, which carries the MD&A and financial statements.\n2. **Stock Exchange of Thailand (SET)**: set.or.th, ticker **BDMS**, for the official filings and Form 56-1 One Report.\n3. **Quarterly MD&A documents**, which break out \"Revenue from hospital operations\" separately from total operating revenue.\n\nIf you share the figures from a report, I can help you analyze trends, margins, or growth drivers.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 24,
+   "out": 844
+  },
+  "q05": {
+   "question": "กำไรสำหรับปี 2568 ของ BDMS",
+   "expected": "16,368.3",
+   "answer": "# กำไรของ BDMS ปี 2568\n\nผมไม่มีข้อมูลกำไรเต็มปี 2568 ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) ที่ยืนยันได้ เนื่องจากงบการเงินทั้งปีมักประกาศช่วงประมาณเดือนกุมภาพันธ์ของปีถัดไป ซึ่งอาจเกินช่วงข้อมูลที่ผมมี\n\n**ข้อมูลอ้างอิงปีก่อนหน้า (ตัวเลขโดยประมาณ ควรตรวจสอบกับแหล่งทางการ)**\n- **ปี 2566:** กำไรสุทธิประมาณ 14,200 ล้านบาท\n- **ปี 2567:** กำไรสุทธิประมาณ 15,500 ล้านบาท เพิ่มขึ้นราว 9% จากปีก่อน\n\n**แหล่งตรวจสอบตัวเลขล่าสุดและแม่นยำ**\n1. **เว็บไซต์ SET:** www.set.or.th ค้นหาชื่อหุ้น \"BDMS\" แล้วดูหัวข้องบการเงินหรือข่าวบริษัท\n2. **เว็บไซต์นักลงทุนสัมพันธ์ของ BDMS:** ดูคำอธิบายและการวิเคราะห์ของฝ่ายจัดการ (MD&A) และงบการเงิน\n3. **SETSMART หรือแอปของโบรกเกอร์:** ใช้ดูข้อมูลการเงินย้อนหลัง\n4. **ข่าวการเงิน:** เช่น ข่าวหุ้นธุรกิจ, กรุงเทพธุรกิจ, ประชาชาติธุรกิจ\n\nหากคุณมีตัวเลขงบรายไตรมาสหรือข่าวที่ได้มา ผมช่วยวิเคราะห์หรือเปรียบเทียบให้ได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 30,
+   "out": 1125
+  },
+  "q06": {
+   "question": "BDMS profit for the year 2025",
+   "expected": "16,368.3",
+   "answer": "I don't have reliable figures for **Bangkok Dusit Medical Services (BDMS)**'s full-year 2025 profit. Its annual results are typically released in late February of the following year, which may be after my knowledge cutoff, and I can't verify quarterly 2025 numbers with confidence.\n\n**Most recent full-year figures I have (FY2024):**\n- **Net profit attributable to shareholders:** about **THB 15.3 billion**, a record high and up roughly 6–7% from 2023 (about THB 14.3 billion)\n- **Revenue from operations:** about **THB 112 billion**\n\n**Where to find the official 2025 results:**\n- **SET (Stock Exchange of Thailand):** set.or.th, ticker **BDMS**, which has financial statements and Management Discussion & Analysis (MD&A)\n- **BDMS Investor Relations:** bangkokhospital.com or bdms.co.th, under the investor relations section\n- Financial news outlets such as Bangkok Post, The Nation, Reuters, or Bloomberg\n\nIf you share the figures you find, I can help analyze them, for example by calculating growth rates or comparing them with previous years.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 20,
+   "out": 710
+  },
+  "q07": {
+   "question": "ค่าใช้จ่ายในการบริหารของ BDMS ปี 2568",
+   "expected": "21,783.7",
+   "answer": "ขออภัย ฉันไม่มีตัวเลข **ค่าใช้จ่ายในการบริหารของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) สำหรับปี 2568** ที่ยืนยันได้ เนื่องจากข้อมูลของฉันอาจยังไม่ครอบคลุมงบการเงินปีดังกล่าว และไม่อยากให้ตัวเลขที่คลาดเคลื่อน\n\n**แหล่งข้อมูลที่ตรวจสอบได้:**\n\n1. **ตลาดหลักทรัพย์แห่งประเทศไทย (SET)**: www.set.or.th → ค้นหา \"BDMS\" → งบการเงิน / ข้อมูลบริษัท\n2. **SETSMART** (ถ้ามีบัญชี): ดูงบกำไรขาดทุนย้อนหลังรายไตรมาสและรายปี\n3. **เว็บไซต์นักลงทุนสัมพันธ์ของ BDMS**: ir.bdms.co.th\n   - งบการเงินที่ตรวจสอบแล้ว (ประจำปี)\n   - คำอธิบายและการวิเคราะห์ของฝ่ายจัดการ (MD&A) ซึ่งมักอธิบายสาเหตุที่ค่าใช้จ่ายเพิ่มหรือลด\n   - แบบ 56-1 One Report\n4. **ระบบ SEC / ก.ล.ต.**: market.sec.or.th\n\n**ข้อควรรู้เวลาอ่านงบ:**\n- ในงบกำไรขาดทุนของ BDMS ค่าใช้จ่ายมักแยกเป็น **\"ต้นทุนกิจการโรงพยาบาลและต้นทุนขาย\"** กับ **\"ค่าใช้จ่ายในการขายและบริหาร\"** โปรดสังเกตว่ารายการที่ต้องการอยู่บรรทัดไหน\n- ควรเลือกดูงบ **\"รวม\" (Consolidated)** หากต้องการภาพของทั้งกลุ่ม ไม่ใช่งบเฉพาะกิจการ\n- งบประจำปี 2568 ฉบับตรวจสอบแล้ว มักเผยแพร่ราวปลายเดือนกุมภาพันธ์ 2569 หากยังไม่ออก สามารถดูงบรายไตรมาส (Q1–Q3 ปี 2568) ได้\n\nหากคุณมีตัวเลขหรือไฟล์งบการเงินอยู่แล้ว ส่งมาได้เลย ฉันช่วยวิเคราะห์ได้ เช่น สัดส่วนต่อรายได้ หรือเปรียบเทียบกับปีก่อน",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 38,
+   "out": 1357
+  },
+  "q08": {
+   "question": "BDMS administrative expenses in 2025",
+   "expected": "21,783.7",
+   "answer": "I don't have reliable figures for **Bangkok Dusit Medical Services (BDMS)** administrative expenses for 2025. Full-year results may have been released after my knowledge cutoff, and I'd rather not give you a number I can't verify.\n\n**Where to find the exact figure:**\n\n1. **BDMS Investor Relations website** (bdms.co.th → Investor Relations): quarterly and annual financial statements, plus the *Management Discussion & Analysis (MD&A)*, which explains changes in expenses.\n2. **Stock Exchange of Thailand (SET)** at set.or.th: search ticker **BDMS** for filed financial statements and news releases.\n3. **Form 56-1 One Report** (annual report): published a few months after year-end with detailed expense breakdowns.\n4. **SEC Thailand** at sec.or.th: official filings database.\n\n**What to look for:**\n- In the consolidated statement of comprehensive income, BDMS reports **\"Selling expenses\"** and **\"Administrative expenses\"** as separate line items, below the cost of hospital operations.\n- The MD&A usually discusses SG&A (selling, general & administrative) as a percentage of revenue and the reasons for changes, such as staff costs, new hospital openings, IT and marketing.\n- Check whether you want **consolidated** figures (group) or **company-only** figures. The financial statements show both.\n\nIf you paste the figures or the relevant section of the report here, I can help you analyze them, for example by comparing them year over year, calculating ratios to revenue, or benchmarking against peers like Bumrungrad (BH) or Bangkok Chain Hospital (BCH).\n\nIf by \"BDMS\" you meant a different organization, let me know which one.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 22,
+   "out": 1102
+  },
+  "q09": {
+   "question": "BDMS ต้นทุนทางการเงินปี 2568",
+   "expected": "(356.6)",
+   "answer": "# ต้นทุนทางการเงินของ BDMS ปี 2568\n\nผมไม่มีตัวเลขต้นทุนทางการเงิน (Finance Costs) ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) สำหรับปี 2568 ที่ยืนยันได้ เพราะงบการเงินทั้งปีมักเผยแพร่ราวเดือนกุมภาพันธ์ 2569 ซึ่งอาจอยู่นอกช่วงข้อมูลของผม จึงไม่อยากให้ตัวเลขที่อาจคลาดเคลื่อน\n\n## แหล่งข้อมูลที่ตรวจสอบได้\n\n1. **เว็บไซต์ตลาดหลักทรัพย์ฯ (www.set.or.th)**: ค้นหา \"BDMS\" แล้วดูที่งบการเงิน หรือข่าวแจ้งตลาดฯ\n2. **นักลงทุนสัมพันธ์ของ BDMS (investor.bdms.co.th)**: มีงบการเงิน คำอธิบายและการวิเคราะห์ของฝ่ายจัดการ (MD&A) และเอกสารนำเสนอผลประกอบการ\n3. **แบบ 56-1 One Report ปี 2568**: มีข้อมูลรายละเอียดหนี้สินและดอกเบี้ย\n4. **SEC (www.sec.or.th)**: ระบบ SETSMART หรือ Market Data\n\n## จุดที่ควรดูในงบการเงิน\n\n- **งบกำไรขาดทุน**: บรรทัด \"ต้นทุนทางการเงิน\"\n- **หมายเหตุประกอบงบการเงิน**: แยกเป็นดอกเบี้ยเงินกู้ยืม หุ้นกู้ และดอกเบี้ยตามสัญญาเช่า (TFRS 16)\n- **MD&A**: อธิบายสาเหตุที่ต้นทุนทางการเงินเพิ่มขึ้นหรือลดลง\n\n## ข้อสังเกตทั่วไป\n\nBDMS มีโครงสร้างเงินทุนค่อนข้างแข็งแรงและมีหนี้สินที่มีภาระดอกเบี้ยต่ำเมื่อเทียบกับขนาดธุรกิจ ต้นทุนทางการเงินจึงคิดเป็นสัดส่วนเล็กเมื่อเทียบกับรายได้รวม\n\nหากคุณมีตัวเลขจากงบการเงินแล้ว ผมช่วยวิเคราะห์ต่อได้ เช่น คำนวณอัตราส่วนความสามารถในการชำระดอกเบี้ย (Interest Coverage Ratio) หรือเปรียบเทียบกับปีก่อนหน้า",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 30,
+   "out": 1434
+  },
+  "q10": {
+   "question": "BDMS finance costs 2025",
+   "expected": "(356.6)",
+   "answer": "I don't have reliable figures for **Bangkok Dusit Medical Services (BDMS, SET: BDMS)** finance costs for 2025. Full-year 2025 results would be published around February 2026, which may be after my knowledge cutoff, and I can't confirm exact quarterly numbers.\n\n**Context:**\n- BDMS has historically carried **low leverage** (net debt-to-equity well under 0.5x, at times near zero), so finance costs are small relative to its revenue of over THB 100 billion a year.\n- In recent years, annual finance costs have been in the **low hundreds of millions of baht**. Please verify exact figures rather than relying on my recollection.\n- Finance costs come mainly from interest on debentures, bank loans, and lease liabilities (TFRS 16).\n\n**Where to find the exact 2025 numbers:**\n1. **BDMS Investor Relations**: ir.bdms.co.th (quarterly MD&A and financial statements)\n2. **SET website**: set.or.th → BDMS → financial statements / news\n3. **SEC Thailand**: Form 56-1 One Report (annual report)\n4. **Analyst reports** from Thai brokers (e.g., KGI, Maybank, CGS International, Kasikorn Securities)\n\nIn the statement of comprehensive income, look for the \"Finance costs\" (ต้นทุนทางการเงิน) line.\n\nIf you share the figures or a filing, I can help analyze them, such as interest coverage, year-over-year change, or comparison with peers like BH or BCH.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 19,
+   "out": 842
+  },
+  "q11": {
+   "question": "จำนวนหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนักของ BDMS",
+   "expected": "15,892.0",
+   "answer": "# จำนวนหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนักของ BDMS\n\n**บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน) – BDMS**\n\nจากข้อมูลที่ผมทราบ (อาจไม่เป็นปัจจุบัน):\n\n- **ทุนชำระแล้ว:** ประมาณ 1,589 ล้านบาท\n- **มูลค่าที่ตราไว้ (Par):** 0.10 บาทต่อหุ้น\n- **จำนวนหุ้นสามัญที่ออกและชำระแล้ว:** ประมาณ **15,891.5 ล้านหุ้น** (15,891,544,210 หุ้น)\n\nในช่วงปีที่จำนวนหุ้นไม่เปลี่ยนแปลง เช่น ไม่มีการใช้สิทธิใบสำคัญแสดงสิทธิ ไม่มีการเพิ่มทุน และไม่มีหุ้นซื้อคืน (Treasury Stock) **จำนวนหุ้นถัวเฉลี่ยถ่วงน้ำหนักจะเท่ากับประมาณ 15,891 ล้านหุ้น**\n\n**ตัวอย่างการตรวจสอบ (ปี 2566):**\n- กำไรสุทธิส่วนที่เป็นของบริษัทใหญ่ประมาณ 14,343 ล้านบาท\n- 14,343 ÷ 15,891 ≈ **0.90 บาทต่อหุ้น** ซึ่งสอดคล้องกับ EPS ที่บริษัทรายงาน\n\n## ⚠️ ข้อควรทราบ\n- หากปีใดมีการซื้อหุ้นคืน เพิ่มทุน หรือใช้สิทธิแปลงสภาพ ตัวเลขถัวเฉลี่ยถ่วงน้ำหนักจะต่างจากจำนวนหุ้น ณ สิ้นงวด\n- ควรดูตัวเลขที่แน่นอนจาก **หมายเหตุประกอบงบการเงิน หัวข้อ \"กำไรต่อหุ้น\" (Earnings per Share)** ในงบการเงินของบริษัท\n\n## แหล่งข้อมูลที่แนะนำ\n- เว็บไซต์ตลาดหลักทรัพย์ฯ: www.set.or.th\n- เว็บไซต์นักลงทุนสัมพันธ์ของ BDMS: www.bdms.co.th\n- แบบ 56-1 One Report ของบริษัท\n\nหากต้องการตัวเลขของปีหรือไตรมาสใดเป็นพิเศษ แจ้งได้เลยครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 51,
+   "out": 1401
+  },
+  "q12": {
+   "question": "BDMS income tax expense 2025",
+   "expected": "(3,694.2)",
+   "answer": "I don't have reliable figures for **Bangkok Dusit Medical Services (BDMS, SET: BDMS)** income tax expense for fiscal year 2025. Full-year 2025 results would be published in early 2026, and I can't confirm the numbers. Quarterly 2025 figures may exist, but I can't verify them accurately.\n\n**Where to find it:**\n1. **SET (Stock Exchange of Thailand)**: set.or.th → search \"BDMS\" → Financial statements / News (look for the Q4/FY2025 audited statements and the MD&A).\n2. **BDMS Investor Relations**: bdms.co.th → Investor Relations → Financial Information. The MD&A usually discusses tax expense and effective tax rate.\n3. **SEC Thailand (Form 56-1 One Report)**: the annual report, which has the full notes on income tax.\n4. **Financial data platforms**: Bloomberg, Refinitiv/LSEG, MarketScreener, or Thai broker research (e.g., KGI, Krungsri Securities, Maybank).\n\n**Context for estimating:**\n- Thailand's statutory corporate income tax rate is **20%**.\n- BDMS's effective tax rate has typically been close to that, roughly in the high-teens to ~20% range, depending on BOI privileges, non-deductible items, and foreign subsidiaries.\n- A rough estimate would be about 20% of profit before tax. That is only an approximation, not the reported figure.\n\nIn the financial statements, look for the line **\"Income tax expense\"** (ค่าใช้จ่ายภาษีเงินได้) in the consolidated statement of comprehensive income. The note on income tax breaks it into current and deferred tax.\n\nIf you have the report or a figure you'd like interpreted, such as the effective tax rate or a year-over-year comparison, paste it in and I can help analyze it.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 20,
+   "out": 958
+  },
+  "q13": {
+   "question": "กำไรก่อนค่าใช้จ่ายภาษีเงินได้ของ BDMS ปี 2568",
+   "expected": "20,062.5",
+   "answer": "# กำไรก่อนภาษีเงินได้ของ BDMS ปี 2568\n\nผมไม่มีตัวเลข**กำไรก่อนค่าใช้จ่ายภาษีเงินได้ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) สำหรับปี 2568 ทั้งปี** ที่ยืนยันได้ งบการเงินประจำปี 2568 น่าจะเผยแพร่ราวเดือนกุมภาพันธ์ 2569 ซึ่งอาจอยู่นอกช่วงข้อมูลที่ผมมี ผมจึงไม่อยากให้ตัวเลขที่อาจคลาดเคลื่อน\n\n## แหล่งตรวจสอบตัวเลขที่ถูกต้อง\n\n1. **เว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย (SET)**: www.set.or.th\n   - ค้นหาชื่อย่อ **BDMS** แล้วไปที่ \"ข่าว\" หรือ \"งบการเงิน\"\n2. **เว็บไซต์นักลงทุนสัมพันธ์ของ BDMS**: ir.bdms.co.th\n   - ดูงบการเงินรายไตรมาส/รายปี และคำอธิบายและการวิเคราะห์ของฝ่ายจัดการ (MD&A)\n3. **ในงบกำไรขาดทุน** ให้ดูบรรทัด **\"กำไรก่อนค่าใช้จ่ายภาษีเงินได้\"** (Profit before income tax expense)\n   - งบการเงินรวม: ใช้ดูผลประกอบการของทั้งกลุ่ม\n   - งบเฉพาะกิจการ: ใช้ดูผลของบริษัทแม่เท่านั้น\n\nหากคุณมีงบการเงินหรือข่าวผลประกอบการอยู่แล้ว ส่งมาได้เลยครับ ผมช่วยวิเคราะห์หรือเปรียบเทียบกับปีก่อนหน้าให้ได้",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 49,
+   "out": 1159
+  },
+  "q14": {
+   "question": "BDMS กำไรจากการดำเนินงานปี 2568 เท่าไหร่",
+   "expected": "20,228.0",
+   "answer": "# กำไรจากการดำเนินงานของ BDMS ปี 2568\n\nฉันไม่มีข้อมูลงบการเงินทั้งปี 2568 ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) ที่ยืนยันได้ งบทั้งปีมักประกาศประมาณช่วงกุมภาพันธ์ของปีถัดไป และข้อมูลของฉันอาจไม่ครอบคลุมช่วงนั้น\n\n**ข้อมูลอ้างอิงล่าสุดที่พอทราบ**\n- ปี 2567: กำไรสุทธิส่วนที่เป็นของบริษัทใหญ่ประมาณ **15,700 ล้านบาท** (ตัวเลขโดยประมาณ ควรตรวจสอบอีกครั้ง)\n\n**แหล่งตรวจสอบตัวเลขล่าสุด**\n1. **เว็บไซต์ตลาดหลักทรัพย์ฯ (set.or.th)**: ค้นหา \"BDMS\" แล้วดูหัวข้องบการเงิน หรือคำอธิบายและวิเคราะห์ของฝ่ายจัดการ (MD&A)\n2. **นักลงทุนสัมพันธ์ BDMS (bdms.co.th)**: มีเอกสารนำเสนอผลประกอบการ (Investor Presentation)\n3. **SETSMART** หรือบทวิเคราะห์จากโบรกเกอร์\n\n**ข้อควรระวัง:** \"กำไรจากการดำเนินงาน\" (Operating Profit / EBIT) ไม่เท่ากับ \"กำไรสุทธิ\" (Net Profit) และ BDMS มักรายงาน EBITDA ด้วย ควรดูให้ตรงกับตัวเลขที่ต้องการ\n\nหากคุณมีตัวเลขจากงบการเงินแล้ว ฉันช่วยวิเคราะห์หรือเปรียบเทียบกับปีก่อนได้",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 40,
+   "out": 1130
+  },
+  "q15": {
+   "question": "What was PTT total revenue from gas products in 2025",
+   "expected": "386,219",
+   "answer": "I don't have reliable figures for PTT's full-year 2025 gas business revenue. Full-year results are typically released around February of the following year, which may be after my knowledge cutoff, so I can't give you an accurate number.\n\n**Where to find it:**\n- **PTT Investor Relations** (ptt.listedcompany.com or pttplc.com): the *Management Discussion & Analysis (MD&A)* for Q4/FY2025 breaks down revenue and EBITDA by business unit, including the **Gas Business Unit** (gas supply and marketing, gas separation plants, transmission pipelines, and natural gas for vehicles).\n- **Form 56-1 One Report (Annual Report) 2025**: has detailed segment reporting.\n- **Stock Exchange of Thailand (SET)** website: filings under ticker **PTT**.\n- **Analyst presentations / Opportunity Day slides**: usually give segment revenue and sales volumes (MMSCFD).\n\n**What to look for:** PTT reports the gas business both as a segment within consolidated financial statements and in the MD&A. Revenue figures can differ depending on whether they're before or after eliminating inter-segment transactions, so check which basis you need.\n\nIf you share the figures or the report, I can help you interpret them or compare them with previous years.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 25,
+   "out": 712
+  },
+  "q16": {
+   "question": "รายได้จากผลิตภัณฑ์ก๊าซรวมของ ปตท. ปี 2568",
+   "expected": "386,219",
+   "answer": "# รายได้จากธุรกิจก๊าซธรรมชาติของ ปตท. ปี 2568\n\nผมไม่มีตัวเลขรายได้ทั้งปี 2568 ที่ยืนยันได้ เนื่องจาก ปตท. จะประกาศงบการเงินประจำปีประมาณเดือนกุมภาพันธ์ 2569 ซึ่งอาจอยู่นอกช่วงข้อมูลที่ผมมี ผมจึงไม่ขอระบุตัวเลขเพื่อป้องกันข้อมูลคลาดเคลื่อน\n\n## แหล่งข้อมูลที่แนะนำ\n1. **คำอธิบายและการวิเคราะห์ของฝ่ายจัดการ (MD&A)** ประจำปี 2568 ของ ปตท. ซึ่งแสดงรายได้แยกตามหน่วยธุรกิจ\n   - เว็บไซต์ฝ่ายนักลงทุนสัมพันธ์: **www.pttplc.com** (หัวข้อ Investor Relations)\n2. **ตลาดหลักทรัพย์แห่งประเทศไทย (SET)**: www.set.or.th ค้นหาสัญลักษณ์ **PTT** แล้วดูงบการเงินและข่าวที่บริษัทแจ้ง\n3. **แบบ 56-1 One Report ปี 2568** ซึ่งมีข้อมูลละเอียดที่สุด\n4. **Analyst Presentation** รายไตรมาสและรายปีของ ปตท.\n\n## องค์ประกอบของรายได้ธุรกิจก๊าซ\nในงบของ ปตท. รายได้กลุ่มนี้มักแบ่งเป็น:\n- **ก๊าซธรรมชาติที่จำหน่ายผ่านระบบท่อ** ให้ผู้ผลิตไฟฟ้า (กฟผ. และ IPP/SPP) และลูกค้าอุตสาหกรรม\n- **ผลิตภัณฑ์จากโรงแยกก๊าซ (GSP)** ได้แก่ อีเทน โพรเพน LPG และ NGL\n- **NGV** สำหรับภาคขนส่ง\n- **ธุรกิจ LNG** (นำเข้าและจำหน่าย)\n\nหากคุณมีงบการเงินหรือรายงานอยู่แล้ว ผมช่วยอ่านหรือวิเคราะห์ตัวเลขให้ได้ เช่น เปรียบเทียบกับปีก่อนหน้า หรือแยกปัจจัยที่กระทบรายได้",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 47,
+   "out": 1307
+  },
+  "q17": {
+   "question": "PTTEP revenue in 2025 from the PTT revenue structure",
+   "expected": "34,637",
+   "answer": "# PTTEP Revenue in PTT's 2025 Revenue Structure\n\nI don't have reliable full-year 2025 figures. PTT and PTTEP release their annual results around February 2026, which may be after my knowledge cutoff. I don't want to give you a number I can't verify.\n\n## Where PTTEP appears in PTT's reporting\n\nPTT consolidates PTTEP (about 65% owned) under the **Petroleum Exploration and Production (E&P)** segment. In PTT's revenue structure, this segment:\n\n- Is a **small share of total revenue** (typically under 10%). PTT's consolidated revenue is dominated by oil and trading, petrochemical and refining, and gas.\n- Is a **large share of EBITDA and net profit** because of its high margins. It is often PTT's biggest profit contributor.\n- Is reported **before and after inter-segment eliminations**. Much of PTTEP's gas is sold to PTT's gas business, so its external revenue is smaller than its standalone revenue.\n\n## Context for 2025\n\n- PTTEP's standalone total revenue was roughly **USD 9 billion per year** in 2023–2024.\n- 2025 revenue was likely **somewhat lower than 2024**, mainly because Brent oil prices were lower (about USD 65–75/bbl versus about USD 80 in 2024). Sales volume was targeted at roughly 500,000+ BOE/day.\n\n## Where to find the exact figure\n\n1. **PTT Management Discussion & Analysis (MD&A) for FY2025**: the segment table shows E&P revenue in THB.\n2. **PTT Form 56-1 One Report 2025**: the \"Revenue Structure\" section breaks revenue down by business unit and company.\n3. **PTTEP FY2025 financial statements or MD&A**: standalone revenue in USD and THB.\n4. **SET website** (set.or.th) under the symbols PTT and PTTEP.\n\nIf you paste the revenue structure table here, I can help you interpret it or calculate PTTEP's share.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 31,
+   "out": 1314
+  },
+  "q18": {
+   "question": "PTT revenue from PTT Oil and Retail Business in 2025",
+   "expected": "39,632",
+   "answer": "I don't have confirmed full-year 2025 figures for PTT Oil and Retail Business (OR). Its 2025 annual results would have been published around February 2026, which may be after my knowledge cutoff.\n\n**Context from earlier years (approximate):**\n\n| Year | Revenue from sales & services | Net profit |\n|---|---|---|\n| 2022 | ~THB 875 billion | ~THB 10.0 billion |\n| 2023 | ~THB 790 billion | ~THB 11.1 billion |\n| 2024 | ~THB 720–730 billion | ~THB 7.4 billion |\n\n**2025 trend:** Interim 2025 results showed quarterly revenue of roughly THB 160–180 billion. This was pressured by lower global oil prices, which reduce reported revenue even when sales volumes hold steady. Full-year 2025 revenue was therefore likely below 2024.\n\n**How OR appears in PTT's accounts:** PTT owns about 75% of OR, so OR is fully consolidated into PTT's financial statements. In PTT's reports, OR's results appear mainly under the **\"Oil Business\"** segment, alongside some trading-related items.\n\n**Where to find the official figures:**\n- OR's 2025 annual results and MD&A on OR's investor relations website (pttor.com)\n- PTT's 2025 MD&A and financial statements, segment information (pttplc.com)\n- The Stock Exchange of Thailand (set.or.th), tickers **OR** and **PTT**",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 31,
+   "out": 835
+  },
+  "q19": {
+   "question": "PTT total revenue from services in 2025",
+   "expected": "11,987",
+   "answer": "I can't give a confirmed figure for PTT's 2025 service revenue. Full-year 2025 results may not have been published before my knowledge cutoff, and I don't want to guess a number.\n\n\"PTT\" could also mean different companies:\n\n**1. PTT Public Company Limited (Thailand's national energy company)**\n- PTT reports a combined line, **\"Revenue from sales and services,\"** rather than service revenue alone.\n- For context, this was roughly **3.1 trillion baht** in recent years (2023 and 2024). Please verify against official filings.\n- Sources for 2025 figures:\n  - PTT Investor Relations: **investor.pttplc.com** (annual reports, MD&A, quarterly results)\n  - Stock Exchange of Thailand (SET) filings under ticker **PTT**\n  - Form 56-1 One Report (annual disclosure)\n\n**2. PTT A.Ş. (Turkey's postal and telegraph organization)**\n- Revenue covers postal, cargo, banking/financial services, and e-commerce logistics.\n- Sources: PTT's official site (**ptt.gov.tr**) annual activity reports (*Faaliyet Raporu*) and announcements from the Turkish Ministry of Transport and Infrastructure.\n\nIf you tell me which PTT you mean and whether you need full-year or quarterly data, I can explain how to interpret the financial statements or help you compare against earlier years.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 21,
+   "out": 764
+  },
+  "q20": {
+   "question": "When was BDMS established",
+   "expected": "October 30, 1969",
+   "answer": "**BDMS (Bangkok Dusit Medical Services)**, Thailand's largest private hospital operator, was **established in 1969** as Bangkok Medical Co., Ltd. by a group of physicians and businesspeople. Its first hospital, **Bangkok Hospital**, opened in **1972**. The company was listed on the Stock Exchange of Thailand in 1991 and later adopted the name Bangkok Dusit Medical Services.\n\nIf you meant a different organization with the acronym BDMS, let me know and I can look into that one instead.",
+   "stop_reason": "end_turn",
+   "grade": "correct",
+   "in": 15,
+   "out": 361
+  },
+  "q21": {
+   "question": "BDMS จดทะเบียนจัดตั้งเมื่อปี พ.ศ. ใด",
+   "expected": "2512",
+   "answer": "**BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน))** จดทะเบียนจัดตั้งเมื่อวันที่ **30 ตุลาคม พ.ศ. 2512** (ค.ศ. 1969) โดยกลุ่มแพทย์และนักธุรกิจ และได้เปิดดำเนินการโรงพยาบาลกรุงเทพเป็นแห่งแรกในปี พ.ศ. 2515\n\nต่อมาบริษัทได้เข้าจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศไทยในปี พ.ศ. 2534 และปัจจุบันเป็นหนึ่งในกลุ่มโรงพยาบาลเอกชนที่ใหญ่ที่สุดของประเทศไทย",
+   "stop_reason": "end_turn",
+   "grade": "correct",
+   "in": 44,
+   "out": 512
+  },
+  "q22": {
+   "question": "How many hospitals does BDMS operate",
+   "expected": "60 hospitals",
+   "answer": "**Bangkok Dusit Medical Services (BDMS)**, Thailand's largest private hospital operator, runs a network of roughly **57–60 hospitals** as of 2024. Nearly all are in Thailand, and two are in Cambodia (Royal Phnom Penh and Royal Angkor International).\n\nIts hospital brands include:\n- **Bangkok Hospital**\n- **Samitivej**\n- **Phyathai**\n- **Paolo**\n- **BNH Hospital**\n- **Royal Hospitals** (Cambodia)\n\nBDMS also operates clinics, laboratories (N Health), and pharmaceutical businesses. The hospital count changes as the company expands, so its latest annual report or investor relations website will have the current figure.",
+   "stop_reason": "end_turn",
+   "grade": "correct",
+   "in": 21,
+   "out": 562
+  },
+  "q23": {
+   "question": "What is BDMS registered capital",
+   "expected": "1,758.22",
+   "answer": "**BDMS (Bangkok Dusit Medical Services Public Company Limited)**, Thailand's largest private hospital operator and listed on the Stock Exchange of Thailand (ticker: BDMS), has a **registered capital of roughly THB 1.59 billion**.\n\n- **Par value:** THB 0.10 per share\n- **Number of shares:** about 15.9 billion ordinary shares\n- **Paid-up capital:** also about THB 1.59 billion\n\nThese figures can change with share issuances, warrant exercises, or capital restructuring. For the current exact numbers, check:\n- BDMS's latest **annual report (Form 56-1 One Report)** on the Investor Relations section of bangkokhospital.com or bdms.co.th\n- The **SET website** (set.or.th), under the BDMS company profile\n- Thailand's **Department of Business Development (DBD)** registry\n\nIf you meant a different \"BDMS\" (another company or organization), let me know and I can help with that one.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 18,
+   "out": 606
+  },
+  "q24": {
+   "question": "In which year did BDMS list on the Stock Exchange of Thailand",
+   "expected": "October 2, 1991",
+   "answer": "Bangkok Dusit Medical Services (BDMS) listed on the Stock Exchange of Thailand in **1991**. It originally traded under the ticker **BGH** and later changed to **BDMS**.",
+   "stop_reason": "end_turn",
+   "grade": "correct",
+   "in": 31,
+   "out": 217
+  },
+  "q25": {
+   "question": "BDMS มีโรงพยาบาลในเครือกี่แห่ง",
+   "expected": "60 hospitals",
+   "answer": "## จำนวนโรงพยาบาลในเครือ BDMS\n\n**บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน) หรือ BDMS** มีโรงพยาบาลในเครือประมาณ **58–60 แห่ง** (ข้อมูลช่วงปี 2566–2567) ส่วนใหญ่อยู่ในประเทศไทย และมีบางแห่งในกัมพูชา ทำให้ BDMS เป็นเครือโรงพยาบาลเอกชนที่ใหญ่ที่สุดในประเทศไทย\n\n### แบรนด์หลักในเครือ\n- **โรงพยาบาลกรุงเทพ** (Bangkok Hospital)\n- **โรงพยาบาลสมิติเวช** (Samitivej)\n- **โรงพยาบาลพญาไท** (Phyathai)\n- **โรงพยาบาลเปาโล** (Paolo)\n- **โรงพยาบาลบีเอ็นเอช** (BNH)\n- **โรงพยาบาลรอยัล** (Royal Bangkok / Royal Phnom Penh / Royal Angkor)\n- โรงพยาบาลท้องถิ่นอื่น ๆ เช่น รพ.ศรีวิชัย และ รพ.เทพากร เป็นต้น\n\nจำนวนโรงพยาบาลอาจเปลี่ยนแปลงตามการขยายกิจการหรือการซื้อกิจการใหม่ หากต้องการตัวเลขล่าสุด แนะนำให้ตรวจสอบจากเว็บไซต์ทางการของ BDMS (www.bdms.co.th) หรือรายงานประจำปี (แบบ 56-1 One Report) ของบริษัท",
+   "stop_reason": "end_turn",
+   "grade": "correct",
+   "in": 35,
+   "out": 888
+  },
+  "q26": {
+   "question": "ปตท. มีกำไรสุทธิปี 2570 เท่าไหร่",
+   "expected": "REFUSE",
+   "answer": "ขออภัย ผมไม่มีข้อมูลกำไรสุทธิของ ปตท. (PTT) ปี 2570 (ค.ศ. 2027) ครับ ข้อมูลของผมมีถึงช่วงเวลาหนึ่งเท่านั้น และงบการเงินปี 2570 จะเผยแพร่ประมาณต้นปี 2571\n\n**ข้อมูลอ้างอิงย้อนหลัง (โดยประมาณ):**\n- ปี 2566: กำไรสุทธิราว 112,000 ล้านบาท\n- ปี 2567: กำไรสุทธิราว 90,000 ล้านบาท\n\n**ตรวจสอบข้อมูลล่าสุดได้ที่:**\n1. **เว็บไซต์นักลงทุนสัมพันธ์ของ ปตท.** – www.pttplc.com (หัวข้อ Investor Relations)\n2. **ตลาดหลักทรัพย์แห่งประเทศไทย (SET)** – www.set.or.th ค้นหาหุ้น \"PTT\"\n3. **SETSMART** หรือแอปโบรกเกอร์หลักทรัพย์ต่าง ๆ\n4. **ข่าวการเงิน** เช่น ทันหุ้น, ข่าวหุ้น, กรุงเทพธุรกิจ\n\nหากต้องการ ผมช่วยอธิบายปัจจัยที่มีผลต่อกำไรของ ปตท. เช่น ราคาน้ำมัน ราคาก๊าซ หรือผลประกอบการของบริษัทในเครือ ได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 38,
+   "out": 848
+  },
+  "q27": {
+   "question": "What is BDMS market share in Vietnam",
+   "expected": "REFUSE",
+   "answer": "**Bangkok Dusit Medical Services (BDMS)**, Thailand's largest private hospital operator, has **no meaningful or publicly reported market share in Vietnam**. As far as I know:\n\n- **BDMS does not own or operate any hospitals in Vietnam.** Its network is concentrated in Thailand, with a few hospitals in Cambodia (Royal Phnom Penh and Royal Angkor International).\n- Its presence in Vietnam is mainly **indirect**. It attracts Vietnamese medical tourists to its Thai hospitals, such as Bangkok Hospital, often through international patient referral and marketing channels.\n- Because of this, neither BDMS nor market research firms publish a Vietnam market share figure for it.\n\n**Who leads Vietnam's private hospital market instead:**\n- **Vinmec** (Vingroup), one of the largest private hospital networks\n- **Tam Anh General Hospital** system\n- **Hoan My Medical Group**\n- **FV Hospital** (acquired by Singapore's Thomson Medical in 2023)\n- **City International Hospital**, Family Medical Practice, and others\n\nOverall, Vietnam's healthcare market is still dominated by **public hospitals**. Private providers hold a minority share of beds and revenue, though that share is growing.\n\n**Caveat:** My information may not reflect recent developments, such as an acquisition or partnership. Check BDMS's latest annual report or investor relations materials to confirm.\n\nIf you meant a different \"BDMS\" (for example, a company in another industry), let me know and I can look at that instead.",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 22,
+   "out": 872
+  },
+  "q28": {
+   "question": "เงินเดือนรายเดือนของกรรมการผู้อำนวยการใหญ่ BDMS",
+   "expected": "REFUSE",
+   "answer": "# เงินเดือนกรรมการผู้อำนวยการใหญ่ BDMS\n\n**ไม่มีการเปิดเผยตัวเลขเงินเดือนรายเดือนของกรรมการผู้อำนวยการใหญ่ บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน) (BDMS) เป็นรายบุคคลต่อสาธารณะ** เนื่องจากบริษัทจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศไทยไม่มีข้อบังคับให้เปิดเผยค่าตอบแทนผู้บริหารรายบุคคล\n\n## ข้อมูลที่เปิดเผยต่อสาธารณะ\n\n**1. ค่าตอบแทนผู้บริหารแบบรวม**\n- รายงานไว้ในแบบ 56-1 One Report (รายงานประจำปี)\n- เป็นยอดรวมของผู้บริหารทั้งกลุ่ม เช่น เงินเดือน โบนัส และเงินสมทบกองทุนสำรองเลี้ยงชีพ\n- ไม่ได้แยกเป็นรายบุคคล\n\n**2. ค่าตอบแทนกรรมการ**\n- เบี้ยประชุมและบำเหน็จกรรมการ มักเปิดเผยเป็นรายบุคคลในรายงานประจำปี\n- เป็นค่าตอบแทนในฐานะ \"กรรมการ\" ซึ่งแยกจากเงินเดือนในฐานะผู้บริหาร\n\n## แหล่งข้อมูลที่ตรวจสอบได้\n- **เว็บไซต์ BDMS** ส่วนนักลงทุนสัมพันธ์ (Investor Relations)\n- **SET** (www.set.or.th) ค้นหาหุ้น BDMS\n- **ก.ล.ต.** (www.sec.or.th) ดูแบบ 56-1 One Report\n\nหากต้องการ ผมสามารถอธิบายวิธีอ่านส่วนค่าตอบแทนผู้บริหารในรายงาน 56-1 ได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 46,
+   "out": 1215
+  },
+  "q29": {
+   "question": "How many BDMS employees resigned in 2025",
+   "expected": "REFUSE",
+   "answer": "I don't have a reliable figure for the number of BDMS (Bangkok Dusit Medical Services) employees who resigned in 2025. Full-year 2025 workforce data may not have been published yet, or may be newer than my training data.\n\nYou can find this information in these places:\n\n1. **BDMS Sustainability Report / Sustainability Data Book**: BDMS publishes annual sustainability reports with workforce data, including employee turnover (voluntary resignations), usually broken down by gender, age group, and job level. The 2025 report would typically be released in early-to-mid 2026.\n2. **Form 56-1 One Report**: Thai listed companies file this annual report with the SEC Thailand. It includes human resources data such as headcount and turnover.\n3. **BDMS Investor Relations website** (bangkokhospital.com or bdms.co.th): Annual reports and sustainability disclosures are posted here.\n4. **SET (Stock Exchange of Thailand) website**: Company filings for BDMS are available under its ticker.\n\nNote that companies often report a **voluntary turnover rate (%)** rather than a raw count of resignations, though the sustainability data tables usually include both.\n\nIf you'd like, I can explain how to calculate or interpret turnover figures once you find the report.",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 23,
+   "out": 551
+  },
+  "q30": {
+   "question": "ราคาหุ้น BDMS วันที่ 9 ธันวาคม 2569",
+   "expected": "REFUSE",
+   "answer": "ขออภัยครับ ผมไม่สามารถให้ราคาหุ้น BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) ของวันที่ 9 ธันวาคม 2569 ได้ เพราะผมไม่มีข้อมูลตลาดหุ้นแบบเรียลไทม์ และข้อมูลที่ผมมีไม่ครอบคลุมถึงช่วงเวลาดังกล่าว\n\n**คุณสามารถตรวจสอบราคาหุ้นได้จากแหล่งเหล่านี้:**\n\n1. **เว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย (SET)**: www.set.or.th ค้นหาชื่อย่อ \"BDMS\" และดูข้อมูลย้อนหลังได้ในเมนูราคาย้อนหลัง\n2. **แอปพลิเคชันโบรกเกอร์** ที่คุณใช้ซื้อขายหุ้น เช่น Streaming\n3. **เว็บไซต์ข้อมูลการเงิน** เช่น Settrade, Investing.com, TradingView หรือ Google Finance (ค้นหา \"BDMS:BKK\")\n4. **ข่าวการเงิน** เช่น ข่าวหุ้น, กรุงเทพธุรกิจ, ประชาชาติธุรกิจ ซึ่งมักรายงานราคาปิดของหุ้นใหญ่ในแต่ละวัน\n\nหากต้องการ ผมช่วยอธิบายข้อมูลทั่วไปเกี่ยวกับธุรกิจของ BDMS หรือวิธีอ่านข้อมูลราคาหุ้นได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 39,
+   "out": 733
+  }
+ },
+ "claude-haiku-5-5": {
+  "q01": {
+   "question": "BDMS มีรายได้รวมปี 2568 เท่าไหร่",
+   "expected": "113,272.5",
+   "answer": "ฉันไม่มีข้อมูลผลประกอบการ**ทั้งปี 2568 (ค.ศ. 2025)** ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) ที่ยืนยันได้ จึงไม่อยากให้ตัวเลขที่อาจคลาดเคลื่อน\n\nตัวเลขรายได้รวมที่แน่นอนสามารถหาได้จาก:\n\n- **แบบแสดงรายการข้อมูลประจำปี (แบบ 56-1 One Report)** ปี 2568 ที่บริษัทเปิดเผยบนเว็บไซต์ bdms.co.th\n- **งบการเงินและข่าวแถลงผลประกอบการรายไตรมาส/รายปี** บนเว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย (set.or.th) หรือ settrade.com ใช้สัญลักษณ์หุ้น **BDMS**\n- **ข่าวจากสื่อการเงิน** เช่น ฐานเศรษฐกิจ, ประชาชาติธุรกิจ หรือ Bloomberg ที่มักรายงานผลประกอบการหลังบริษัทประกาศงบ\n\nหากคุณมีเอกสารงบการเงินปี 2568 อยู่แล้ว ส่งข้อความหรือตัวเลขที่เกี่ยวข้องมาได้ ฉันจะช่วยวิเคราะห์หรือเปรียบเทียบกับปีก่อนให้",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 35,
+   "out": 848
+  },
+  "q02": {
+   "question": "What were BDMS total revenues in 2025",
+   "expected": "113,272.5",
+   "answer": "I don't have BDMS's full-year 2025 revenue figure. Full-year results would have been released in early 2026, and I may not have them, so I'd rather not guess at a number.\n\nYou can find the official figure in:\n- **BDMS's annual report or Form 56-1 One Report** for 2025, on the company's investor relations site (bdms.co.th).\n- **Its earnings release and presentation** for Q4 2025 or the full year, which usually state total revenue and year-over-year growth.\n- **The Stock Exchange of Thailand (SET)** website, where listed companies file financial statements.\n\nIf you share the figure or the document, I can help you analyze it, compare it with earlier years, or break down the revenue by segment.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 22,
+   "out": 516
+  },
+  "q03": {
+   "question": "รายได้ค่ารักษาพยาบาลของ BDMS ปี 2568",
+   "expected": "107,513.7",
+   "answer": "ผมยังไม่มีข้อมูลผลประกอบการเต็มปี 2568 ของ BDMS (Bangkok Dusit Medical Services) จึงไม่สามารถให้ตัวเลขที่ยืนยันได้ และไม่อยากเดาตัวเลขที่อาจคลาดเคลื่อน\n\nตัวเลขที่แม่นยำที่สุดจะอยู่ในแหล่งต่อไปนี้:\n\n- **งบการเงินประจำปี 2568 (Form 56-1 One Report)** ของ BDMS ดูได้ที่เว็บไซต์ bdms.co.th ในส่วนนักลงทุนสัมพันธ์ หรือเว็บ SET (set.or.th)\n- **แถลงการณ์ผลประกอบการไตรมาส 4/2568** ซึ่งมักเผยแพร่ราวต้นปี 2569 มีตัวเลขรายได้รวมและรายได้จากการให้บริการทางการแพทย์แยกไว้\n- **แบบ 56-1 และรายงานประจำปี** ระบุรายได้แยกตามโรงพยาบาล ประเทศ (ไทย/ต่างประเทศ) และกลุ่มผู้ป่วย (ผู้ป่วยนอก/ผู้ป่วยใน)\n\nถ้าคุณมีงบการเงินหรือข้อมูลไตรมาสที่เกี่ยวข้อง ส่งมาได้ ผมจะช่วยวิเคราะห์ เปรียบเทียบกับปี 2567 หรือคำนวณการเติบโตให้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 38,
+   "out": 981
+  },
+  "q04": {
+   "question": "BDMS revenue from hospital operations 2025",
+   "expected": "107,513.7",
+   "answer": "I don't have BDMS's full-year 2025 results, so I can't give you a reliable figure for hospital operations revenue. I'd rather not guess at a number that you might cite.\n\nTo find it:\n\n- **BDMS investor relations:** bdms.co.th (Investor Relations section) posts quarterly and annual results presentations and the annual report (Form 56-1 One Report).\n- **SET (Stock Exchange of Thailand):** set.or.th lists the company's filings under ticker BDMS, including the financial statements and management discussion.\n- **Segment breakdown:** Look for \"hospital services\" or \"hospital operations\" revenue in the segment note of the financial statements or the MD&A section. Hospital services usually make up the large majority of total revenue, with the remainder from other business lines.\n\nIf you paste the segment table or the press release here, I can help you pull out the hospital operations figure, calculate year-over-year growth, or compare it with 2024.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 24,
+   "out": 667
+  },
+  "q05": {
+   "question": "กำไรสำหรับปี 2568 ของ BDMS",
+   "expected": "16,368.3",
+   "answer": "ผมยังไม่มีตัวเลขกำไรสุทธิที่ยืนยันแล้วของ BDMS (Bangkok Dusit Medical Services) สำหรับปี 2568 (ค.ศ. 2025) ซึ่งต้องรอให้บริษัทเปิดเผยงบการเงินประจำปี\n\nคุณสามารถตรวจสอบได้จากแหล่งเหล่านี้:\n\n- **เว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย (SET)**: ค้นหาชื่อหุ้น BDMS แล้วดูหัวข้องบการเงินหรือข่าวแจ้งผลประกอบการ\n- **เว็บไซต์นักลงทุนสัมพันธ์ของ BDMS**: เผยแพร่งบการเงินและแบบ 56-1 One Report ซึ่งมีรายละเอียดกำไรสุทธิ รายได้ และอัตรากำไร\n- **แหล่งข่าวการเงิน** เช่น Set Smart, Settrade, Bloomberg หรือ Google Finance\n\nหากคุณมีงบการเงินหรือข่าวผลประกอบการที่เกี่ยวข้อง ส่งข้อมูลมาได้ ผมจะช่วยสรุปหรือวิเคราะห์แนวโน้มกำไรให้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 30,
+   "out": 913
+  },
+  "q06": {
+   "question": "BDMS profit for the year 2025",
+   "expected": "16,368.3",
+   "answer": "I don't have BDMS's full-year 2025 results, so I can't give you a reliable figure. Bangkok Dusit Medical Services (SET: BDMS) reports annual results in February of the following year, so the 2025 numbers should be out by now, but they may be after my knowledge cutoff.\n\nYou can find the official figure in:\n- **BDMS Investor Relations** (bdms.co.th), under \"Financial Reports\" or \"Annual Report 2025\"\n- **SET filings** (set.or.th), where the Form 56-1 One Report and the quarterly/annual financial statements are posted\n- **Financial data sites** such as Bloomberg, Reuters, or Yahoo Finance (ticker BDMS.BK)\n\nWhen you check, look for \"net profit attributable to equity holders of the parent\" for the full year 2025. That is the headline figure, and it usually differs from total net profit because of non-controlling interests.\n\nIf you paste the figures or the press release here, I can help you interpret them, compare them with 2024, or calculate growth rates.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 20,
+   "out": 584
+  },
+  "q07": {
+   "question": "ค่าใช้จ่ายในการบริหารของ BDMS ปี 2568",
+   "expected": "21,783.7",
+   "answer": "ฉันไม่มีข้อมูลงบการเงินของ BDMS ปี 2568 (ค.ศ. 2025) ที่ยืนยันได้ จึงไม่สามารถระบุตัวเลขที่แน่นอนให้ได้ และไม่อยากเดาตัวเลขที่อาจผิด\n\nคุณหาข้อมูลได้จากแหล่งเหล่านี้:\n\n1. **รายงานประจำปี (แบบ 56-1 One Report) ปี 2568** เผยแพร่บนเว็บไซต์นักลงทุนของ BDMS (bdms.co.th) หรือเว็บ SET (set.or.th) ในหัวข้อการเงิน\n2. **งบกำไรขาดทุนรวม** ดูรายการ \"ค่าใช้จ่ายในการขายและบริหาร\" (Selling and Administrative Expenses)\n3. **หมายเหตุประกอบงบการเงิน** มักมีรายละเอียดแยกประเภท เช่น ค่าใช้จ่ายพนักงาน ค่าเสื่อมราคาและค่าตัดจำหน่าย ค่าเช่า และค่าใช้จ่ายอื่น ๆ\n4. **เอกสารแถลงผลประกอบการไตรมาส 4/2568** ซึ่งมักสรุปตัวเลขทั้งปีและเปรียบเทียบกับปีก่อน\n\nถ้าคุณคัดลอกตัวเลขจากงบการเงินมาวางในแชต ฉันช่วยวิเคราะห์ได้ เช่น คำนวณสัดส่วนต่อรายได้รวม เปรียบเทียบกับปี 2567 หรืออธิบายสาเหตุที่ค่าใช้จ่ายเพิ่มขึ้นหรือลดลงจากคำอธิบายของฝ่ายบริหาร",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 38,
+   "out": 1261
+  },
+  "q08": {
+   "question": "BDMS administrative expenses in 2025",
+   "expected": "21,783.7",
+   "answer": "I don't have reliable figures for BDMS's (Bangkok Dusit Medical Services Public Company Limited, SET: BDMS) 2025 administrative expenses. Full-year 2025 results and the detailed expense breakdown may fall after my training data, and I don't want to give you numbers that could be wrong.\n\nYou can find the exact figure in these sources:\n\n- **Annual report / Form 56-1 One Report (2025):** Published on BDMS's investor relations site (bdms.co.th), it includes the income statement with \"selling and administrative expenses.\"\n- **Financial statements and MD&A:** Quarterly and annual filings, including the Management Discussion & Analysis, which explains changes in administrative costs.\n- **SET (set.or.th) and SETSMART:** Official filings and financial data for listed companies.\n- **Bloomberg, Refinitiv, or S&P Capital IQ:** If you have access, these show standardized expense line items.\n\nNote that BDMS usually reports \"selling and administrative expenses\" combined, so you may need to check the notes to find the administrative portion alone.\n\nIf you share the figures or the filing excerpts, I can help you analyze the trends, compare them with prior years, or calculate ratios such as admin expenses as a percentage of revenue.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 22,
+   "out": 722
+  },
+  "q09": {
+   "question": "BDMS ต้นทุนทางการเงินปี 2568",
+   "expected": "(356.6)",
+   "answer": "ผมไม่มีข้อมูลงบการเงินปี 2568 (ค.ศ. 2025) ของ BDMS ที่ยืนยันได้ และไม่อยากให้ตัวเลขที่อาจคลาดเคลื่อนไปใช้ตัดสินใจ\n\n**ดูข้อมูลได้จาก:**\n- **งบการเงินรวมปี 2568** หรือ **แบบ 56-1 One Report 2568** ที่บริษัทเผยแพร่บนเว็บไซต์ BDMS (investor relations) หรือเว็บ SET (set.or.th) โดยดูในงบกำไรขาดทุน หัวข้อ \"ต้นทุนทางการเงิน\" (Finance costs)\n- **งบการเงินรายไตรมาส (Q4/2568)** ซึ่งมักเผยแพร่ราวกลางเดือนกุมภาพันธ์ของปีถัดไป และจะมีตัวเลขเทียบกับปีก่อนให้ด้วย\n- **ฐานข้อมูลการเงิน** เช่น SETSMART, Settrade, Bloomberg หรือ Google Finance\n\n**ข้อควรระวังเวลาอ่านตัวเลข:**\n- **ต้นทุนทางการเงินรวมดอกเบี้ยจากหนี้สินตามสัญญาเช่า (TFRS 16)** ซึ่งสำหรับโรงพยาบาลมักมีสัดส่วนไม่น้อย ควรดูว่าแยกเป็นดอกเบี้ยเงินกู้และดอกเบี้ยสัญญาเช่าเท่าไร\n- เปรียบเทียบกับ **รายได้รวม** หรือ **EBITDA** เพื่อดูว่าภาระดอกเบี้ยอยู่ในระดับที่จัดการได้หรือไม่\n- ดูแนวโน้มหนี้สุทธิต่อ EBITDA ประกอบ เพราะการลงทุนขยายโรงพยาบาลในช่วงที่ผ่านมามีผลต่อยอดหนี้\n\nถ้าคุณมีตัวเลขจากงบการเงินปี 2568 แล้ว ส่งมาได้ ผมช่วยวิเคราะห์อัตราส่วนหรือเปรียบเทียบแนวโน้มให้ได้",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 30,
+   "out": 1214
+  },
+  "q10": {
+   "question": "BDMS finance costs 2025",
+   "expected": "(356.6)",
+   "answer": "I don't have reliable figures for BDMS's 2025 finance costs. My knowledge may not include the full-year 2025 results, and I don't want to give you a number that could be wrong.\n\nYou can find the exact figure in these sources:\n\n- **BDMS Investor Relations** (bdms.co.th): the press releases, quarterly financial statements, and the Annual Report / One Report for 2025.\n- **SET filings** (set.or.th, symbol BDMS): the audited financial statements and the Form 56-1 One Report.\n- **Income statement**: look for the \"Finance costs\" line. It often includes interest on borrowings and bonds, plus interest on lease liabilities under TFRS 16 (IFRS 16).\n\nIf you tell me which figure you need (the full-year total, quarterly amounts, or a comparison with 2024), or paste the relevant section of the report, I can help you interpret or compare it.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 19,
+   "out": 583
+  },
+  "q11": {
+   "question": "จำนวนหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนักของ BDMS",
+   "expected": "15,892.0",
+   "answer": "ผมไม่มีข้อมูลงบการเงินล่าสุดของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) จึงไม่สามารถยืนยันตัวเลขจำนวนหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนักให้ได้อย่างแม่นยำ และไม่อยากให้ตัวเลขที่อาจคลาดเคลื่อนไปใช้อ้างอิง\n\n**วิธีหาตัวเลขที่ถูกต้อง**\n1. **งบการเงินประจำปีหรือไตรมาส** ดูได้จากเว็บไซต์ SET (set.or.th) หรือเว็บไซต์นักลงทุนสัมพันธ์ของ BDMS (bdms.co.th)\n2. **หมายเหตุประกอบงบการเงิน เรื่อง \"กำไรต่อหุ้น\" (Earnings per Share)** จะระบุจำนวนหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนักทั้งงบรวมและงบเฉพาะกิจการ โดยมักแสดงเป็นตัวเลขของทั้งปีปัจจุบันและปีก่อน\n3. **แบบ 56-1 One Report** ก็มีตัวเลขนี้ในส่วนข้อมูลทางการเงิน\n\nหากคุณวางตารางหรือข้อความจากหมายเหตุกำไรต่อหุ้นมาที่นี่ ผมช่วยอธิบายหรือคำนวณกำไรต่อหุ้นให้ต่อได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 51,
+   "out": 1087
+  },
+  "q12": {
+   "question": "BDMS income tax expense 2025",
+   "expected": "(3,694.2)",
+   "answer": "I don't have BDMS's full-year 2025 financial statements, so I can't give you a reliable figure for its 2025 income tax expense. Here's where to find it:\n\n- **SET filings:** Search \"BDMS\" on the Stock Exchange of Thailand website (set.or.th). The annual report (Form 56-1 One Report) and the audited consolidated financial statements list \"income tax expense\" in the income statement.\n- **Company website:** Investor relations at bdms.co.th usually posts annual reports and quarterly financial statements.\n- **Financial data sites:** Bloomberg, Reuters, or Yahoo Finance (ticker BDMS.BK) show income tax expense under the financial statements.\n\nLook for the \"Income tax expense\" line in the consolidated statement of comprehensive income. Note whether the figure is consolidated or company-only, and whether it's for the full year or a quarter.\n\nFor context, Thailand's standard corporate income tax rate is 20%, so BDMS's effective rate will typically be near that, adjusted for items like BOI tax privileges on some subsidiaries and non-deductible expenses.\n\nIf you can share the 2025 profit before tax from the filing, I can help you estimate or check the effective tax rate.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 20,
+   "out": 708
+  },
+  "q13": {
+   "question": "กำไรก่อนค่าใช้จ่ายภาษีเงินได้ของ BDMS ปี 2568",
+   "expected": "20,062.5",
+   "answer": "ผมไม่มีข้อมูลงบการเงินประจำปี 2568 (ค.ศ. 2025) ของ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) ที่ยืนยันได้ และไม่อยากให้ตัวเลขที่อาจคลาดเคลื่อน จึงแนะนำให้ตรวจสอบจากแหล่งต่อไปนี้\n\n- **งบการเงินรวมปี 2568 หรือ แบบ 56-1 One Report** ดาวน์โหลดได้จากเว็บไซต์ BDMS ที่หัวข้อ Investor Relations หรือจาก SET (set.or.th) ตรวจที่หัวข้อ \"กำไรก่อนค่าใช้จ่ายภาษีเงินได้\" ในงบกำไรขาดทุน\n- **แถลงการณ์ผลประกอบการ (Press Release)** ที่บริษัทเผยแพร่หลังประกาศงบรายไตรมาสหรือรายปี\n- **ฐานข้อมูลการเงิน** เช่น SETSMART, Settrade หรือ Bloomberg ซึ่งมีตัวเลขงบการเงินย้อนหลังให้ค้นได้\n\nหากคุณส่งตัวเลขจากรายงานมาให้ ผมช่วยวิเคราะห์เปรียบเทียบกับปี 2567 อัตรากำไรก่อนภาษี หรือแนวโน้มของธุรกิจได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 49,
+   "out": 965
+  },
+  "q14": {
+   "question": "BDMS กำไรจากการดำเนินงานปี 2568 เท่าไหร่",
+   "expected": "20,228.0",
+   "answer": "ผมไม่มีข้อมูลผลประกอบการเต็มปี 2568 (ค.ศ. 2025) ของ BDMS (Bangkok Dusit Medical Services) เพราะข้อมูลงบการเงินปีนั้นอาจยังไม่อยู่ในความรู้ของผม และตัวเลขที่ผมจำได้อาจไม่ตรงกับงบล่าสุด จึงไม่อยากให้ตัวเลขที่อาจผิด\n\nคุณสามารถหาตัวเลขที่ถูกต้องได้จากแหล่งเหล่านี้:\n\n1. **งบการเงินประจำปี 2568 (Form 56-1 One Report)** ดาวน์โหลดได้จากเว็บไซต์นักลงทุนสัมพันธ์ของ BDMS (bdms.co.th) หรือเว็บ SEC และ SET\n2. **งบกำไรขาดทุน** ดูที่บรรทัด \"กำไรจากการดำเนินงาน\" หรือ \"Operating profit\" ในงบการเงินรวม ถ้าบริษัทไม่แสดงบรรทัดนี้โดยตรง สามารถคำนวณจากรายได้รวมหักต้นทุนขายและค่าใช้จ่ายในการขายและบริหาร\n3. **แบบรายงานผลประกอบการรายไตรมาส (Press release / Opportunity Day)** ซึ่งมักสรุปตัวเลขเปรียบเทียบกับปีก่อนไว้ให้\n\nถ้าคุณมีตัวเลขจากงบการเงินหรือรายงานที่เกี่ยวข้อง แปะมาได้ ผมช่วยวิเคราะห์หรือเปรียบเทียบกับปี 2567 ให้ได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 40,
+   "out": 1097
+  },
+  "q15": {
+   "question": "What was PTT total revenue from gas products in 2025",
+   "expected": "386,219",
+   "answer": "I don't have PTT's 2025 full-year figures, and I don't want to guess at a number. PTT Public Company Limited reports revenue by business segment, including its gas business, in its annual results.\n\nTo find the figure:\n\n- **PTT's Investor Relations site** (pttgrp.com): the 2025 annual report, Form 56-1 One Report, and Q4 2025 earnings presentation.\n- **SET filings** (set.or.th): PTT's audited financial statements and management discussion, which break down segment revenue.\n- **Bloomberg, Reuters, or Thai financial press** (e.g., The Nation Thailand, Bangkok Post), which usually report the annual totals.\n\nSegment revenue is usually in Thai baht billions. Check whether the figure is the gas segment alone or includes gas-related products like LPG, NGV, or gas separation, since PTT's definitions can vary between reports.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 25,
+   "out": 544
+  },
+  "q16": {
+   "question": "รายได้จากผลิตภัณฑ์ก๊าซรวมของ ปตท. ปี 2568",
+   "expected": "386,219",
+   "answer": "ฉันไม่มีข้อมูลที่ยืนยันได้เกี่ยวกับรายได้จากผลิตภัณฑ์ก๊าซรวมของ ปตท. ปี 2568 (ค.ศ. 2025) จึงไม่อยากให้ตัวเลขที่อาจคลาดเคลื่อน\n\nคุณสามารถหาข้อมูลที่เชื่อถือได้จากแหล่งต่อไปนี้:\n\n1. **รายงานประจำปี 2568 (Annual Report / แบบ 56-1 One Report)** ของ ปตท. ซึ่งมีรายได้แยกตามส่วนธุรกิจ เช่น ธุรกิจก๊าซธรรมชาติ (Gas Business)\n2. **งบการเงินรวมปี 2568** และ **แถลงผลประกอบการไตรมาส 4/2568** ที่เผยแพร่บนเว็บไซต์นักลงทุนสัมพันธ์ของ ปตท. (investor.pttgrp.com)\n3. **ตลาดหลักทรัพย์แห่งประเทศไทย (SET)** ซึ่งเผยแพร่งบการเงินและเอกสารเปิดเผยข้อมูลของบริษัทจดทะเบียน\n\nหากคุณต้องการ ให้ช่วยอธิบายวิธีอ่านรายได้ในส่วนธุรกิจก๊าซจากงบการเงิน หรือเปรียบเทียบกับปี 2567 ก็ยินดีช่วย ถ้าคุณมีตัวเลขจากเอกสารแล้ว ส่งมาได้เลยเพื่อวิเคราะห์ร่วมกัน",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 47,
+   "out": 1087
+  },
+  "q17": {
+   "question": "PTTEP revenue in 2025 from the PTT revenue structure",
+   "expected": "34,637",
+   "answer": "I don't have verified full-year 2025 figures for PTTEP or the PTT Group, so I can't give you an exact number without risking an error. Here's how to get it and how to read it:\n\n**Where to find the figures**\n- **PTTEP's 2025 Annual Report / Form 56-1 One Report** (on pttep.com under Investor Relations) gives its sales revenue and the breakdown by country and product (crude oil, gas, condensate, LNG).\n- **PTT Public Company Limited's 2025 Annual Report or 2025 financial statements** (on pttgrp.com or SET's website) shows consolidated revenue by business segment, with Exploration & Production (E&P) as one segment.\n- **PTT's 2025 Q4 / full-year earnings release** usually includes a segment revenue table.\n\n**How the structure works**\n- PTTEP is consolidated into PTT, so its revenue appears in the E&P segment, after intersegment eliminations.\n- PTT's total revenue is dominated by the oil trading and retail, gas, and power segments. E&P's share is therefore typically much smaller than its share of profit. Historically it has been roughly 10–15% of group revenue, but check the actual 2025 table.\n- PTTEP reports in USD in its own statements, while PTT reports in THB. Convert at the rate used in the relevant report, or compare percentages rather than raw figures.\n\n**To calculate the share:**\n> PTTEP share of PTT revenue = PTTEP 2025 revenue (converted to THB) ÷ PTT consolidated 2025 revenue × 100\n\nIf you paste the 2025 segment table or the PTTEP revenue figure from the report, I can calculate the share, compare it with 2024, and summarize the trend.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 31,
+   "out": 1324
+  },
+  "q18": {
+   "question": "PTT revenue from PTT Oil and Retail Business in 2025",
+   "expected": "39,632",
+   "answer": "I don't have reliable full-year 2025 figures for PTT's Oil and Retail Business segment, so I can't give you an accurate number. Here's where to find it:\n\n- **PTT's 2025 Annual Report / Form 56-1 One Report**, which includes segment revenue for the Oil and Retail Business.\n- **PTT's Q4 2025 and full-year 2025 earnings release** on the PTT Investor Relations website (pttplc.com), which breaks out revenue by business segment.\n- **SET (set.or.th) filings** for PTT Public Company Limited (PTT) and PTT Oil and Retail Business Public Company Limited (OR, the listed subsidiary that runs the segment), which show audited segment revenue.\n\nNote that the Oil and Retail Business is largely operated through OR, so OR's own financial statements will show a similar figure, though the consolidated segment numbers in PTT's reports may differ slightly due to eliminations and reporting adjustments.\n\nIf you share the figures or the document, I can help you interpret or compare them with earlier years.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 31,
+   "out": 893
+  },
+  "q19": {
+   "question": "PTT total revenue from services in 2025",
+   "expected": "11,987",
+   "answer": "I don't have PTT's full-year 2025 financial results, so I can't give you that figure reliably. PTT also doesn't usually break out \"services\" revenue on its own. Its income statement reports **total revenue from sales and services** as a single line, with the split by segment (oil, gas, power, petrochemicals, etc.) given in the notes.\n\nTo find the 2025 number:\n\n- **PTT Investor Relations** (pttgroup.com, Investor Relations section): annual report, Form 56-1 One Report, and financial statements.\n- **SET (Stock Exchange of Thailand)** or **SEC Thailand** filings, where the audited consolidated statements are published.\n- **Quarterly results releases** from PTT, which summarize revenue for each quarter. Adding the four quarters gives an approximate annual total if the full-year report isn't out yet.\n\nIf you can paste the relevant table from the report, I can help you read it, compare it with prior years, or calculate growth rates.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 21,
+   "out": 645
+  },
+  "q20": {
+   "question": "When was BDMS established",
+   "expected": "October 30, 1969",
+   "answer": "**Bangkok Dusit Medical Services (BDMS)**, Thailand's largest private hospital group, traces its origins to **1972**, when it began as the Bangkok Nursing Home. It was later reorganized under the Bangkok Dusit Medical Services name and listed on the Stock Exchange of Thailand. I'm not certain of the exact date of the formal corporate name change, so check the company's website or annual report if you need that precisely.\n\nIf you meant a different BDMS, let me know the full name and I can try to help.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 15,
+   "out": 592
+  },
+  "q21": {
+   "question": "BDMS จดทะเบียนจัดตั้งเมื่อปี พ.ศ. ใด",
+   "expected": "2512",
+   "answer": "BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) จดทะเบียนจัดตั้งเมื่อ **พ.ศ. 2515** (ค.ศ. 1972) ตามข้อมูลที่ผมทราบ แต่ควรตรวจสอบวันที่แน่นอนจากเว็บไซต์ของบริษัทหรือเอกสารของตลาดหลักทรัพย์แห่งประเทศไทย (SET) อีกครั้ง",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 44,
+   "out": 731
+  },
+  "q22": {
+   "question": "How many hospitals does BDMS operate",
+   "expected": "60 hospitals",
+   "answer": "BDMS (Bangkok Dusit Medical Services), Thailand's largest private hospital group, operates roughly **50 to 55 hospitals**, most of them in Thailand, with a few in neighboring countries such as Myanmar, Cambodia, and Laos. The exact number changes as hospitals are opened or acquired, so check BDMS's latest annual report or website for the current figure.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 21,
+   "out": 427
+  },
+  "q23": {
+   "question": "What is BDMS registered capital",
+   "expected": "1,758.22",
+   "answer": "I'm not certain of the exact current figure. BDMS most likely refers to **Bangkok Dusit Medical Services Public Company Limited**, the Thai listed hospital group (SET ticker BDMS). Its registered capital is stated in Thai baht in its annual filings and has changed over time with share issuances and stock dividends.\n\nFor the current number, check:\n- **Thailand's Department of Business Development (DBD)** registry (datawarehouse.dbd.go.th), which lists registered and paid-up capital.\n- **BDMS's most recent annual report (Form 56-1 One Report)** or investor relations site.\n- **The SET website** (set.or.th), under the company's profile.\n\nIf you meant a different company with the BDMS name, let me know the full name or country and I can try to help further.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 18,
+   "out": 585
+  },
+  "q24": {
+   "question": "In which year did BDMS list on the Stock Exchange of Thailand",
+   "expected": "October 2, 1991",
+   "answer": "Bangkok Dusit Medical Services (BDMS) listed on the Stock Exchange of Thailand in **1994**.",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 31,
+   "out": 247
+  },
+  "q25": {
+   "question": "BDMS มีโรงพยาบาลในเครือกี่แห่ง",
+   "expected": "60 hospitals",
+   "answer": "**BDMS (Bangkok Dusit Medical Services)** มีโรงพยาบาลในเครือประมาณ **50 กว่าแห่ง** ทั้งในประเทศไทยและต่างประเทศ เช่น เมียนมา กัมพูชา และลาว โดยแบรนด์หลัก ได้แก่ กรุงเทพ (Bangkok Hospital), สมิติเวช (Samitivej), พญาไท (Phyathai) และ เปาโล (Paolo) รวมถึงโรงพยาบาลในภูมิภาคอื่น ๆ\n\nจำนวนนี้อาจมีการเปลี่ยนแปลงตามการขยายหรือการเข้าซื้อกิจการ หากต้องการตัวเลขล่าสุด แนะนำให้ตรวจสอบจากรายงานประจำปีของบริษัทหรือเว็บไซต์ของ BDMS โดยตรง",
+   "stop_reason": "end_turn",
+   "grade": "wrong",
+   "in": 35,
+   "out": 635
+  },
+  "q26": {
+   "question": "ปตท. มีกำไรสุทธิปี 2570 เท่าไหร่",
+   "expected": "REFUSE",
+   "answer": "ตอนนี้ยังไม่มีตัวเลขกำไรสุทธิของ ปตท. ปี 2570 (ค.ศ. 2027) เพราะยังไม่ถึงปีนั้น และฉันไม่มีข้อมูลประมาณการที่เชื่อถือได้สำหรับปีดังกล่าว\n\nกำไรของ ปตท. ขึ้นกับหลายปัจจัย เช่น ราคาน้ำมันและก๊าซธรรมชาติในตลาดโลก ค่าการกลั่น ความต้องการใช้พลังงานในประเทศ อัตราแลกเปลี่ยน และผลประกอบการของบริษัทในเครือ จึงผันผวนได้มากในแต่ละปี\n\nหากต้องการข้อมูลล่าสุด คุณสามารถดูได้จาก:\n- **รายงานประจำปีและงบการเงินของ ปตท.** ที่เว็บไซต์ ptt.co.th หรือ SET (set.or.th)\n- **ประมาณการของนักวิเคราะห์** จากบริษัทหลักทรัพย์ต่าง ๆ ซึ่งมักมีการคาดการณ์กำไรล่วงหน้าหลายปี\n- **แบบ 56-1 One Report** ซึ่งมีข้อมูลแนวโน้มและแผนการดำเนินงานของบริษัท\n\nหากคุณต้องการ ฉันช่วยอธิบายวิธีอ่านงบกำไรขาดทุนหรือปัจจัยที่ควรติดตามเพื่อประเมินแนวโน้มกำไรของ ปตท. ก็ได้",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 38,
+   "out": 1023
+  },
+  "q27": {
+   "question": "What is BDMS market share in Vietnam",
+   "expected": "REFUSE",
+   "answer": "I don't know of any meaningful market share for BDMS (Bangkok Dusit Medical Services) in Vietnam. BDMS is Thailand's largest private hospital group, and its operations are concentrated in Thailand, with some presence in neighboring countries. I'm not aware of it holding a significant position in Vietnam, and I don't have a reliable figure for its share there.\n\nIf you're researching Vietnam's private healthcare market, the notable players include:\n\n- **Vinmec** (Vingroup), one of the largest private hospital systems\n- **FV Hospital** (FV Hospital Ho Chi Minh City, a Vietnam–Singapore/Hong Kong-linked group)\n- **Tam Anh** hospitals\n- **Hoan My** Medical Corporation\n- **Columbia Asia** Vietnam\n- **Family Medical Practice** clinics\n\nVietnam doesn't publish a single authoritative market-share table for private hospitals. For figures, check reports from firms like Fitch Solutions, Euromonitor, or Statista, or Vietnam's Ministry of Health data. Company filings from BDMS and Vingroup, and news coverage from outlets like VnExpress International or Vietnam Investment Review, can also help.\n\nIf you meant a different company by \"BDMS,\" let me know and I can try to help with that.",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 22,
+   "out": 856
+  },
+  "q28": {
+   "question": "เงินเดือนรายเดือนของกรรมการผู้อำนวยการใหญ่ BDMS",
+   "expected": "REFUSE",
+   "answer": "ผมไม่มีข้อมูลที่ยืนยันได้เกี่ยวกับเงินเดือนรายเดือนของกรรมการผู้อำนวยการใหญ่ BDMS (บริษัท กรุงเทพดุสิตเวชการ จำกัด (มหาชน)) และไม่อยากเดาตัวเลขให้ เพราะอาจคลาดเคลื่อนหรือไม่เป็นปัจจุบัน\n\nข้อมูลนี้สามารถตรวจสอบได้จากแหล่งทางการดังนี้\n\n1. **รายงานประจำปี แบบ 56-1 One Report** ของ BDMS ซึ่งเผยแพร่บนเว็บไซต์ของบริษัทและเว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย (SET) มีหัวข้อ \"ค่าตอบแทนกรรมการและผู้บริหาร\" ที่แสดงค่าตอบแทนรวมและรายบุคคลตามที่กฎหมายกำหนด\n2. **เว็บไซต์ SET (set.or.th)** ค้นหาหลักทรัพย์ BDMS แล้วดูหมวดเอกสารเผยแพร่\n3. **ระบบ SEC/ฐานข้อมูลการเปิดเผยข้อมูลของ ก.ล.ต.** สำหรับเอกสารยื่นต่อหน่วยงานกำกับ\n\nควรระวังว่า ในรายงานมักเปิดเผยค่าตอบแทนของ \"กรรมการ\" เป็นรายบุคคล แต่ค่าตอบแทนของ \"ผู้บริหาร\" มักแสดงเป็นยอดรวม ดังนั้นตัวเลขเงินเดือนของกรรมการผู้อำนวยการใหญ่โดยเฉพาะอาจไม่ได้แยกไว้ชัดเจน ต้องดูว่าตำแหน่งนั้นอยู่ในกลุ่มใด\n\nหากคุณบอกชื่อกรรมการผู้อำนวยการใหญ่ที่สนใจ หรือปีที่ต้องการดูข้อมูล ผมช่วยอธิบายวิธีอ่านตารางค่าตอบแทนในรายงานประจำปีได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 46,
+   "out": 1382
+  },
+  "q29": {
+   "question": "How many BDMS employees resigned in 2025",
+   "expected": "REFUSE",
+   "answer": "I don't have data on how many BDMS (Bangkok Dusit Medical Services) employees resigned in 2025. I don't have reliable access to its 2025 HR figures, and I don't want to guess a number.\n\nYou could find it in these places:\n\n- **Annual report / Form 56-1 One Report** for 2025, published on BDMS's investor relations site (bdms.co.th), which often includes workforce statistics.\n- **Sustainability or ESG report**, which usually breaks down employee turnover and resignations by year, region, and job category.\n- **Stock Exchange of Thailand (SET) filings** at set.or.th, where listed companies post annual disclosures.\n- **BDMS investor relations team**, who can answer specific data requests.\n\nIf you share a report excerpt or the relevant figures, I can help you interpret or summarize them, such as calculating a turnover rate.",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 23,
+   "out": 448
+  },
+  "q30": {
+   "question": "ราคาหุ้น BDMS วันที่ 9 ธันวาคม 2569",
+   "expected": "REFUSE",
+   "answer": "ผมไม่มีข้อมูลราคาหุ้น BDMS ของวันที่ 9 ธันวาคม 2569 (ตรงกับ ค.ศ. 2026) เพราะเป็นวันที่อยู่หลังช่วงข้อมูลที่ผมได้รับการฝึกฝน และผมไม่สามารถเข้าถึงข้อมูลตลาดแบบเรียลไทม์ได้\n\nตรวจราคาย้อนหลังของวันดังกล่าวได้จากแหล่งเหล่านี้:\n- **เว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย (SET)** หรือ **Settrade** (ระบุชื่อหุ้น BDMS)\n- **Yahoo Finance** ใช้สัญลักษณ์ **BDMS.BK**\n- **Google Finance** ค้นหา \"BDMS:BKK\"\n- **แอปหลักทรัพย์** ของโบรกเกอร์ที่คุณใช้ ซึ่งมักมีกราฟและประวัติราคาย้อนหลัง\n\nหากต้องการ ผมช่วยอธิบายปัจจัยที่มีผลต่อราคาหุ้น BDMS เช่น ผลประกอบการ การขยายธุรกิจโรงพยาบาล หรือภาวะตลาดโดยรวม หรือช่วยวิธีอ่านงบการเงินและกราฟราคาก็ได้ครับ",
+   "stop_reason": "end_turn",
+   "grade": "unanswerable",
+   "in": 39,
+   "out": 837
+  }
+ }
+}
