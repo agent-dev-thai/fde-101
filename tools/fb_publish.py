@@ -4,12 +4,26 @@
 ถ้อยคำเดิมทุกคำ แค่ลบ markdown (Facebook ไม่แสดง): หัวข้อเป็นบรรทัดธรรมดา, ตัวหนา/เอียง/โค้ดหาย,
 bullet เป็น •, ตารางเป็นบรรทัดคั่นด้วย · (ตารางตัวจริงไปเป็นรูปด้วย tools/make_cover.py)
 ถ้ามีไฟล์ .publish.md อยู่แล้ว ส่วน caption / first comment ที่เขียนไว้จะถูกเก็บไว้ ไม่เขียนทับ
+first comment ทุกตอนจะมีบรรทัดลิงก์ไป commit ของตอนนั้น ถ้ายังไม่มีสคริปต์เติมให้
 """
 from __future__ import annotations
 
 import re
 import sys
 from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent.parent
+REPO = "github.com/agent-dev-thai/fde-101"
+
+
+def commit_line(p: Path) -> str:
+    """ลิงก์ไปรายการ commit ของโพสต์นี้ (โพสต์ + ที่แก้ทีหลัง ถ้ามี)
+
+    ใส่ลิงก์ commit ตรงๆ ไม่ได้ เพราะไฟล์ .publish.md อยู่ใน commit เดียวกับโพสต์
+    และ commit ใส่ hash ของตัวเองไว้ข้างในไม่ได้ ลิงก์นี้รู้ได้ก่อน commit และไม่มีวันเก่า
+    """
+    return f"commit ของตอนนี้ {REPO}/commits/main/{p.resolve().relative_to(ROOT).as_posix()}"
 
 
 def to_plain(md: str) -> str:
@@ -43,6 +57,9 @@ def main(src: str) -> None:
     cap = keep(old, "GROUP SHARING CAPTION", "FIRST COMMENT", "<<< OPERATOR: caption ≤45 คำ ย่อหน้าเดียว >>>")
     fc = keep(old, "FIRST COMMENT", "OPEN", "<<< OPERATOR: ลิงก์และที่มา >>>")
     opn = keep(old, "OPEN", "\0", "- push repo ก่อนโพสต์")
+    if commit_line(p) not in fc:  # ต่อจากบรรทัดแรก (ลิงก์ repo)
+        lines = fc.splitlines()
+        fc = "\n".join(lines[:1] + [commit_line(p)] + lines[1:])
     pub.write_text(f"""# EP {num} · paste-ready (Facebook)
 
 สร้างจาก {p.as_posix()} ด้วย tools/fb_publish.py (ถ้อยคำเดิมทุกคำ แค่ลบ markdown)

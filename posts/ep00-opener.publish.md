@@ -46,6 +46,7 @@ repo: github.com/agent-dev-thai/fde-101 · แผนทั้งหมด: LEARN
 ## FIRST COMMENT
 
 โค้ดทั้งหมด github.com/agent-dev-thai/fde-101
+commit ของตอนนี้ github.com/agent-dev-thai/fde-101/commits/main/posts/ep00-opener.md
 แผนทั้งซีรีส์ ไฟล์ LEARNING.md ใน repo (แต่ละตอนมีของให้อ่านก่อน ส่วนใหญ่เป็นคอร์สฟรีของ Anthropic)
 
 ## OPEN
