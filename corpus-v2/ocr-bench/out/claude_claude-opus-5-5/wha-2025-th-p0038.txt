@@ -1,0 +1,67 @@
+38 รายงานประจำปี 2568 (แบบ 56-1 ONE REPORT)
+บริษัท ดับบลิวเอชเอ คอร์ปอเรชั่น จำกัด (มหาชน)
+
+บทนำ · 01 การประกอบธุรกิจและผลการดำเนินงาน · 02 การกำกับดูแลกิจการ · 03 งบการเงิน · 04 เอกสารแนบ
+
+<table>
+<tr><th colspan="2">รายชื่อกลุ่มบริษัท WHA</th></tr>
+<tr><td>WHA</td><td>บริษัท ดับบลิวเอชเอ คอร์ปอเรชั่น จำกัด (มหาชน)</td></tr>
+<tr><td>WHAVH</td><td>บริษัท ดับบลิวเอชเอ เวนเจอร์ โฮลดิ้ง จำกัด</td></tr>
+<tr><td>WAA</td><td>บริษัท แวร์เฮาส์ เอเชีย อะไลแอนซ์ จำกัด</td></tr>
+<tr><td>ALL</td><td>บริษัท ดับบลิวเอชเอ อะไลแอนซ์ จำกัด</td></tr>
+<tr><td>WHA KW</td><td>บริษัท ดับบลิวเอชเอ เคดับบลิว อัลไลแอนซ์ จำกัด</td></tr>
+<tr><td>WHAHK</td><td>WHA Corporation (Hong Kong) Co., Ltd.</td></tr>
+<tr><td>WHAINDO</td><td>PT. WHA International Indonesia</td></tr>
+<tr><td>WHA-KPN</td><td>บริษัท ดับบลิวเอชเอ เคพีเอ็น อะไลแอนซ์ จำกัด</td></tr>
+<tr><td>CENTRAL-WHA</td><td>บริษัท เซ็นทรัล ดับบลิวเอชเอ อะไลแอนซ์ จำกัด</td></tr>
+<tr><td>WHA-Daiwa</td><td>บริษัท ดับบลิวเอชเอ ไดวะ โลจิสติกส์ พร็อพเพอร์ตี้ จำกัด</td></tr>
+<tr><td>WHA KW 2</td><td>บริษัท ดับบลิวเอชเอ เคดับบลิว ทู จำกัด</td></tr>
+<tr><td>WHA KW 3</td><td>บริษัท ดับบลิวเอชเอ เคดับบลิว ทรี จำกัด</td></tr>
+<tr><td>WHA KW 4</td><td>บริษัท ดับบลิวเอชเอ เคดับบลิว โฟร์ จำกัด</td></tr>
+<tr><td>WHA KW TTA</td><td>บริษัท ดับบลิวเอชเอ เคดับบลิว ทีทีเอ จำกัด</td></tr>
+<tr><td>MBLX</td><td>บริษัท โมบิลิกส์ จำกัด</td></tr>
+<tr><td>WHARM</td><td>บริษัท ดับบลิวเอชเอ เรียล เอสเตท แมเนจเม้นท์ จำกัด</td></tr>
+<tr><td>WHART</td><td>ทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์และสิทธิการเช่าดับบลิวเอชเอ พรีเมี่ยม โกรท</td></tr>
+<tr><td>WHABT</td><td>ทรัสต์เพื่อการลงทุนในอสังหาริมทรัพย์และสิทธิการเช่าดับบลิวเอชเอ บิสซิเนส คอมเพล็กซ์</td></tr>
+<tr><td>WGCL</td><td>บริษัท ดับบลิวเอชเอ จีซี โลจิสติกส์ จำกัด</td></tr>
+<tr><td>PLGT</td><td>บริษัท พีแอล โกลบอล ทรานสปอร์ต จำกัด</td></tr>
+<tr><td>DWLP Minh Quang</td><td>DH WHA Logistics Property Minh Quang Vietnam Company Limited</td></tr>
+<tr><td>GCLS Vietnam</td><td>GC Logistic Solutions (Vietnam) Company Limited</td></tr>
+<tr><td>MUNGMEE</td><td>บริษัท มั่งมี อีคอมเมิร์ซ จำกัด</td></tr>
+<tr><td>MERCULAR</td><td>Mercular Enterprise Pte. Ltd.</td></tr>
+<tr><td>WHAFE</td><td>บริษัท ดับบลิวเอชเอ ฟิวเจอร์ เอ็นเนอร์ยี่ จำกัด</td></tr>
+<tr><th colspan="2">รายชื่อกลุ่มบริษัท WHA DIGITAL</th></tr>
+<tr><td>WHA DIGITAL</td><td>บริษัท ดับบลิวเอชเอ ดิจิทัล จำกัด</td></tr>
+<tr><td>WHA DIGITAL VENTURE</td><td>บริษัท ดับบลิวเอชเอ ดิจิทัล เวนเจอร์ จำกัด</td></tr>
+<tr><th colspan="2">รายชื่อกลุ่มบริษัท WHAID</th></tr>
+<tr><td>WHAID</td><td>บริษัท ดับบลิวเอชเอ อินดัสเตรียล ดีเวลลอปเมนท์ จำกัด (มหาชน)</td></tr>
+<tr><td>WHA EIE</td><td>บริษัท ดับบลิวเอชเอ อีสเทิร์น อินดัสเตรียลเอสเตท จำกัด</td></tr>
+<tr><td>ESIE</td><td>บริษัท อีสเทิร์น ซีบอร์ด อินดัสเตรียล เอสเตท (ระยอง) จำกัด</td></tr>
+<tr><td>WHA ESIE</td><td>บริษัท ดับบลิวเอชเอ อีสเทิร์นซีบอร์ด อินดัสเตรียลเอสเตท จำกัด</td></tr>
+<tr><td>WHA SIL</td><td>บริษัท ดับบลิวเอชเอ สระบุรี ที่ดินอุตสาหกรรม จำกัด</td></tr>
+<tr><td>WHA RIL</td><td>บริษัท ดับบลิวเอชเอ ระยอง ที่ดินอุตสาหกรรม จำกัด</td></tr>
+<tr><td>WHA RY36</td><td>บริษัท ดับบลิวเอชเอ ระยอง 36 จำกัด</td></tr>
+<tr><td>WHA ESIE4</td><td>บริษัท ดับบลิวเอชเอ อีสเทิร์นซีบอร์ด อินดัสเตรียลเอสเตท 4 จำกัด</td></tr>
+<tr><td>WHA EPS</td><td>บริษัท ดับบลิวเอชเอ อีสเทิร์น ไพพ์ไลน์ เซอร์วิสเซส จำกัด</td></tr>
+<tr><td>WHA IDE</td><td>บริษัท ดับบลิวเอชเอ อินดัสเตรียล ดีเวลลอปเมนท์ เอ็นจิเนียริ่ง จำกัด</td></tr>
+<tr><td>WHA IB</td><td>บริษัท ดับบลิวเอชเอ อินดัสเตรียล บิวดิ้ง จำกัด</td></tr>
+<tr><td>THE PARK</td><td>บริษัท เดอะพาร์ครเรสซิเดนซ์ จำกัด</td></tr>
+<tr><td>EPM</td><td>บริษัท อีสเทิร์นซีบอร์ด พร็อพเพอร์ตี้ แอนด์ มารีน่า เซอร์วิสเซส จำกัด</td></tr>
+<tr><td>WHA IDIBVI</td><td>WHA Industrial Development International (BVI) Co., Ltd.</td></tr>
+<tr><td>WHA IDI</td><td>บริษัท ดับบลิวเอชเอ อินดัสเตรียล ดีเวลลอปเมนท์ อินเตอร์เนชั่นแนล จำกัด</td></tr>
+<tr><td>WHA IDISG</td><td>WHA Industrial Development International (SG) Pte. Ltd.</td></tr>
+<tr><td>WHA IDSG</td><td>WHA Industrial Development (SG) Pte. Ltd.</td></tr>
+<tr><td>WHA IDSG2</td><td>WHA Industrial Development 2 (SG) Pte. Ltd.</td></tr>
+<tr><td>WHA IZNA</td><td>WHA Industrial Zone Nghe An Joint Stock Company</td></tr>
+<tr><td>WHA IZTH</td><td>WHA Industrial Zone Thanh Hoa Joint Stock Company</td></tr>
+<tr><td>WHA IMSV</td><td>WHA Industrial Management Services Vietnam Co., Ltd.</td></tr>
+<tr><td>WHA IRM</td><td>บริษัท ดับบลิวเอชเอ อินดัสเตรียล รีท แมนเนจเม้นท์ จำกัด</td></tr>
+<tr><td>HPF</td><td>กองทุนรวมอสังหาริมทรัพย์และสิทธิการเช่าเหมราชอินดัสเตรียล</td></tr>
+<tr><td>WHAIR</td><td>ทรัสต์เพื่อการลงทุนในสิทธิการเช่าอสังหาริมทรัพย์ดับบลิวเอชเอ อินดัสเตรียล</td></tr>
+<tr><td>WHA IER</td><td>บริษัท ดับบลิวเอชเอ อินดัสเตรียล เอสเตท ระยอง จำกัด</td></tr>
+<tr><td>WHA TUS</td><td>บริษัท ดับบลิวเอช ทัส จำกัด</td></tr>
+<tr><td>BIG WHA</td><td>บริษัท บีไอจี ดับบลิวเอชเอ อินดัสเทรียลแก๊ส จำกัด</td></tr>
+<tr><td>WHGT SANYA</td><td>Wei Hua Guo Tai (Sanya) Business Consulting Co., Ltd.</td></tr>
+<tr><td>WHA CN</td><td>บริษัท ดับบลิวเอชเอ คอนเนค จำกัด</td></tr>
+<tr><td>EFT</td><td>บริษัท อีสเทิร์น ฟลูอิด ทรานสปอร์ต จำกัด</td></tr>
+</table>

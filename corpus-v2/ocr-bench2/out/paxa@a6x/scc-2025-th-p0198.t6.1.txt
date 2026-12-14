@@ -1,0 +1,47 @@
+<figure>A flow chart showing a hierarchy of entities with percentage labels, including SFT5, SFT6, SFT7, SFT8, and SHG(2)</figure>
+
+| ชื่อย่อ | ชื่อบริษัท | ชื่อย่อ | ชื่อบริษัท |
+| :--- | :--- | :--- | :--- |
+| SCGPS | บริษัทเอสซีจีพี โซลูชั่น จำกัด * | EQUILABO | Equilabo S.L.U. |
+| PPC | บริษัทพรีซิชั่น พรินท์ จำกัด | BICAPPA | Bicappa S.L.U. |
+| SCGP-T | บริษัทเอสซีจีพี-ที พลาสติกส์ จำกัด * | PPPC | บริษัท พีพีพีซี จำกัด |
+| CONIMEX | บริษัทคอนิเมก จำกัด | | เพเพอร์ แพคเกจจิ้ง จำกัด |
+| SCGPRP | บริษัทเอสซีจีพี รีจิด พลาสติกส์ จำกัด * | TPC | บริษัท ไทยเปเปอร์ จำกัด |
+| VEXCEL | บริษัทเว็กเซล แพ็ค จำกัด | | กระดาษไทย จำกัด |
+| HPT | บริษัทโฮวะ แพ็คเกจจิ้ง (ประเทศไทย) จำกัด (2) | SNP | บริษัท สยามนิวส์พริ้นท์ จำกัด |
+| TCFP | บริษัททีซีพี เฟล็กซิเบิ้ลแพคเกจจิ้ง จำกัด * | | อินดัสทรี จำกัด |
+| PREPACK | บริษัทพรีแพค ประเทศไทย จำกัด | SFT | บริษัท เอสเอฟที จำกัด |
+| BATICO | Tin Thanh Packing Joint Stock Company | SFT1 | บริษัท เอสเอฟที 1 จำกัด |
+| SCGPRS | SCGP Rigid Packaging Solutions Pte. Ltd. * | SFT2 | บริษัท เอสเอฟที 2 จำกัด |
+| DUY TAN | Duy Tan Plastics Manufacturing Corporation | SFT3 | บริษัท เอสเอฟที 3 จำกัด |
+| | Joint Stock Company | SFT4 | บริษัท เอสเอฟที 4 จำกัด |
+| DTLA | Duy Tan Long An Co., Ltd. | SFT5 | บริษัท เอสเอฟที 5 จำกัด |
+| DTPM | Duy Tan Precision Mold Co., Ltd. | SFT6 | บริษัท เอสเอฟที 6 จำกัด |
+| DTBD | Duy Tan Binh Duong Plastics Co., Ltd. | SFT7 | บริษัท เอสเอฟที 7 จำกัด |
+| MATA | Mata Plastics Co., Ltd. | SFT8 | บริษัท เอสเอฟที 8 จำกัด |
+| SKIC | บริษัทสยามคราฟท์อุตสาหกรรม จำกัด | SHG | บริษัท เอสเอชจี จำกัด |
+| VKPC | Vina Kraft Paper Co., Ltd. | SPEC | บริษัท สเปค จำกัด |
+| SCGPSS | SCGP Solutions (Singapore) Pte., Ltd. * | IVQ | บริษัท ไอวีคิว จำกัด |
+| FAJAR | PT Fajar Surya Wisesa Tbk. | PACKWORKS | บริษัท แพ็คเวิร์คส์ จำกัด |
+| | (บริษัทจดทะเบียนในตลาดหลักทรัพย์ประเทศอินโดนีเซีย) | SKIC INTER | บริษัท สยามคราฟท์อุตสาหกรรม อินเตอร์เนชั่นแนล จำกัด |
+| DAP | PT Dayasa Aria Prima | JORDAN | Jordan Trading S.L.U. |
+| GO-PAK | Go-Pak UK Limited | STP | บริษัท สยามทรานส์แพค จำกัด |
+| GPVN | Go-Pak Vietnam Limited | PEUTE | Peute Recycling B.V. |
+| GPPVN | Go-Pak Paper Products Vietnam Co., Ltd. | PPR | Peute Paper Recycling B.V. |
+| GPI | Go-Pak International Co., Ltd. | PKR | Peute Kunststof Recycling B.V. |
+| IPP | Interpress Printers Sendirian Berhad (3) | PRI | Peute Recycling International B.V. |
+| SPV | Starprint Vietnam Joint Stock Company | PPT | Peute Paper Trading B.V. |
+| LPPM (UK) | Law Print & Packaging Management Limited | PUK | Peute Uitzendbureau B.V. |
+| LPPM (IE) | Law Print & Packaging Management Limited | PRS | Peute Recycling Services B.V. |
+| VEM-TH | บริษัทวีอีเอ็ม (ไทยแลนด์) จำกัด | - | ReUsable B.V. |
+| UPPC | United Pulp and Paper Co., Inc. | PI | Peute International B.V. |
+| UIEC | United Industrial Energy Corporation * (4) | IP | Infinipack B.V. |
+| P&S | P&S Holdings Corporation * (2) | | |
+| TCP | บริษัทไทยเคนเปเปอร์ จำกัด (มหาชน) | | |
+| SCGPE | บริษัทเอสซีจีพี เปเปอร์ เอ็นเนอร์ยี่ จำกัด | | |
+| IHP | บริษัทอินเตอร์เนชั่นแนล เฮลธ์แคร์ โปรดักส์ จำกัด * | | |
+| DELTALAB GLOBAL | Deltalab Global, S.L. * | | |
+| DELTALAB | Deltalab, S.L. | | |
+| KEYLAB | Keylab, S.L.U. | | |
+| NIRCO | Nirco, S.L. | | |
+| ENFA | Envases Farmaceuticos S.A. | | |

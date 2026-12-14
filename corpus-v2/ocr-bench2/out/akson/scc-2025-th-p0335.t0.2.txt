@@ -1,0 +1,41 @@
+<page_number>338</page_number>
+
+บริษัทปูนซิเมนต์ไทย จำกัด (มหาชน) และบริษัทย่อย
+
+หมายเหตุประกอบงบการเงิน
+
+สำหรับปีสิ้นสุดวันที่ 31 ธันวาคม 2568
+
+<table>
+<tr><td></td><td colspan="2">สัดส่วนการถือหุ้น<br>โดยตรง / อ้อม</td><td colspan="2">ทุนชำระแล้ว</td><td colspan="2">วิธีราคาทุน</td><td colspan="2">วิธีส่วนได้เสีย</td><td colspan="2">รายได้เงินปันผล</td></tr>
+<tr><td></td><td>2568</td><td>2567</td><td>2568</td><td>2567</td><td>2568</td><td>2567</td><td>2568</td><td>2567</td><td>2568</td><td>2567</td></tr>
+<tr><td></td><td colspan="2">(ร้อยละ)</td><td colspan="8">(ล้านบาท)</td></tr>
+<tr><td><i>เอสซีจี เดคคอร์</i></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>บริษัทนอริตาเก้ เอสซีจี พลาสเตอร์ จำกัด</td><td>7 <sup>(1)</sup></td><td>7 <sup>(1)</sup></td><td>405</td><td>405</td><td>34</td><td>34</td><td>61</td><td>57</td><td>-</td><td>3</td></tr>
+<tr><td></td><td></td><td></td><td>405</td><td>405</td><td>34</td><td>34</td><td>61</td><td>57</td><td>-</td><td>3</td></tr>
+<tr><td><i>เอสซีจี เคมิคอลส์ (เอสซีจีซี)</i></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>บริษัทกรุงเทพ ซินธิติกส์ จำกัด</td><td>54 <sup>(1)</sup></td><td>54 <sup>(1)</sup></td><td>1,173</td><td>1,173</td><td>12,453</td><td>12,453</td><td>12,194</td><td>12,715</td><td>1,227</td><td>122</td></tr>
+<tr><td>บริษัทสยามเลเทกซ์สังเคราะห์ จำกัด</td><td>50</td><td>50</td><td>5,789</td><td>5,789</td><td>2,788</td><td>2,788</td><td>4,768</td><td>5,319</td><td>792</td><td>885</td></tr>
+<tr><td>บริษัทไทย เอ็มเอ็มเอ จำกัด</td><td>47</td><td>47</td><td>5,590</td><td>5,590</td><td>2,571</td><td>2,571</td><td>2,837</td><td>3,113</td><td>322</td><td>392</td></tr>
+<tr><td>บริษัทเดนกะ เอสซีจีซี แอดวานซ์ แมททีเรียลส์ จำกัด</td><td>40</td><td>40</td><td>7,219</td><td>7,219</td><td>2,890</td><td>2,890</td><td>2,812</td><td>2,722</td><td>-</td><td>-</td></tr>
+<tr><td>บริษัทสยามสไตรีนโมโนเมอร์ จำกัด</td><td>50</td><td>50</td><td>1,189</td><td>1,189</td><td>594</td><td>594</td><td>2,126</td><td>2,015</td><td>-</td><td>-</td></tr>
+<tr><td>บริษัทสยามโพลีสไตรีน จำกัด</td><td>50</td><td>50</td><td>995</td><td>995</td><td>493</td><td>493</td><td>1,312</td><td>1,197</td><td>-</td><td>18</td></tr>
+<tr><td>บริษัทแกรนด์ สยาม คอมโพสิต จำกัด</td><td>46</td><td>46</td><td>64</td><td>64</td><td>167</td><td>167</td><td>1,057</td><td>867</td><td>353</td><td>374</td></tr>
+<tr><td>บริษัทสยามโพลิเอททีลีน จำกัด</td><td>50</td><td>50</td><td>4,366</td><td>4,366</td><td>2,183</td><td>2,183</td><td>479</td><td>2,385</td><td>-</td><td>-</td></tr>
+<tr><td>บริษัทริเก้น (ไทยแลนด์) จำกัด</td><td>35</td><td>35</td><td>120</td><td>120</td><td>42</td><td>42</td><td>456</td><td>460</td><td>154</td><td>112</td></tr>
+<tr><td>A.J. Plast (Vietnam) Company Limited</td><td>50</td><td>50</td><td>1,542</td><td>1,542</td><td>694</td><td>694</td><td>414</td><td>514</td><td>-</td><td>-</td></tr>
+<tr><td>บริษัทสยาม โทเซลโล จำกัด</td><td>45</td><td>45</td><td>406</td><td>406</td><td>266</td><td>266</td><td>297</td><td>322</td><td>53</td><td>11</td></tr>
+<tr><td>บริษัทบราสเคม สยาม จำกัด</td><td>49</td><td>49</td><td>550</td><td>454</td><td>270</td><td>223</td><td>179</td><td>191</td><td>-</td><td>-</td></tr>
+<tr><td>Mitsui Advanced Composites (Zhongshan) Co., Ltd.</td><td>20</td><td>20</td><td>596</td><td>596</td><td>119</td><td>119</td><td>119</td><td>120</td><td>-</td><td>-</td></tr>
+<tr><td>บริษัทไทย เอ็มเอฟซี จำกัด</td><td>45</td><td>45</td><td>200</td><td>200</td><td>87</td><td>87</td><td>102</td><td>89</td><td>-</td><td>-</td></tr>
+<tr><td>PT Chandra Asri Pacific Tbk.</td><td>-</td><td>31</td><td>-</td><td>62,055</td><td>-</td><td>28,761</td><td>-</td><td>32,950</td><td>289</td><td>320</td></tr>
+<tr><td>PT Siam Maspion Terminal <sup>(3)</sup></td><td>50</td><td>50</td><td>327</td><td>327</td><td>-</td><td>163</td><td>-</td><td>333</td><td>102</td><td>125</td></tr>
+<tr><td>บริษัทอื่นๆ</td><td></td><td></td><td>324</td><td>324</td><td>116</td><td>116</td><td>86</td><td>101</td><td>-</td><td>-</td></tr>
+<tr><td></td><td></td><td></td><td><b>30,450</b></td><td><b>92,409</b></td><td><b>25,733</b></td><td><b>54,610</b></td><td><b>29,238</b></td><td><b>65,413</b></td><td><b>3,292</b></td><td><b>2,359</b></td></tr>
+<tr><td><i>เอสซีจีพี</i></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>บริษัทสยามทบพันแพคเกจจิ้ง จำกัด</td><td>35</td><td>35</td><td>500</td><td>500</td><td>245</td><td>245</td><td>632</td><td>576</td><td>14</td><td>10</td></tr>
+<tr><td>บริษัทสยามนิปปอน อินดัสเตรียล เปเปอร์ จำกัด</td><td>23</td><td>23</td><td>1,100</td><td>1,100</td><td>495</td><td>495</td><td>441</td><td>408</td><td>-</td><td>-</td></tr>
+<tr><td>บริษัทแพ็คเวิร์คส์ จำกัด</td><td>23</td><td>23</td><td>1</td><td>1</td><td>137</td><td>137</td><td>110</td><td>118</td><td>-</td><td>-</td></tr>
+<tr><td>บริษัทอื่นๆ</td><td></td><td></td><td>657</td><td>457</td><td>206</td><td>155</td><td>147</td><td>91</td><td>2</td><td>1</td></tr>
+<tr><td></td><td></td><td></td><td><b>2,258</b></td><td><b>2,058</b></td><td><b>1,083</b></td><td><b>1,032</b></td><td><b>1,330</b></td><td><b>1,193</b></td><td><b>16</b></td><td><b>11</b></td></tr>
+</table>

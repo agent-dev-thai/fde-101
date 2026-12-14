@@ -1,0 +1,66 @@
+<page_number>200</page_number>
+เอสซีจี เคมิคอลส์ (เอสซีจีซี) ณ วันที่ 31 ธันวาคม 2568
+
+บริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน)
+
+<figure>
+แผนภาพแสดงโครงสร้างการถือหุ้นของบริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน) ณ วันที่ 31 ธันวาคม 2568 โดยแบ่งออกเป็นสองสายธุรกิจหลักคือ "สายธุรกิจไวนิล" และ "สายธุรกิจโอเลฟินส์"
+
+**สายธุรกิจไวนิล:**
+*   **TPC:** ถือหุ้น 99.81% ในบริษัท Binh Minh Plastics Joint Stock Company (บริษัทจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศไทย)
+*   **TPC Vina:** ถือหุ้น 70% ในบริษัท PT Berjaya Nawaplastic Indonesia
+*   **VTPC:** ถือหุ้น 72.49% ในบริษัท Chemtech Co., Ltd.
+*   **NPI:** ถือหุ้น 100% ในบริษัท Kras Group Public Company Limited (KRG)
+*   **TPS:** ถือหุ้น 100% ในบริษัท Grand Nawa plastic Myanmar Co., Ltd.
+*   **NIT:** ถือหุ้น 100% ในบริษัท Kras Recycling B.V.
+*   **TPR:** ถือหุ้น 100% ในบริษัท Kras Asia Ltd.
+*   **STPC:** ถือหุ้น 100% ในบริษัท Kras Group Public Company Limited (KRG)
+*   **STPCS:** ถือหุ้น 100% ในบริษัท Kras Recycling B.V.
+*   **TPC-Indo:** ถือหุ้น 100% ในบริษัท Kras Investments B.V.
+
+**สายธุรกิจโอเลฟินส์:**
+*   **ROC:** ถือหุ้น 43.44% ในบริษัท Long Son Petrochemicals Co., Ltd.
+*   **MTT:** ถือหุ้น 25% ในบริษัท PT Nusantara Polymer Solutions
+*   **RPL:** ถือหุ้น 25% ในบริษัท REPCO
+*   **TPE:** ถือหุ้น 75% ในบริษัท RML
+*   **SCGC ICO:** ถือหุ้น 100% ในบริษัท Norsen Research AS
+*   **MOC:** ถือหุ้น 54.73% ในบริษัท Norner Research AS
+
+แผนภาพแสดงความสัดส่วนการถือหุ้นของแต่ละบริษัทในแต่ละสายธุรกิจ โดยใช้สีและตัวเลขเปอร์เซ็นต์กำกับ
+</figure>
+
+**ชื่อบริษัท**
+*   BMP: Binh Minh Plastics Joint Stock Company (บริษัทจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศไทย)
+*   BNI: PT Berjaya Nawaplastic Indonesia
+*   Chemtech: Chemtech Co., Ltd.
+*   CirPlas: บริษัทเซอร์คูล่าร์ พลาส จำกัด
+*   FLOWLAB: บริษัทโฟลว์แล็บ แอนด์ เซอร์วิส จำกัด
+*   GNM: Grand Nawa plastic Myanmar Co., Ltd.
+*   KAT: บริษัทเคชัน เพาเวอร์ จำกัด
+*   KRAS RHV: Recycling Holding Voletam B.V.
+*   KGWG: Krasgroup Vestgeed B.V.
+*   KRAS BELGIUM: Kras Belgium B.V.
+*   KRAS GEMERT: Kras Gemert B.V.
+*   KRAS HVH: Kras Hoek van Holland B.V.
+*   KRAS POLYMERS: Kras Polymers B.V.
+*   KRAS RECYCLING: Kras Recycling B.V.
+*   KRAS INVESTMENT: Kras Investments B.V.
+*   KRAS ASIA: Kras Asia Ltd.
+
+**ชื่อบริษัท**
+*   LSP: Long Son Petrochemicals Co., Ltd.
+*   MOC: บริษัทมานาฑาพูดโอเลฟินส์ จำกัด
+*   MTT: บริษัทมานาฑาพูด แทงค์ เทอร์มินัล จำกัด
+*   NBM: North Binh Minh Plastics Limited Company
+*   NIT: บริษัทนวอินเตอร์เทค จำกัด
+*   Norner AS: Norner Research AS
+*   NPI: Norner Research AS
+*   NPIC: บริษัทนวพลาสติกอุตสาหกรรม จำกัด
+*   NPS: Nawaplastic (Cambodia) Co., Ltd.
+*   PROTECH: PT Nusantara Polymer Solutions
+*   REKS: บริษัทโปรเทค เอ้าท์ซอสซิ่ง จำกัด
+*   REPCO: บริษัทระยองวิศวกรรมและซ่อมบำรุง จำกัด
+*   RIL 1996: บริษัทฮาร์ไอ และ 1996 จำกัด
+*   RMT: บริษัทรับโก เมนเทนแนนซ์ จำกัด
+*   RNV: REPCO NEX (Vietnam) Company Limited
+*   ROC: บริษัทระยองโอเลฟินส์ จำกัด

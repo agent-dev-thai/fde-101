@@ -1,0 +1,50 @@
+<page_header>แบบ 56-1 One Report ประจำปี 2568
+
+237</page_header>
+
+(หน่วย: ล้านบาท)
+
+<table>
+<tr><td colspan="5" style="text-align:center;background-color:#808080;color:#000000">งบการเงินเฉพาะธนาคาร</td></tr>
+<tr><td colspan="5" style="text-align:center;background-color:#C0C0C0">31 ธันวาคม 2567</td></tr>
+<tr>
+<td></td>
+<td style="text-align:center">สินทรัพย์ทางการเงินที่ไม่มีการเพิ่มขึ้นอย่างมีนัยสำคัญของความเสี่ยงด้านเครดิต (12-mth ECL)</td>
+<td style="text-align:center">สินทรัพย์ทางการเงินที่มีการเพิ่มขึ้นอย่างมีนัยสำคัญของความเสี่ยงด้านเครดิต (Lifetime ECL - not credit impaired)</td>
+<td style="text-align:center">สินทรัพย์ทางการเงินที่มีการด้อยค่าด้านเครดิต (Lifetime ECL - credit impaired)</td>
+<td style="text-align:center">รวม</td>
+</tr>
+<tr><td colspan="5"><b>รายการระหว่างธนาคารและตลาดเงิน (สินทรัพย์)</b></td></tr>
+<tr><td>Investment grade</td><td style="text-align:right">45,429</td><td style="text-align:right">188</td><td style="text-align:right">-</td><td style="text-align:right">45,617</td></tr>
+<tr><td>Non-investment grade</td><td style="text-align:right">-</td><td style="text-align:right">3,402</td><td style="text-align:right">-</td><td style="text-align:right">3,402</td></tr>
+<tr><td>ไม่ค้างชำระ</td><td style="text-align:right">486,361</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">486,361</td></tr>
+<tr><td>ค้างชำระ 1 - 30 วัน</td><td style="text-align:right">9</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">9</td></tr>
+<tr><td>ค้างชำระ 31 - 60 วัน</td><td style="text-align:right">-</td><td style="text-align:right">10</td><td style="text-align:right">-</td><td style="text-align:right">10</td></tr>
+<tr><td>รวม</td><td style="text-align:right">531,799</td><td style="text-align:right">3,600</td><td style="text-align:right">-</td><td style="text-align:right">535,399</td></tr>
+<tr><td>หัก ค่าเผื่อผลขาดทุนด้านเครดิตที่คาดว่าจะเกิดขึ้น</td><td style="text-align:right">(801)</td><td style="text-align:right">(6)</td><td style="text-align:right">-</td><td style="text-align:right">(807)</td></tr>
+<tr><td>มูลค่าตามบัญชีสุทธิ</td><td style="text-align:right">530,998</td><td style="text-align:right">3,594</td><td style="text-align:right">-</td><td style="text-align:right">534,592</td></tr>
+<tr><td colspan="5"><b>เงินลงทุนในตราสารหนี้ที่วัดมูลค่าด้วยวิธีราคาทุนตัดจำหน่าย</b></td></tr>
+<tr><td>Investment grade</td><td style="text-align:right">149</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">149</td></tr>
+<tr><td>Non-investment grade</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">36</td><td style="text-align:right">36</td></tr>
+<tr><td>รวม</td><td style="text-align:right">149</td><td style="text-align:right">-</td><td style="text-align:right">36</td><td style="text-align:right">185</td></tr>
+<tr><td>หัก ค่าเผื่อผลขาดทุนด้านเครดิตที่คาดว่าจะเกิดขึ้น</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">(36)</td><td style="text-align:right">(36)</td></tr>
+<tr><td>มูลค่าตามบัญชีสุทธิ</td><td style="text-align:right">149</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">149</td></tr>
+<tr><td colspan="5"><b>เงินลงทุนในตราสารหนี้ที่วัดมูลค่าด้วยมูลค่ายุติธรรมผ่านกำไรขาดทุนเบ็ดเสร็จอื่น</b></td></tr>
+<tr><td>Investment grade</td><td style="text-align:right">335,612</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">335,612</td></tr>
+<tr><td>รวม</td><td style="text-align:right">335,612</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">335,612</td></tr>
+<tr><td>ค่าเผื่อผลขาดทุนด้านเครดิตที่คาดว่าจะเกิดขึ้น</td><td style="text-align:right">(1)</td><td style="text-align:right">-</td><td style="text-align:right">(532)</td><td style="text-align:right">(533)</td></tr>
+<tr><td colspan="5"><b>เงินให้สินเชื่อแก่ลูกหนี้และดอกเบี้ยค้างรับสุทธิ</b></td></tr>
+<tr><td>ไม่ค้างชำระ</td><td style="text-align:right">2,165,235</td><td style="text-align:right">146,709</td><td style="text-align:right">13,277</td><td style="text-align:right">2,325,221</td></tr>
+<tr><td>ค้างชำระ 1 - 30 วัน</td><td style="text-align:right">185,990</td><td style="text-align:right">16,416</td><td style="text-align:right">4,701</td><td style="text-align:right">207,107</td></tr>
+<tr><td>ค้างชำระ 31 - 60 วัน</td><td style="text-align:right">-</td><td style="text-align:right">13,078</td><td style="text-align:right">2,347</td><td style="text-align:right">15,425</td></tr>
+<tr><td>ค้างชำระ 61 - 90 วัน</td><td style="text-align:right">-</td><td style="text-align:right">6,256</td><td style="text-align:right">3,566</td><td style="text-align:right">9,822</td></tr>
+<tr><td>มากกว่า 90 วันขึ้นไป</td><td style="text-align:right">-</td><td style="text-align:right">-</td><td style="text-align:right">68,927</td><td style="text-align:right">68,927</td></tr>
+<tr><td>รวม</td><td style="text-align:right">2,351,225</td><td style="text-align:right">182,459</td><td style="text-align:right">92,818</td><td style="text-align:right">2,626,502</td></tr>
+<tr><td>หัก ค่าเผื่อผลขาดทุนด้านเครดิตที่คาดว่าจะเกิดขึ้น</td><td style="text-align:right">(40,550)</td><td style="text-align:right">(55,989)</td><td style="text-align:right">(69,387)</td><td style="text-align:right">(165,926)</td></tr>
+<tr><td>มูลค่าตามบัญชีสุทธิ</td><td style="text-align:right">2,310,675</td><td style="text-align:right">126,470</td><td style="text-align:right">23,431</td><td style="text-align:right">2,460,576</td></tr>
+<tr><td colspan="5"><b>ภาระผูกพันที่จะให้สินเชื่อและสัญญาค้ำประกันทางการเงิน</b></td></tr>
+<tr><td>ภาระผูกพันที่จะให้สินเชื่อ</td><td style="text-align:right">978,694</td><td style="text-align:right">105,986</td><td style="text-align:right">12,472</td><td style="text-align:right">1,097,152</td></tr>
+<tr><td>สัญญาค้ำประกันทางการเงิน</td><td style="text-align:right">37,369</td><td style="text-align:right">5,719</td><td style="text-align:right">396</td><td style="text-align:right">43,484</td></tr>
+<tr><td>หัก ค่าเผื่อผลขาดทุนด้านเครดิตที่คาดว่าจะเกิดขึ้น</td><td style="text-align:right">(700)</td><td style="text-align:right">(2,697)</td><td style="text-align:right">(1,192)</td><td style="text-align:right">(4,589)</td></tr>
+<tr><td>มูลค่าตามบัญชีสุทธิ</td><td style="text-align:right">1,015,363</td><td style="text-align:right">109,008</td><td style="text-align:right">11,676</td><td style="text-align:right">1,136,047</td></tr>
+</table>

@@ -19,3 +19,7 @@ corpus/emb/
 # u1_recount: PDF, รูปหน้า และข้อความ OCR ทั้งเล่ม สร้างใหม่ได้ด้วย tools/u1_recount.py ไม่ commit
 corpus-v2/raw/
 corpus-v2/ocr-full/
+
+# corpus-v2: text and PDFs are rebuilt from manifest + sources by tools/fetch.py, not committed
+corpus-v2/pages/
+corpus-v2/*.xls

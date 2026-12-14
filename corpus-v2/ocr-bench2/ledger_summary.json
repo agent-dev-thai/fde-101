@@ -1,0 +1,330 @@
+{
+ "akson": {
+  "cell": {
+   "1": {
+    "misread": 1
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "chart": {
+   "1": {
+    "misread": 1
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "name": {
+   "1": {
+    "misread": 2
+   },
+   "2": {
+    "misread": 2
+   }
+  },
+  "unit": {
+   "1": {
+    "misread": 1,
+    "omitted": 1
+   },
+   "2": {
+    "misread": 1,
+    "omitted": 1
+   }
+  },
+  "unit_chars": {
+   "1": {
+    "misread": 1,
+    "omitted": 1
+   },
+   "2": {
+    "misread": 1,
+    "omitted": 1
+   }
+  },
+  "unit_sk": {
+   "1": {
+    "misread": 1
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "unit_sk_chars": {
+   "1": {
+    "misread": 2
+   },
+   "2": {
+    "misread": 2
+   }
+  }
+ },
+ "haiku": {
+  "cell": {
+   "1": {
+    "misread": 10,
+    "omitted": 3
+   },
+   "2": {
+    "misread": 10,
+    "omitted": 4
+   }
+  },
+  "chart": {
+   "1": {
+    "misread": 4
+   },
+   "2": {
+    "misread": 3
+   }
+  },
+  "name": {
+   "1": {
+    "misread": 33
+   },
+   "2": {
+    "misread": 25
+   }
+  },
+  "name_sk": {
+   "1": {
+    "misread": 7
+   },
+   "2": {
+    "misread": 5
+   }
+  },
+  "num": {
+   "2": {
+    "omitted": 1
+   }
+  },
+  "row": {
+   "1": {
+    "misread": 1
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "unit": {
+   "1": {
+    "misread": 8
+   },
+   "2": {
+    "misread": 6
+   }
+  },
+  "unit_chars": {
+   "1": {
+    "misread": 17
+   },
+   "2": {
+    "misread": 6
+   }
+  },
+  "unit_sk": {
+   "2": {
+    "misread": 1
+   }
+  },
+  "unit_sk_chars": {
+   "2": {
+    "misread": 3
+   }
+  }
+ },
+ "opus": {
+  "cell": {
+   "1": {
+    "misread": 2
+   }
+  },
+  "name": {
+   "1": {
+    "misread": 5
+   },
+   "2": {
+    "misread": 6
+   }
+  },
+  "name_sk": {
+   "1": {
+    "misread": 1
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "unit": {
+   "1": {
+    "misread": 3
+   },
+   "2": {
+    "misread": 3
+   }
+  },
+  "unit_chars": {
+   "1": {
+    "misread": 4
+   },
+   "2": {
+    "misread": 4
+   }
+  }
+ },
+ "paxa": {
+  "cell": {
+   "1": {
+    "misread": 33,
+    "omitted": 2
+   },
+   "2": {
+    "misread": 8,
+    "omitted": 1
+   }
+  },
+  "chart": {
+   "1": {
+    "misread": 13
+   },
+   "2": {
+    "misread": 13
+   }
+  },
+  "name": {
+   "1": {
+    "misread": 53
+   },
+   "2": {
+    "misread": 22
+   }
+  },
+  "name_sk": {
+   "1": {
+    "misread": 8
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "num": {
+   "1": {
+    "misread": 2,
+    "omitted": 3
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "num_extra": {
+   "1": {
+    "misread": 2
+   },
+   "2": {
+    "misread": 1
+   }
+  },
+  "row": {
+   "1": {
+    "misread": 5
+   },
+   "2": {
+    "misread": 5
+   }
+  },
+  "unit": {
+   "1": {
+    "misread": 63
+   },
+   "2": {
+    "misread": 47
+   }
+  },
+  "unit_chars": {
+   "1": {
+    "misread": 213
+   },
+   "2": {
+    "misread": 153
+   }
+  },
+  "unit_sk": {
+   "1": {
+    "misread": 23
+   },
+   "2": {
+    "misread": 8
+   }
+  },
+  "unit_sk_chars": {
+   "1": {
+    "misread": 40
+   },
+   "2": {
+    "misread": 16
+   }
+  }
+ },
+ "typhoon": {
+  "cell": {
+   "1": {
+    "misread": 75,
+    "omitted": 35
+   }
+  },
+  "chart": {
+   "1": {
+    "omitted": 39
+   }
+  },
+  "name": {
+   "1": {
+    "misread": 71,
+    "omitted": 17
+   }
+  },
+  "name_sk": {
+   "1": {
+    "misread": 14,
+    "omitted": 6
+   }
+  },
+  "num": {
+   "1": {
+    "misread": 2,
+    "omitted": 40
+   }
+  },
+  "row": {
+   "1": {
+    "misread": 9,
+    "omitted": 9
+   }
+  },
+  "unit": {
+   "1": {
+    "misread": 26,
+    "omitted": 1
+   }
+  },
+  "unit_chars": {
+   "1": {
+    "misread": 56,
+    "omitted": 1
+   }
+  },
+  "unit_sk": {
+   "1": {
+    "misread": 2
+   }
+  },
+  "unit_sk_chars": {
+   "1": {
+    "misread": 3
+   }
+  }
+ }
+}

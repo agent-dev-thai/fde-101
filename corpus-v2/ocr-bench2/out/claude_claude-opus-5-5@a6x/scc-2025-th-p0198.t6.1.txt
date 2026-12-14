@@ -1,0 +1,89 @@
+SFT5
+
+100% SFT6
+
+100% SFT7
+
+100% SFT8
+
+25% SHG<sup>(2)</sup>
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>SCGPS</td><td>บริษัทเอสซีจีพี โซลูชั่น จำกัด *</td></tr>
+<tr><td>PPC</td><td>บริษัทพรีซิชั่น พริ้นท์ จำกัด</td></tr>
+<tr><td>SCGP-T</td><td>บริษัทเอสซีจีพี-ที พลาสติกส์ จำกัด *</td></tr>
+<tr><td>CONIMEX</td><td>บริษัทคอนิเมก จำกัด</td></tr>
+<tr><td>SCGPRP</td><td>บริษัทเอสซีจีพี รีจิด พลาสติกส์ จำกัด *</td></tr>
+<tr><td>VEXCEL</td><td>บริษัทเว็กซ์เซล แพ็ค จำกัด</td></tr>
+<tr><td>HPT</td><td>บริษัทโฮวะ แพ็คเกจจิ้ง (ประเทศไทย) จำกัด <sup>(2)</sup></td></tr>
+<tr><td>TCFP</td><td>บริษัททีซี เฟล็กซิเบิ้ลแพคเกจจิ้ง จำกัด *</td></tr>
+<tr><td>PREPACK</td><td>บริษัทพรีแพค ประเทศไทย จำกัด</td></tr>
+<tr><td>BATICO</td><td>Tin Thanh Packing Joint Stock Company</td></tr>
+<tr><td>SCGPRS</td><td>SCGP Rigid Packaging Solutions Pte. Ltd. *</td></tr>
+<tr><td>DUY TAN</td><td>Duy Tan Plastics Manufacturing Corporation Joint Stock Company</td></tr>
+<tr><td>DTLA</td><td>Duy Tan Long An Co., Ltd.</td></tr>
+<tr><td>DTPM</td><td>Duy Tan Precision Mold Co., Ltd.</td></tr>
+<tr><td>DTBD</td><td>Duy Tan Binh Duong Plastics Co., Ltd.</td></tr>
+<tr><td>MATA</td><td>Mata Plastics Co., Ltd.</td></tr>
+<tr><td>SKIC</td><td>บริษัทสยามคราฟท์อุตสาหกรรม จำกัด</td></tr>
+<tr><td>VKPC</td><td>Vina Kraft Paper Co., Ltd.</td></tr>
+<tr><td>SCGPSS</td><td>SCGP Solutions (Singapore) Pte., Ltd. *</td></tr>
+<tr><td>FAJAR</td><td>PT Fajar Surya Wisesa Tbk.<br>(บริษัทจดทะเบียนในตลาดหลักทรัพย์ประเทศอินโดนีเซีย)</td></tr>
+<tr><td>DAP</td><td>PT Dayasa Aria Prima</td></tr>
+<tr><td>GO-PAK</td><td>Go-Pak UK Limited</td></tr>
+<tr><td>GPVN</td><td>Go-Pak Vietnam Limited</td></tr>
+<tr><td>GPPVN</td><td>Go-Pak Paper Products Vietnam Co., Ltd.</td></tr>
+<tr><td>GPI</td><td>Go-Pak International Co., Ltd.</td></tr>
+<tr><td>IPP</td><td>Interpress Printers Sendirian Berhad <sup>(3)</sup></td></tr>
+<tr><td>SPV</td><td>Starprint Vietnam Joint Stock Company</td></tr>
+<tr><td>LPPM (UK)</td><td>Law Print &amp; Packaging Management Limited</td></tr>
+<tr><td>LPPM (IE)</td><td>Law Print &amp; Packaging Management Limited</td></tr>
+<tr><td>VEM-TH</td><td>บริษัทวีอีเอ็ม (ไทยแลนด์) จำกัด</td></tr>
+<tr><td>UPPC</td><td>United Pulp and Paper Co., Inc.</td></tr>
+<tr><td>UIEC</td><td>United Industrial Energy Corporation * <sup>(4)</sup></td></tr>
+<tr><td>P&amp;S</td><td>P&amp;S Holdings Corporation * <sup>(2)</sup></td></tr>
+<tr><td>TCP</td><td>บริษัทไทยเคนเปเปอร์ จำกัด (มหาชน)</td></tr>
+<tr><td>SCGPE</td><td>บริษัทเอสซีจี เปเปอร์ เอ็นเนอร์ยี่ จำกัด</td></tr>
+<tr><td>IHP</td><td>บริษัทอินเตอร์เนชั่นแนล เฮลธ์แคร์ โปรดักส์ จำกัด *</td></tr>
+<tr><td>DELTALAB GLOBAL</td><td>Deltalab Global, S.L. *</td></tr>
+<tr><td>DELTALAB</td><td>Deltalab, S.L.</td></tr>
+<tr><td>KEYLAB</td><td>Keylab, S.L.U.</td></tr>
+<tr><td>NIRCO</td><td>Nirco, S.L.</td></tr>
+<tr><td>ENFA</td><td>Envases Farmaceuticos S.A.</td></tr>
+</table>
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริ</th></tr>
+<tr><td>EQUILABO</td><td>Equil<br>S.L.U</td></tr>
+<tr><td>BICAPPA</td><td>Bicap</td></tr>
+<tr><td>PPPC</td><td>บริษัท<br>เพเพอ</td></tr>
+<tr><td>TPC</td><td>บริษัท<br>กระด</td></tr>
+<tr><td>SNP</td><td>บริษัท<br>อินดัส</td></tr>
+<tr><td>SFT</td><td>บริษัท</td></tr>
+<tr><td>SFT1</td><td>บริษัท</td></tr>
+<tr><td>SFT2</td><td>บริษัท</td></tr>
+<tr><td>SFT3</td><td>บริษัท</td></tr>
+<tr><td>SFT4</td><td>บริษัท</td></tr>
+<tr><td>SFT5</td><td>บริษัท</td></tr>
+<tr><td>SFT6</td><td>บริษัท</td></tr>
+<tr><td>SFT7</td><td>บริษัท</td></tr>
+<tr><td>SFT8</td><td>บริษัท</td></tr>
+<tr><td>SHG</td><td>บริษัท</td></tr>
+<tr><td>SPEC</td><td>บริษัท</td></tr>
+<tr><td>IVQ</td><td>บริษัท</td></tr>
+<tr><td>PACKWORKS</td><td>บริษัท</td></tr>
+<tr><td>SKIC INTER</td><td>บริษัท</td></tr>
+<tr><td>JORDAN</td><td>Jorda</td></tr>
+<tr><td>STP</td><td>บริษัท</td></tr>
+<tr><td>PEUTE</td><td>Peute</td></tr>
+<tr><td>PPR</td><td>Peute</td></tr>
+<tr><td>PKR</td><td>Peute</td></tr>
+<tr><td>PRI</td><td>Peute</td></tr>
+<tr><td>PPT</td><td>Peute</td></tr>
+<tr><td>PUK</td><td>Peute</td></tr>
+<tr><td>PRS</td><td>Peute</td></tr>
+<tr><td>-</td><td>ReUs</td></tr>
+<tr><td>PI</td><td>Peute</td></tr>
+<tr><td>IP</td><td>Infini</td></tr>
+</table>

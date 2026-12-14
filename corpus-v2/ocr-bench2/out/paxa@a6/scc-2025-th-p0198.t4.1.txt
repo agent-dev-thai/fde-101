@@ -1,0 +1,50 @@
+| | |
+| :--- | :--- |
+| 100% | SFT8 |
+| 25% | SHG(2) |
+
+| ชื่อย่อ | ชื่อบริษัท | ชื่อย่อ |
+| :--- | :--- | :--- |
+| SCGPS | บริษัทเอสซีจีพี โซลูชั่น จำกัด * | EQUILABO |
+| PPC | บริษัทพรีชั่น พรินท์ จำกัด | |
+| SCGP-T | บริษัทเอสซีจีพี-ที พลาสติกส์ จำกัด * | BICAPPA |
+| CONIMEX | บริษัทคอนิเมก จำกัด | PPPC |
+| SCGPRP | บริษัทเอสซีจีพี รีจิด พลาสติกส์ จำกัด * | |
+| VEXCEL | บริษัทเว็กเซล แพ็ค จำกัด | TPC |
+| HPT | บริษัทโฮวะ แพ็คเกจจิ้ง (ประเทศไทย) จำกัด (2) | |
+| TCFP | บริษัททีซีพี เฟล็กซิเบิ้ลแพคเกจจิ้ง จำกัด * | SNP |
+| PREPACK | บริษัทพรีแพค ประเทศไทย จำกัด | |
+| BATICO | Tin Thanh Packing Joint Stock Company | SFT |
+| SCGPRS | SCGP Rigid Packaging Solutions Pte. Ltd. * | SFT1 |
+| DUY TAN | Duy Tan Plastics Manufacturing Corporation | SFT2 |
+| | Joint Stock Company | SFT3 |
+| DTLA | Duy Tan Long An Co., Ltd. | SFT4 |
+| DTPM | Duy Tan Precision Mold Co., Ltd. | SFT5 |
+| DTBD | Duy Tan Binh Duong Plastics Co., Ltd. | SFT6 |
+| MATA | Mata Plastics Co., Ltd. | SFT7 |
+| SKIC | บริษัทสยามคราฟท์อุตสาหกรรม จำกัด | SFT8 |
+| VKPC | Vina Kraft Paper Co., Ltd. | SHG |
+| SCGPSS | SCGP Solutions (Singapore) Pte., Ltd. * | SPEC |
+| FAJAR | PT Fajar Surya Wisesa Tbk. | IVQ |
+| | (บริษัทจดทะเบียนในตลาดหลักทรัพย์ประเทศอินโดนีเซีย) | PACKWORKS |
+| DAP | PT Dayasa Aria Prima | SKIC INTER |
+| GO-PAK | Go-Pak UK Limited | JORDAN |
+| GPVN | Go-Pak Vietnam Limited | STP |
+| GPPVN | Go-Pak Paper Products Vietnam Co., Ltd. | PEUTE |
+| GPI | Go-Pak International Co., Ltd. | PPR |
+| IPP | Interpress Printers Sendirian Berhad (3) | PKR |
+| SPV | Starprint Vietnam Joint Stock Company | PRI |
+| LPPM (UK) | Law Print & Packaging Management Limited | PPT |
+| LPPM (IE) | Law Print & Packaging Management Limited | PUK |
+| VEM-TH | บริษัทวีอีเอ็ม (ไทยแลนด์) จำกัด | PRS |
+| UPPC | United Pulp and Paper Co., Inc. | - |
+| UIEC | United Industrial Energy Corporation * (4) | PI |
+| P&S | P&S Holdings Corporation * (2) | IP |
+| TCP | บริษัทไทยเคนเปเปอร์ จำกัด (มหาชน) | |
+| SCGPE | บริษัทเอสซีจี เปเปอร์ เอ็นเนอร์ยี่ จำกัด | |
+| IHP | บริษัทอินเตอร์เนชั่นแนล เฮลธ์แคร์ โปรดักส์ จำกัด * | |
+| DELTALAB GLOBAL | Deltalab Global, S.L. * | |
+| DELTALAB | Deltalab, S.L. | |
+| KEYLAB | Keylab, S.L.U. | |
+| NIRCO | Nirco, S.L. | |
+| ENFA | Envases Farmaceuticos S.A. | |

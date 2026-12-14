@@ -1,0 +1,230 @@
+{
+ "bcp-2025-th-p0049.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 6.6
+ },
+ "crc-2025-th-p0108.t0.1.txt": {
+  "confidence": 98,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 5.2
+ },
+ "crc-2025-th-p0397.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.9,
+  "model": "AksonOCR-2.0",
+  "px": [
+   2338,
+   1654
+  ],
+  "secs": 4.4
+ },
+ "crc-2025-th-p0409.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 5.2
+ },
+ "crc-2025-th-p0410.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 5.0
+ },
+ "crc-2025-th-p0511.t0.1.txt": {
+  "confidence": 99,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 3.7
+ },
+ "delta-2025-th-p0247.t0.1.txt": {
+  "confidence": 97,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 6.5
+ },
+ "ivl-2025-th-p0205.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 5.7
+ },
+ "mtc-2025-th-p0174.t0.1.txt": {
+  "confidence": 98,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 8.1
+ },
+ "scc-2025-th-p0012.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 5.0
+ },
+ "scc-2025-th-p0335.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 6.4
+ },
+ "scc-2025-th-p0365.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 5.3
+ },
+ "tcap-2025-th-p0379.t0.1.txt": {
+  "confidence": 95,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 4.5
+ },
+ "tcap-2025-th-p0472.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 7.2
+ },
+ "thai-2025-th-p0199.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 200.0,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1653,
+   2339
+  ],
+  "secs": 5.7
+ },
+ "thai-2025-th-p0199.t1.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.6,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1655,
+   2339
+  ],
+  "secs": 7.0
+ },
+ "top-2025-th-p0242.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 200.0,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1700,
+   2200
+  ],
+  "secs": 9.0
+ },
+ "true-2025-th-p0286.t0.1.txt": {
+  "confidence": 98,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 7.5
+ },
+ "wha-2025-th-p0039.t0.1.txt": {
+  "confidence": 100,
+  "credits": 0.25,
+  "date": "2026-12-15",
+  "dpi": 199.8,
+  "model": "AksonOCR-2.0",
+  "px": [
+   1654,
+   2339
+  ],
+  "secs": 5.6
+ }
+}

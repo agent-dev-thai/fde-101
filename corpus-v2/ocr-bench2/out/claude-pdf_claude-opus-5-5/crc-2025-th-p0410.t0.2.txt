@@ -1,0 +1,50 @@
+**บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จํากัด (มหาชน)**
+**หมายเหตุประกอบงบการเงินรวมและงบการเงินเฉพาะกิจการ**
+**สําหรับปีสิ้นสุดวันที่ 31 ธันวาคม พ.ศ. 2568**
+
+<table>
+<thead>
+<tr>
+<th rowspan="3"></th>
+<th rowspan="3">ลักษณะธุรกิจ</th>
+<th colspan="2">สัดส่วนของหุ้นสามัญ<br>ที่ถือโดยกลุ่มกิจการ</th>
+</tr>
+<tr>
+<th>พ.ศ. 2568</th>
+<th>พ.ศ. 2567</th>
+</tr>
+<tr>
+<th>ร้อยละ</th>
+<th>ร้อยละ</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>บริษัท ซีโอแอล จํากัด (มหาชน)</td><td>ให้เช่าคลังสินค้า</td><td>99.74</td><td>99.74</td></tr>
+<tr><td>บริษัท เมพ คอร์ปอเรชั่น จํากัด (มหาชน)</td><td>จําหน่ายหนังสืออิเล็กทรอนิกส์</td><td>55.94</td><td>55.94</td></tr>
+<tr><td>บริษัท ขริง ขริง จํากัด</td><td>พัฒนาซอฟต์แวร์</td><td>55.94</td><td>55.94</td></tr>
+<tr><td>บริษัท ไฮเท็คซ์ อินเตอร์แอคทีฟ จํากัด</td><td>จําหน่ายหนังสืออิเล็กทรอนิกส์</td><td>41.95</td><td>41.95</td></tr>
+<tr><td>บริษัท อินค็อกนิโตแล็บ จํากัด</td><td>บริการด้านไอที</td><td>51.00</td><td>-</td></tr>
+<tr><td>บริษัท ออฟฟิศเมท โลจิสติกส์ จํากัด</td><td>ศูนย์กระจายสินค้า</td><td>99.74</td><td>99.74</td></tr>
+<tr><td>บริษัท ออฟฟิศเมท ออมนิแฟรนไชส์ จํากัด</td><td>บริการให้คําปรึกษา</td><td>99.74</td><td>99.74</td></tr>
+<tr><td>บริษัท เอ็มพี ซินเนอร์จี จํากัด</td><td>ผลิตและจัดจําหน่ายเฟอร์นิเจอร์</td><td>59.99</td><td>59.99</td></tr>
+<tr><td>บริษัท ฟิวเจอร์พลัส จํากัด<br>(อยู่ระหว่างกระบวนการชําระบัญชี)</td><td>ให้สิทธิแฟรนไชส์เครื่องเขียน</td><td>99.74</td><td>99.74</td></tr>
+<tr><td>บริษัท เซ็นทรัล และ มัทสึโมโตะ คิโยชิ จํากัด</td><td>ค้าปลีก</td><td>51.00</td><td>51.00</td></tr>
+<tr><td>บริษัท เซ็นทรัล ฟู้ด มินิมาร์เก็ต จํากัด</td><td>ร้านสะดวกซื้อและ<br>ร้านค้าสมาชิกธุรกิจ</td><td>99.99</td><td>99.99</td></tr>
+<tr><td>บริษัท เซ็นทรัล ฟู้ด รีเทล อีคอมเมิร์ซ จํากัด</td><td>อีคอมเมิร์ซ</td><td>99.96</td><td>99.96</td></tr>
+<tr><td>บริษัท เซ็นทรัล ฟู้ด โฮลเซลล์ จํากัด</td><td>ค้าปลีกและค้าส่ง</td><td>99.99</td><td>99.99</td></tr>
+<tr><td>บริษัท ท็อปส์ วีต้า เซอร์วิส จํากัด</td><td>จําหน่ายสินค้าเพื่อสุขภาพ</td><td>-</td><td>99.99</td></tr>
+<tr><td>Central Retail Corporation (Vietnam)<br>Joint Stock Company</td><td>ห้างสรรพสินค้า</td><td>99.99</td><td>99.99</td></tr>
+<tr><td>CRC Sports (Vietnam) Joint Stock Company</td><td>ไม่มีการประกอบธุรกิจ</td><td>99.35</td><td>99.35</td></tr>
+<tr><td>Robinson Department Store (Vietnam)<br>Joint Stock Company</td><td>ห้างสรรพสินค้า</td><td>98.39</td><td>98.39</td></tr>
+<tr><td>CMG Vietnam Company Limited</td><td>ห้างสรรพสินค้า</td><td>99.99</td><td>99.99</td></tr>
+<tr><td>NKT New Solution and Technology Development<br>Investment Joint Stock Company</td><td>ไม่มีการประกอบธุรกิจ</td><td>99.36</td><td>99.36</td></tr>
+<tr><td>Nguyen Kim Modern Trade Development<br>Investment Joint Stock Company</td><td>ลงทุน</td><td>99.36</td><td>99.36</td></tr>
+<tr><td>Nguyen Kim Trading Joint Stock Company</td><td>ลงทุน</td><td>99.36</td><td>99.36</td></tr>
+<tr><td>Sai Gon Industrial Corporation</td><td>อสังหาริมทรัพย์</td><td>97.91</td><td>97.91</td></tr>
+<tr><td>Nguyen Kim Can Tho One Member Company Limited</td><td>ลงทุน</td><td>99.36</td><td>99.36</td></tr>
+<tr><td>Nguyen Kim Central Trading One Member<br>Company Limited</td><td>ค้าปลีก</td><td>99.36</td><td>99.36</td></tr>
+<tr><td>Nguyen Kim Binh Duong One Member Company Limited</td><td>อสังหาริมทรัพย์</td><td>99.36</td><td>99.36</td></tr>
+</tbody>
+</table>
+
+409

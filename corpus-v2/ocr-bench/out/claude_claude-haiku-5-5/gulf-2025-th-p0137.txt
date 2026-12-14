@@ -1,0 +1,69 @@
+<table>
+<tr><td>GLNG</td><td>บริษัท กัลฟ์ แอลเอ็นจี จำกัด</td></tr>
+<tr><td>GLNGI</td><td>Gulf LNG International Pte. Ltd.</td></tr>
+<tr><td>GLNGT</td><td>Gulf LNG Trading Pte. Ltd.</td></tr>
+<tr><td>GMP</td><td>บริษัท กัลฟ์ เอ็มพี จำกัด</td></tr>
+<tr><td>GMP1</td><td>บริษัท กัลฟ์ เอ็มพี1 จำกัด</td></tr>
+<tr><td>GMPWHA1</td><td>บริษัท กัลฟ์ เอ็มพี ดับบลิวเอชเอ1 จำกัด</td></tr>
+<tr><td>GMTP</td><td>บริษัท กัลฟ์ เอ็มทีพี แอลเอ็นจี เทอร์มินอล จำกัด</td></tr>
+<tr><td>GNC</td><td>บริษัท กัลฟ์ เอ็นซี จำกัด</td></tr>
+<tr><td>GNK2</td><td>บริษัท กัลฟ์ เจพี เอ็นเคทู จำกัด</td></tr>
+<tr><td>GNLL</td><td>บริษัท กัลฟ์ เจพี เอ็นแอลแอล จำกัด</td></tr>
+<tr><td>GNLL2</td><td>บริษัท กัลฟ์ เอ็นแอลแอล2 จำกัด</td></tr>
+<tr><td>GNNK</td><td>บริษัท กัลฟ์ เจพี เอ็นเอ็นเค จำกัด</td></tr>
+<tr><td>GNP</td><td>บริษัท กรีนเวชั่น เพาเวอร์ จำกัด</td></tr>
+<tr><td>GNPM</td><td>บริษัท กัลฟ์ เอ็นพีเอ็ม จำกัด</td></tr>
+<tr><td>GNRV1</td><td>บริษัท กัลฟ์ เอ็นอาร์วี1 จำกัด</td></tr>
+<tr><td>GNRV2</td><td>บริษัท กัลฟ์ เอ็นอาร์วี2 จำกัด</td></tr>
+<tr><td>GNS</td><td>บริษัท กัลฟ์ เจพี เอ็นเอส จำกัด</td></tr>
+<tr><td>GOE2</td><td>บริษัท กันกุล วัน เอ็นเนอร์ยี่ 2 จำกัด</td></tr>
+<tr><td>GOP</td><td>บริษัท กรีนวันเพาเวอร์ จำกัด</td></tr>
+<tr><td>GPC</td><td>บริษัท จีพีซี อินเตอร์เนชั่นแนล เทอร์มินอล จำกัด</td></tr>
+<tr><td>GPD</td><td>บริษัท กัลฟ์ พีดี จำกัด</td></tr>
+<tr><td>GPGS</td><td>บริษัท กัลฟ์ เพาเวอร์ เจเนอเรชั่น เซอร์วิสเซส จำกัด</td></tr>
+<tr><td>GPL</td><td>บริษัท กัลฟ์ พอร์ต แอนด์ โลจิสติกส์ จำกัด</td></tr>
+<tr><td>GR</td><td>บริษัท กัลฟ์ รีซอร์สเซส จำกัด</td></tr>
+<tr><td>GRE</td><td>บริษัท กัลฟ์ รีนิวเอเบิล เอ็นเนอร์ยี่ จำกัด (เดิมชื่อบริษัท กัลฟ์ เอ็นเนอร์ยี อินเตอร์เนชั่นแนล จำกัด)</td></tr>
+<tr><td>GSA</td><td>บริษัท จีเอสเอ ดาต้า เซนเตอร์ จำกัด</td></tr>
+<tr><td>GSA Holdings</td><td>บริษัท จีเอสเอ โฮลดิ้งส์ จำกัด</td></tr>
+<tr><td>GSA01</td><td>บริษัท จีเอสเอ ดาต้า เซนเตอร์ 01 จำกัด</td></tr>
+<tr><td>GSA02</td><td>บริษัท จีเอสเอ ดาต้า เซนเตอร์ 02 จำกัด</td></tr>
+</table>
+
+<table>
+<tr><td>GSA03</td><td>บริษัท จีเอสเอ ดาต้า เซนเตอร์ 03 จำกัด</td></tr>
+<tr><td>GSBV / Gulf Solar BV</td><td>บริษัท กัลฟ์ โซล่าร์ บีวี จำกัด</td></tr>
+<tr><td>GSE</td><td>บริษัท กรีนซัน เอ็นเนอร์ยี่ จำกัด</td></tr>
+<tr><td>GSKKS / Gulf Solar KKS</td><td>บริษัท กัลฟ์ โซล่าร์ เคเคเอส จำกัด</td></tr>
+<tr><td>GSL / Gulf Solar</td><td>บริษัท กัลฟ์ โซล่าร์ จำกัด</td></tr>
+<tr><td>GSPG</td><td>บริษัท กันกุล โซลาร์ พาวเวอร์เจน จำกัด</td></tr>
+<tr><td>GSRC</td><td>บริษัท กัลฟ์ เอสอาร์ซี จำกัด</td></tr>
+<tr><td>GSTS1 / Gulf Solar TS1</td><td>บริษัท กัลฟ์ โซล่าร์ ทีเอส1 จำกัด</td></tr>
+<tr><td>GSTS2 / Gulf Solar TS2</td><td>บริษัท กัลฟ์ โซล่าร์ ทีเอส2 จำกัด</td></tr>
+<tr><td>GTLC</td><td>บริษัท กัลฟ์ เจพี ทีแอลซี จำกัด</td></tr>
+<tr><td>GTN1</td><td>Gulf Tay Ninh 1 Joint Stock Company</td></tr>
+<tr><td>GTN2</td><td>Gulf Tay Ninh 2 Joint Stock Company</td></tr>
+<tr><td>GTR4 / Outer Dowsing</td><td>Outer Dowsing Offshore Wind Project</td></tr>
+<tr><td>GTR4 Holdings</td><td>GT R4 Holdings Ltd.</td></tr>
+<tr><td>GTS1</td><td>บริษัท กัลฟ์ ทีเอส1 จำกัด</td></tr>
+<tr><td>GTS2</td><td>บริษัท กัลฟ์ ทีเอส2 จำกัด</td></tr>
+<tr><td>GTS3</td><td>บริษัท กัลฟ์ ทีเอส3 จำกัด</td></tr>
+<tr><td>GTS4</td><td>บริษัท กัลฟ์ ทีเอส4 จำกัด</td></tr>
+<tr><td>Gulf Advisory</td><td>บริษัท กัลฟ์ แอดไวเซอรี่ เซอร์วิสเซส จำกัด</td></tr>
+<tr><td>Gulf Binance</td><td>บริษัท กัลฟ์ ไบแนนซ์ จำกัด</td></tr>
+<tr><td>Gulf Edge</td><td>บริษัท กัลฟ์ เอดจ์ จำกัด</td></tr>
+<tr><td>Gulf Edge Services</td><td>บริษัท กัลฟ์ เอดจ์ เซอร์วิสเซส จำกัด</td></tr>
+<tr><td>Gulf Hydro</td><td>บริษัท กัลฟ์ ไฮโดรเพาเวอร์ จำกัด</td></tr>
+<tr><td>Gulf Hydro Holdings</td><td>Gulf Hydropower Holdings Pte. Ltd.</td></tr>
+<tr><td>Gulf Innova</td><td>บริษัท กัลฟ์ อินโนวา จำกัด</td></tr>
+<tr><td>Gulf Mauritius</td><td>Gulf Energy Mauritius Co., Ltd.</td></tr>
+<tr><td>Gulf Pattani Green</td><td>บริษัท กัลฟ์ ปัตตานี กรีน จำกัด</td></tr>
+<tr><td>Gulf USA</td><td>Gulf Energy USA, LLC</td></tr>
+<tr><td>Gulf Ventures</td><td>บริษัท กัลฟ์ เวนเจอร์ส จำกัด</td></tr>
+</table>
+
+GULF
+
+การประกอบธุรกิจ และผลประกอบการ | การดำเนินธุรกิจ อย่างยั่งยืน | ข้อมูลอื่น ๆ | เอกสารแนบ
+
+270 แบบ 56-1 One Report 2568 (รายงานประจำปี) 271

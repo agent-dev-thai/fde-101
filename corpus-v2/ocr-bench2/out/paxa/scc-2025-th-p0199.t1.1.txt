@@ -1,0 +1,29 @@
+201
+
+# สายธุรกิจอื่น
+
+<figure>Organizational chart showing various business entities and their ownership percentages</figure>
+
+| ชื่อย่อ | ชื่อบริษัท | ชื่อย่อ | ชื่อบริษัท |
+| :--- | :--- | :--- | :--- |
+| RPL | บริษัทระยองโอเลฟินส์ จำกัด | TPC Vina | TPC Vina Plastic and Chemical Corporation Ltd. |
+| SCG Chem (S) | SCG Chemicals (Singapore) Pte. Ltd. | TPE | บริษัทไทยโพลีเอททีลีน จำกัด |
+| SCGC ICO | บริษัทเอสซีจีซี ไอโค พอลิเมอร์ จำกัด | TPR | บริษัททีพีซี เพลส เรซิน จำกัด |
+| SCGCHTS | SCG Chemicals Trading (Singapore) Pte. Ltd. | TPS | บริษัทโทเทิลเพลนท์เซอร์วิส จำกัด |
+| SCGN AS | SCGN AS | TUBAN PETRO | Tuban Petrochemicals Pte. Ltd. |
+| SENFI Norway | SENFI Norway AS | VSCG | บริษัททีวนา เอสซีจี เคมิคอลส์ จำกัด |
+| SENFI SWISS | SENFI Swiss GmbH | VTPC | Viet-Thai Plastchem Co., Ltd. |
+| SENFI UK | SENFI UK Limited | WTE | บริษัทดับเบิ้ลยู ที อี จำกัด |
+| SENFI Ventures | บริษัทเซนฟาย เวนเจอร์ส จำกัด | Xplore | Xplore S.R.L. |
+| SIRPLASTE | Sirplaste - Sociedade Industrial | TPCH | บริษัททีมพลาส เคมีคอล จำกัด |
+| | de Recuperados de Plástico, S.A. | TPCJ | Teamplas Chemical Japan Company Limited |
+| SMH | บริษัทเอสเอ็มเอช จำกัด | TPCS | บริษัททีมพลาส เซอร์คูลาร์ โซลูชั่นส์ จำกัด |
+| STPC | บริษัทสยาม ทีพีซี จำกัด | TPRD | บริษัททีมพลาส อาร์ แอนด์ ดี จำกัด |
+| TEXPLORE | บริษัทเท็กซ์พลอร์ จำกัด | | |
+| TPC | บริษัทไทยพลาสติกและเคมีภัณฑ์ จำกัด (มหาชน) | | |
+| STPCS | Siam TPC (Singapore) Pte. Ltd. | | |
+| TPC - Indo | PT TPC Indo Plastic and Chemicals | | |
+
+หมายเหตุ
+บริษัทปูนซิเมนต์ไทย จำกัด (มหาชน) เป็นผู้ถือหุ้นบริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน)
+อยู่ที่สัดส่วนร้อยละ 100

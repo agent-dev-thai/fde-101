@@ -1,0 +1,107 @@
+100% SCGPRS*
+
+100% DUY TAN
+
+100% DTLA
+
+100% DTPM
+
+100% DTBD
+
+100% MATA
+
+97% PRIMACORR
+
+99.9% INDORIS
+
+99.9% INDOCORR
+
+100% TCGS*
+
+60% MYPAK
+
+40%
+
+86.5% INTAN
+
+86.5% BAHANA
+
+86.5% RAPIPACK
+
+94.1% SOVI
+
+100% SCGPS*
+
+100% PPC
+
+68.3% IPP<sup>(3)</sup>
+
+70% SPV
+
+100% LPPM (UK)
+
+100% LPPM (IE)
+
+16.8%
+
+58% UPPC
+
+100% UIEC\* <sup>(4)</sup>
+
+40% P&S\*<sup>(2)</sup>
+
+98.2% TCP
+
+100% SCGPE
+
+100% IHP*
+
+89.1% DELTALAB GLOBAL*
+
+100% DELTALAB
+
+100% KEYLAB
+
+100% NIRCO
+
+100% ENFA
+
+100% EQUILABO
+
+85% BICAPPA
+
+26.5% VEM-TH
+
+63.5%
+
+<table>
+<thead>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+</thead>
+<tbody>
+<tr><td>TCG</td><td>บริษัทกลุ่มสยามบรรจุภัณฑ์ จำกัด</td></tr>
+<tr><td>TCKK</td><td>บริษัทไทยคอนเทนเนอร์ขอนแก่น จำกัด</td></tr>
+<tr><td>TCRY</td><td>บริษัทไทยคอนเทนเนอร์ระยอง จำกัด</td></tr>
+<tr><td>TWN</td><td>บริษัทตะวันนาบรรจุภัณฑ์ จำกัด</td></tr>
+<tr><td>ORIENT</td><td>บริษัทโอเรียนท์คอนเทนเนอร์ จำกัด</td></tr>
+<tr><td>DYNA</td><td>บริษัทไดน่า แพคส์ จำกัด <sup>(1)</sup></td></tr>
+<tr><td>D-IN</td><td>บริษัทดี อิน แพค จำกัด <sup>(1)</sup></td></tr>
+<tr><td>VCPC</td><td>Vina Corrugated Packaging Co., Ltd.</td></tr>
+<tr><td>PRIMACORR</td><td>PT Primacorr Mandiri</td></tr>
+<tr><td>INDORIS</td><td>PT Indoris Printingdo</td></tr>
+<tr><td>INDOCORR</td><td>PT Indocorr Packaging Cikarang</td></tr>
+<tr><td>TCGS</td><td>TCG Solutions Pte. Ltd.*</td></tr>
+<tr><td>SOVI</td><td>Bien Hoa Packaging Joint Stock Company</td></tr>
+<tr><td>INTAN</td><td>PT Indonesia Dirtajaya Aneka Industri Box</td></tr>
+<tr><td>BAHANA</td><td>PT Bahana Buana Box</td></tr>
+<tr><td>RAPIPACK</td><td>PT Rapipack Asritama</td></tr>
+<tr><td>MYPAK</td><td>PT Prokemas Adhikari Kreasi</td></tr>
+</tbody>
+</table>
+
+**หมายเหตุ:** \*Holding Company
+
+1. DYNA และ D-IN ได้ดำเนินการโอนกิจการทั้งหมดให้แก่ ORIENT เมื่อวันที่ 1 พฤศจิกายน 2563 และได้จดทะเบียนเลิกบริษัทกับกรมพัฒนาธุรกิจการค้า กระทรวงพาณิชย์ เมื่อวันที่ 22 ธันวาคม 2563 ปัจจุบันอยู่ในระหว่างการชำระบัญชี
+2. บริษัทร่วม
+3. SCGPSS มีสิทธิออกเสียงใน IPP รวมทั้งสิ้นร้อยละ 68.3 ของสิทธิออกเสียงทั้งหมดของ IPP เนื่องจากหุ้นบางส่วนที่ SCGPSS ถือใน IPP เป็นหุ้นบุริมสิทธิที่ไม่มีสิทธิออกเสียง
+4. UIEC ได้จดทะเบียนหยุดดำเนินธุรกิจแล้ว เมื่อวันที่ 24 เมษายน 2540

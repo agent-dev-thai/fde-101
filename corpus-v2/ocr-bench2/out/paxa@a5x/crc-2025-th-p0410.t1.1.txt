@@ -1,0 +1,29 @@
+| | | | |
+|---|---|---|---|
+| บริษัท เอ็มพี ชันเนอร์จ จำกัด | ผลิตและจัดจำหน่ายเฟอร์นิเจอร์ | 59.99 | 59.99 |
+| บริษัท ฟิวเจอร์พลัส จำกัด | | | |
+| (อยู่ระหว่างกระบวนการชำระบัญชี) | ให้สิทธิแฟรนไชส์เครื่องเขียน | 99.74 | 99.74 |
+| บริษัท เซ็นทรัล และ มัทสึโมโตะ คิโยชิ จำกัด | ค้าปลีก | 51.00 | 51.00 |
+| บริษัท เซ็นทรัล ฟู้ด มินิมาร์เก็ต จำกัด | ร้านสะดวกซื้อและ | | |
+| | ร้านค้าสมาชิกธุรกิจ | 99.99 | 99.99 |
+| บริษัท เซ็นทรัล ฟู้ด รีเทล อีคอมเมิร์ซ จำกัด | อีคอมเมิร์ซ | 99.96 | 99.96 |
+| บริษัท เซ็นทรัล ฟู้ด โฮลเซลล์ จำกัด | ค้าปลีกและค้าส่ง | 99.99 | 99.99 |
+| บริษัท ท็อปส์ วีต้า เซอร์วิส จำกัด | จำหน่ายสินค้าเพื่อสุขภาพ | - | 99.99 |
+| Central Retail Corporation (Vietnam) | | | |
+| Joint Stock Company | ห้างสรรพสินค้า | 99.99 | 99.99 |
+| CRC Sports (Vietnam) Joint Stock Company | ไม่มีการประกอบธุรกิจ | 99.35 | 99.35 |
+| Robinson Department Store (Vietnam) | | | |
+| Joint Stock Company | ห้างสรรพสินค้า | 98.39 | 98.39 |
+| CMG Vietnam Company Limited | ห้างสรรพสินค้า | 99.99 | 99.99 |
+| NKT New Solution and Technology Development | | | |
+| Investment Joint Stock Company | ไม่มีการประกอบธุรกิจ | 99.36 | 99.36 |
+| Nguyen Kim Modern Trade Development | | | |
+| Investment Joint Stock Company | ลงทุน | 99.36 | 99.36 |
+| Nguyen Kim Trading Joint Stock Company | ลงทุน | 99.36 | 99.36 |
+| Sai Gon Industrial Corporation | อสังหาริมทรัพย์ | 97.91 | 97.91 |
+| Nguyen Kim Can Tho One Member Company Limited | ลงทุน | 99.36 | 99.36 |
+| Nguyen Kim Central Trading One Member | | | |
+| Company Limited | ค้าปลีก | 99.36 | 99.36 |
+| Nguyen Kim Binh Duong One Member Company Limited | อสังหาริมทรัพย์ | 99.36 | 99.36 |
+
+409

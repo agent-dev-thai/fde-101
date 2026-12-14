@@ -1,0 +1,55 @@
+200
+
+เอสซีจี เคมิคอลส์ (เอสซีจีซี) ณ วันที่ 31 ธันวาคม 2568
+
+```mermaid
+graph TD
+    A["บริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน)"]
+    A --> B["สายธุรกิจไวนิล"]
+    A --> C["สายธุรกิจโอเลฟินส์"]
+    B -->|"99.81%"| TPC["TPC"]
+    C -->|"43.44%"| ROC["ROC"]
+    C -->|"87%"| SCGCICO["SCGC ICO"]
+    TPC -->|"7.1%"| ROC
+    ROC -->|"25%"| MTT["MTT"]
+    MTT -->|"65%"| TPE["TPE"]
+    ROC -->|"25%"| RPL["RPL"]
+    MTT -->|"75%"| RPL
+    SCGCICO -->|"100%"| TPE
+    TPC -->|"70%"| TPCVina["TPC Vina"]
+    TPC -->|"72.49%"| VTPC["VTPC"]
+    TPC -->|"100%"| NPI["NPI"]
+    TPC -->|"100%"| TPS["TPS"]
+    C -->|"54.73%"| MOC["MOC"]
+    NPI -->|"100%"| NIT["NIT"]
+    TPS -->|"100%"| TPR["TPR"]
+    TPR -->|"100%"| STPC["STPC"]
+    NPI -->|"60%"| NPIC["NPIC"]
+    STPC -->|"100%"| STPCS["STPCS"]
+    NPI -->|"80%"| GNM["GNM"]
+    STPCS -->|"100%"| TPCIndo["TPC-Indo"]
+    NPI -->|"51%"| BNI["BNI"]
+    NPI -->|"54.99%"| BMP["BMP"]
+    BMP -->|"100%"| NBM["NBM"]
+```
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>BMP</td><td>Binh Minh Plastics Joint Stock Company (บริษัทจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศเวียดนาม)</td><td>LSP</td><td>Long Son Petrochemicals Co., Ltd.</td></tr>
+<tr><td>BNI</td><td>PT Berjaya Nawaplastic Indonesia</td><td>MOC</td><td>บริษัทมาบตาพุดโอเลฟินส์ จำกัด</td></tr>
+<tr><td>Chemtech</td><td>Chemtech Co., Ltd.</td><td>MTT</td><td>บริษัทมาบตาพุด แทงค์ เทอร์มินัล จำกัด</td></tr>
+<tr><td>CirPlas</td><td>บริษัทเซอร์คูลาร์ พลาส จำกัด</td><td>NBM</td><td>North Binh Minh Plastics Limited Company</td></tr>
+<tr><td>FLOWLAB</td><td>บริษัทโฟลว์แล็บ แอนด์ เซอร์วิส จำกัด</td><td>NIT</td><td>บริษัทนวอินเตอร์เทค จำกัด</td></tr>
+<tr><td>GNM</td><td>Grand Nawaplastic Myanmar Co., Ltd.</td><td>Norner AS</td><td>Norner AS</td></tr>
+<tr><td>KAT</td><td>บริษัทเคชั่น เพาเวอร์ จำกัด</td><td>Norner Research</td><td>Norner Research AS</td></tr>
+<tr><td>KRAS RHV</td><td>Recycling Holding Volendam B.V.</td><td>NPI</td><td>บริษัทนวพลาสติกอุตสาหกรรม จำกัด</td></tr>
+<tr><td>KGVG</td><td>Krasgroup Vastgoed B.V.</td><td>NPIC</td><td>Nawaplastic (Cambodia) Co., Ltd.</td></tr>
+<tr><td>KRAS BELGIUM</td><td>Kras Belgium B.V.</td><td>NPS</td><td>PT Nusantara Polymer Solutions</td></tr>
+<tr><td>KRAS GEMERT</td><td>Kras Gemert B.V.</td><td>PROTECH</td><td>บริษัทโปรเทค เอ้าท์ซอสซิ่ง จำกัด</td></tr>
+<tr><td>KRAS HVH</td><td>Kras Hoek van Holland B.V.</td><td>REKS</td><td>REKS L.L.C.</td></tr>
+<tr><td>KRAS POLYMERS</td><td>Kras Polymers B.V.</td><td>REPCO</td><td>บริษัทระยองวิศวกรรมและซ่อมบำรุง จำกัด</td></tr>
+<tr><td>KRAS RECYCLING</td><td>Kras Recycling B.V.</td><td>RIL 1996</td><td>บริษัทอาร์ ไอ แอล 1996 จำกัด</td></tr>
+<tr><td>KRAS INVESTMENT</td><td>Kras Investments B.V.</td><td>RMT</td><td>บริษัทเร็ปโก เมนเทนแนนซ์ จำกัด</td></tr>
+<tr><td>KRAS ASIA</td><td>Kras Asia Ltd.</td><td>RNV</td><td>REPCO NEX (Vietnam) Company Limited</td></tr>
+<tr><td></td><td></td><td>ROC</td><td>บริษัทระยองโอเลฟินส์ จำกัด</td></tr>
+</table>

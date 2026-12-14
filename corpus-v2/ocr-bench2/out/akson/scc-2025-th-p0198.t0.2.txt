@@ -1,0 +1,107 @@
+198
+
+เอสซีจีพี ณ วันที่ 31 ธันวาคม 2568
+
+บริษัทเอสซีจี แพคเกจจิ้ง จำกัด (มหาชน)
+
+สายธุรกิจบรรจุภัณฑ์แบบครบวงจร
+
+```mermaid
+flowchart TD
+    A["บริษัทเอสซีจี แพคเกจจิ้ง จำกัด (มหาชน)"]
+    A -->|"70%"| TCG["TCG"]
+    A -->|"51%"| SCGPT["SCGP-T*"]
+    A -->|"100%"| SKIC["SKIC"]
+
+    TCG -->|"100%"| TCKK["TCKK"]
+    TCG -->|"100%"| TCRY["TCRY"]
+    TCG -->|"72%"| TWN["TWN"]
+    TCG -->|"100%"| ORIENT["ORIENT"]
+    TCG -->|"100%"| DYNA["DYNA(1)"]
+    DYNA -->|"100%"| DIN["D-IN(1)"]
+    TCG -->|"100%"| VCPC["VCPC"]
+    TCG -->|"97%"| PRIMACORR["PRIMACORR"]
+    TCG -->|"99.9%"| INDORIS["INDORIS"]
+    TCG -->|"99.9%"| INDOCORR["INDOCORR"]
+    TCG -->|"100%"| TCGS["TCGS*"]
+    TCG -->|"60%"| MYPAK["MYPAK"]
+    TCG -->|"86.5%"| INTAN["INTAN"]
+    TCG -->|"86.5%"| BAHANA["BAHANA"]
+    TCG -->|"86.5%"| RAPIPACK["RAPIPACK"]
+    TCG -->|"94.1%"| SOVI["SOVI"]
+    TCG -->|"100%"| SCGPS["SCGPS*"]
+    SCGPS -->|"100%"| PPC["PPC"]
+
+    SCGPT -->|"75%"| CONIMEX["CONIMEX"]
+    SCGPT -->|"100%"| SCGPRP["SCGPRP*"]
+    SCGPRP -->|"100%"| VEXCEL["VEXCEL"]
+    SCGPRP -->|"25%"| HPT["HPT(2)"]
+    SCGPT -->|"75%"| TCFP["TCFP*"]
+    TCFP -->|"99.8%"| PREPACK["PREPACK"]
+    TCFP -->|"99.9%"| BATICO["BATICO"]
+    SCGPT -->|"100%"| SCGPRS["SCGPRS*"]
+    SCGPRS -->|"100%"| DUYTAN["DUY TAN"]
+    DUYTAN -->|"100%"| DTLA["DTLA"]
+    DUYTAN -->|"100%"| DTPM["DTPM"]
+    DUYTAN -->|"100%"| DTBD["DTBD"]
+    DUYTAN -->|"100%"| MATA["MATA"]
+
+    SKIC -->|"70%"| VKPC["VKPC"]
+    SKIC -->|"87%"| SCGPSS["SCGPSS*"]
+    A -->|"13%"| SCGPSS
+    SCGPSS -->|"59.9%"| FAJAR["FAJAR"]
+    A -->|"39.9%"| FAJAR
+    FAJAR -->|"100%"| DAP["DAP"]
+    SKIC -->|"100%"| GOPAK["GO-PAK"]
+    GOPAK -->|"100%"| GPVN["GPVN"]
+    GOPAK -->|"100%"| GPPVN["GPPVN"]
+    GOPAK -->|"100%"| GPI["GPI"]
+    SKIC -->|"68.3%"| IPP["IPP(3)"]
+    SKIC -->|"70%"| SPV["SPV"]
+    SKIC -->|"100%"| LPPMUK["LPPM (UK)"]
+    LPPMUK -->|"100%"| LPPMIE["LPPM (IE)"]
+    SKIC -->|"16.8%"| UPPC["UPPC"]
+    SKIC -->|"58%"| UPPC
+    UPPC -->|"100%"| UIEC["UIEC* (4)"]
+    SKIC -->|"40%"| PS["P&S* (2)"]
+    SKIC -->|"98.2%"| TCP["TCP"]
+    SKIC -->|"100%"| SCGPE["SCGPE"]
+    SKIC -->|"100%"| IHP["IHP*"]
+    IHP -->|"89.1%"| DELTALABGLOBAL["DELTALAB GLOBAL*"]
+    DELTALABGLOBAL -->|"100%"| DELTALAB["DELTALAB"]
+    DELTALAB -->|"100%"| KEYLAB["KEYLAB"]
+    DELTALAB -->|"100%"| NIRCO["NIRCO"]
+    DELTALAB -->|"100%"| ENFA["ENFA"]
+    DELTALAB -->|"100%"| EQUILABO["EQUILABO"]
+    DELTALAB -->|"85%"| BICAPPA["BICAPPA"]
+    SKIC -->|"26.5%"| VEMTH["VEM-TH"]
+    SKIC -->|"63.5%"| VEMTH
+```
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>TCG</td><td>บริษัทกลุ่มสยามบรรจุภัณฑ์ จำกัด</td></tr>
+<tr><td>TCKK</td><td>บริษัทไทยคอนเทนเนอร์ขอนแก่น จำกัด</td></tr>
+<tr><td>TCRY</td><td>บริษัทไทยคอนเทนเนอร์ระยอง จำกัด</td></tr>
+<tr><td>TWN</td><td>บริษัทตะวันนาบรรจุภัณฑ์ จำกัด</td></tr>
+<tr><td>ORIENT</td><td>บริษัทโอเรียนท์คอนเทนเนอร์ จำกัด</td></tr>
+<tr><td>DYNA</td><td>บริษัทไดน่า แพคส์ จำกัด (1)</td></tr>
+<tr><td>D-IN</td><td>บริษัทดี อิน แพค จำกัด (1)</td></tr>
+<tr><td>VCPC</td><td>Vina Corrugated Packaging Co., Ltd.</td></tr>
+<tr><td>PRIMACORR</td><td>PT Primacorr Mandiri</td></tr>
+<tr><td>INDORIS</td><td>PT Indoris Printingdo</td></tr>
+<tr><td>INDOCORR</td><td>PT Indocorr Packaging Cikarang</td></tr>
+<tr><td>TCGS</td><td>TCG Solutions Pte. Ltd.*</td></tr>
+<tr><td>SOVI</td><td>Bien Hoa Packaging Joint Stock Company</td></tr>
+<tr><td>INTAN</td><td>PT Indonesia Dirtajaya Aneka Industri Box</td></tr>
+<tr><td>BAHANA</td><td>PT Bahana Buana Box</td></tr>
+<tr><td>RAPIPACK</td><td>PT Rapipack Asritama</td></tr>
+<tr><td>MYPAK</td><td>PT Prokemas Adhikari Kreasi</td></tr>
+</table>
+
+หมายเหตุ: *Holding Company
+
+1. DYNA และ D-IN ได้ดำเนินการโอนกิจการทั้งหมดให้แก่ ORIENT เมื่อวันที่ 1 พฤศจิกายน 2563 และได้จดทะเบียนเลิกบริษัทกับกรมพัฒนาธุรกิจการค้า กระทรวงพาณิชย์ เมื่อวันที่ 22 ธันวาคม 2563 ปัจจุบันอยู่ในระหว่าง การชำระบัญชี
+2. บริษัทร่วม
+3. SCGPSS มีสิทธิออกเสียงใน IPP รวมทั้งสิ้นร้อยละ 68.3 ของสิทธิ ออกเสียงทั้งหมดของ IPP เนื่องจากหุ้นบางส่วนที่ SCGPSS ถือใน IPP เป็นหุ้นบุริมสิทธิที่ไม่มีสิทธิออกเสียง
+4. UIEC ได้จดทะเบียนหยุดดำเนินธุรกิจแล้ว เมื่อวันที่ 24 เมษายน 2540

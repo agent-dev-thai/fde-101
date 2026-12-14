@@ -1,0 +1,34 @@
+  typhoon [14/36] wha-2025-th-p0038 {'group': 'bad', 'fffd': 0, 'marks': 2.2, 'dict': 88.8, 'num': 100.0, 'secs': 69.6}
+  typhoon [15/36] bcp-2025-th-p0352 {'group': 'bad', 'fffd': 0, 'marks': 4.7, 'dict': 96.0, 'num': 100.0, 'secs': 69.3}
+  typhoon [16/36] scc-2025-th-p0198 {'group': 'bad', 'fffd': 0, 'marks': 9.3, 'dict': 99.0, 'num': 81.0, 'secs': 82.2}
+  typhoon [17/36] mint-2025-th-p0297 {'group': 'bad', 'fffd': 0, 'marks': 3.4, 'dict': 94.9, 'num': 88.2, 'secs': 97.7}
+  typhoon [18/36] scb-2025-th-p0284 {'group': 'bad', 'fffd': 0, 'marks': 2.0, 'dict': 88.9, 'num': 100.0, 'secs': 70.6}
+  typhoon [19/36] pttgc-2025-th-p0409 {'group': 'bad', 'fffd': 0, 'marks': 3.6, 'dict': 96.5, 'num': 100.0, 'secs': 73.5}
+  typhoon [20/36] crc-2025-th-p0037 {'group': 'bad', 'fffd': 0, 'marks': 10.0, 'dict': 99.3, 'num': 100.0, 'secs': 70.0}
+  typhoon [21/36] gpsc-2025-th-p0472 {'group': 'bad', 'fffd': 0, 'marks': 6.4, 'dict': 92.9, 'num': 100.0, 'secs': 71.9}
+  typhoon [22/36] wha-2025-th-p0363 {'group': 'bad', 'fffd': 0, 'marks': 2.2, 'dict': 88.8, 'num': 100.0, 'secs': 90.5}
+  typhoon [23/36] gpsc-2025-th-p0077 {'group': 'bad', 'fffd': 0, 'marks': 4.5, 'dict': 90.5, 'num': 100.0, 'secs': 90.4}
+  typhoon [24/36] mrdiyt-2025-th-p0188 {'group': 'bad', 'fffd': 0, 'marks': 8.4, 'dict': 100.0, 'num': 100.0, 'secs': 351.6}
+  typhoon [25/36] tcap-2025-th-p0443 {'group': 'bad', 'fffd': 0, 'marks': 3.8, 'dict': 99.4, 'num': 100.0, 'secs': 1930.6}
+  typhoon [26/36] top-2025-th-p0125 {'group': 'bad', 'fffd': 0, 'marks': 8.2, 'dict': 98.6, 'num': 66.7, 'secs': 220.5}
+  typhoon [27/36] gulf-2025-th-p0148 {'group': 'bad', 'fffd': 0, 'marks': 3.9, 'dict': 86.0, 'num': 58.3, 'secs': 214.8}
+  typhoon [28/36] crc-2025-th-p0175 {'group': 'bad', 'fffd': 0, 'marks': 6.1, 'dict': 98.3, 'num': 100.0, 'secs': 36.6}
+  typhoon [29/36] scc-2025-th-p0180 {'group': 'bad', 'fffd': 0, 'marks': 3.9, 'dict': 96.3, 'num': 100.0, 'secs': 50.6}
+  typhoon [30/36] scgp-2025-th-p0284 {'group': 'bad', 'fffd': 0, 'marks': 4.0, 'dict': 97.3, 'num': 100.0, 'secs': 44.0}
+  typhoon [31/36] or-2025-th-p0013 {'group': 'good', 'fffd': 0, 'marks': 11.2, 'dict': 99.8, 'num': 100.0, 'secs': 52.1}
+  typhoon [32/36] aot-2025-th-p0051 {'group': 'good', 'fffd': 0, 'marks': 11.7, 'dict': 100.0, 'num': 100.0, 'secs': 37.2}
+  typhoon [33/36] or-2025-th-p0014 {'group': 'good', 'fffd': 0, 'marks': 9.8, 'dict': 99.7, 'num': 100.0, 'secs': 44.0}
+  typhoon [34/36] aot-2025-th-p0035 {'group': 'good', 'fffd': 0, 'marks': 12.1, 'dict': 100.0, 'num': 100.0, 'secs': 42.7}
+  typhoon [35/36] bh-2025-th-p0330 {'group': 'good', 'fffd': 0, 'marks': 17.9, 'dict': 100.0, 'num': 100.0, 'secs': 50.2}
+  typhoon [36/36] hmpro-2025-th-p0269 {'group': 'good', 'fffd': 0, 'marks': 16.6, 'dict': 100.0, 'num': 100.0, 'secs': 40.3}
+
+| extractor | group | n | fffd | marks/100 | dict % | num kept % | s/page |
+|---|---|---|---|---|---|---|---|
+| pdftotext | bad | 30 | 23.8 | 3.2 | 85.3 | 100.0 | 0.0 |
+| pdftotext | good | 6 | 160.8 | 30.1 | 48.4 | 100.0 | 0.0 |
+| tesseract | bad | 30 | 0.0 | 5.2 | 93.7 | 80.6 | 3.6 |
+| tesseract | good | 6 | 0.0 | 13.5 | 98.6 | 93.0 | 5.0 |
+| typhoon | bad | 30 | 0.0 | 5.5 | 95.8 | 88.0 | 601.8 |
+| typhoon | good | 6 | 0.0 | 13.2 | 99.9 | 100.0 | 44.4 |
+-> corpus-v2/ocr-bench/TABLE.md
+-> corpus-v2/ocr-bench/view.html

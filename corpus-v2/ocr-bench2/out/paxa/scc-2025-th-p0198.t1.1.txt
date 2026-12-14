@@ -1,0 +1,81 @@
+199
+
+<figure>Organizational chart showing business structure with two main branches: "สายธุรกิจเยื่อและกระดาษ" (Pulp and Paper Business) and "ธุรกิจรีไซเคิลและหน่วยงานส่วนกลาง" (Recycling Business and Central Units). The chart displays various entities connected by lines with percentage ownership figures.</figure>
+
+| ชื่อย่อ | ชื่อบริษัท |
+| :--- | :--- |
+| SCGPS | บริษัทเอสซีจีพี โซลูชั่น จำกัด * |
+| PPC | บริษัทพรีซีชั่น พรินท์ จำกัด |
+| SCGP-T | บริษัทเอสซีจีพี-ที พลาสติกส์ จำกัด * |
+| CONIMEX | บริษัทคอนิเมก จำกัด |
+| SCGPRP | บริษัทเอสซีจีพี รีจิด พลาสติกส์ จำกัด * |
+| VEXCEL | บริษัทเว็กเซล แพ็ค จำกัด |
+| HPT | บริษัทโฮวะ แพ็คเกจจิ้ง (ประเทศไทย) จำกัด (2) |
+| TCFP | บริษัททีซี เฟล็กซิเบิ้ลแพคเกจจิ้ง จำกัด * |
+| PREPACK | บริษัทพรีแพค ประเทศไทย จำกัด |
+| BATICO | Tin Thanh Packing Joint Stock Company |
+| SCGPRS | SCGP Rigid Packaging Solutions Pte. Ltd. * |
+| DUY TAN | Duy Tan Plastics Manufacturing Corporation Joint Stock Company |
+| DTLA | Duy Tan Long An Co., Ltd. |
+| DTPM | Duy Tan Precision Mold Co., Ltd. |
+| DTBD | Duy Tan Binh Duong Plastics Co., Ltd. |
+| MATA | Mata Plastics Co., Ltd. |
+| SKIC | บริษัทสยามคราฟท์อุตสาหกรรม จำกัด |
+| VKPC | Vina Kraft Paper Co., Ltd. |
+| SCGPSS | SCGP Solutions (Singapore) Pte., Ltd. * |
+| FAJAR | PT Fajar Surya Wisesa Tbk. (บริษัทจดทะเบียนในตลาดหลักทรัพย์ประเทศอินโดนีเซีย) |
+| DAP | PT Dayasa Aria Prima |
+| GO-PAK | Go-Pak UK Limited |
+| GPVN | Go-Pak Vietnam Limited |
+| GPPVN | Go-Pak Paper Products Vietnam Co., Ltd. |
+| GPI | Go-Pak International Co., Ltd. |
+| IPP | Interpress Printers Sendirian Berhad (3) |
+| SPV | Starprint Vietnam Joint Stock Company |
+| LPPM (UK) | Law Print & Packaging Management Limited |
+| LPPM (IE) | Law Print & Packaging Management Limited |
+| VEM-TH | บริษัทวีเอ็ม (ไทยแลนด์) จำกัด |
+| UPPC | United Pulp and Paper Co., Inc. |
+| UIEC | United Industrial Energy Corporation * (4) |
+| P&S | P&S Holdings Corporation * (2) |
+| TCP | บริษัทไทยเคนเปเปอร์ จำกัด (มหาชน) |
+| SCGPE | บริษัทเอสซีจี เปเปอร์ เอ็นเนอร์ยี่ จำกัด |
+| IHP | บริษัทอินเตอร์เนชั่นแนล เฮลธ์แคร์ โปรดักส์ จำกัด * |
+| DELTALAB GLOBAL | Deltalab Global, S.L. * |
+| DELTALAB | Deltalab, S.L. |
+| KEYLAB | Keylab, S.L.U. |
+| NIRCO | Nirco, S.L. |
+| ENFA | Envases Farmaceuticos S.A. |
+
+| ชื่อย่อ | ชื่อบริษัท |
+| :--- | :--- |
+| EQUILABO | Equilabo Scientific, S.L.U. |
+| BICAPPA | Bicappa Lab S.R.L. |
+| PPPC | บริษัทฟีนิคซ์ พัลพ แอนด์ เพเพอร์ จำกัด (มหาชน) |
+| TPC | บริษัทผลิตภัณฑ์กระดาษไทย จำกัด |
+| SNP | บริษัทสยามดิปโปน อินดัสเตรียล เปเปอร์ จำกัด (2) |
+| SFT | บริษัทสยามฟอเรสทรี จำกัด |
+| SFT1 | บริษัทสยามพนาเวศ จำกัด |
+| SFT2 | บริษัทสยามปารังสฤษฎ์ จำกัด |
+| SFT3 | บริษัทพนัสสมิต จำกัด |
+| SFT4 | บริษัทไทยพนาบูรณ์ จำกัด |
+| SFT5 | บริษัทไทยวนาราม จำกัด |
+| SFT6 | บริษัทไทยพนาตร จำกัด |
+| SFT7 | บริษัทไทยพนาสณฑ์ จำกัด |
+| SFT8 | บริษัทไทยวนภูมิ จำกัด |
+| SHG | บริษัทสหกรีน ฟอเรสท์ จำกัด (2) |
+| SPEC | บริษัทเอสซีจีพี เอ็คเซลเลนซ์ เซ็นเตอร์ จำกัด |
+| IVQ | บริษัทอินวิค จำกัด |
+| PACKWORKS | บริษัทแพ็คเวิร์คส์ จำกัด (2) |
+| SKIC INTER | บริษัทเอสไอซี อินเตอร์เนชั่นแนล จำกัด * |
+| JORDAN | Jordan Trading Inc. |
+| STP | บริษัทสยามพับลิชชิ่ง จำกัด (2) |
+| PEUTE | Peute Recycling B.V. * |
+| PPR | Peute Papierrecycling B.V. P |
+| PKR | Peute Plasticrecycling B.V. |
+| PRI | Peute Recycling International B.V. * |
+| PPT | Peute Portugal, Unipessoal Lda |
+| PUK | Peute UK Limited |
+| PRS | Peute Recycling Spain S.L. |
+| - | ReUse SAS (2) |
+| PI | Peute Investments B.V. * |
+| IP | Infiniplast B.V. |

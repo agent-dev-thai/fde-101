@@ -1,0 +1,468 @@
+{
+ "aot-2025-th-p0188.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.1
+ },
+ "aot-2025-th-p0247.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.2
+ },
+ "bcp-2025-th-p0011.t0.1.txt": {
+  "api_secs": 5.2,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.7
+ },
+ "bcp-2025-th-p0049.t0.1.txt": {
+  "api_secs": 5.1,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.6
+ },
+ "bcp-2025-th-p0117.t0.1.txt": {
+  "api_secs": 5.3,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.8
+ },
+ "bcp-2025-th-p0304.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.7
+ },
+ "bdms-2025-th-p0032.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 3.8
+ },
+ "bdms-2025-th-p0039.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.6
+ },
+ "bdms-2025-th-p0106.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.6
+ },
+ "bh-2025-th-p0020.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.6
+ },
+ "cpall-2025-th-p0026.t0.1.txt": {
+  "api_secs": 4.7,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.2
+ },
+ "cpall-2025-th-p0028.t0.1.txt": {
+  "api_secs": 4.4,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.9
+ },
+ "cpall-2025-th-p0091.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.5
+ },
+ "cpall-2025-th-p0246.t0.1.txt": {
+  "api_secs": 11.3,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 12.8
+ },
+ "cpn-2025-th-p0036.t0.1.txt": {
+  "api_secs": 3.4,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.9
+ },
+ "cpn-2025-th-p0086.t0.1.txt": {
+  "api_secs": 5.7,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 7.2
+ },
+ "cpn-2025-th-p0089.t0.1.txt": {
+  "api_secs": 5.5,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 7.0
+ },
+ "cpn-2025-th-p0321.t0.1.txt": {
+  "api_secs": 4.2,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.7
+ },
+ "cpn-2025-th-p0369.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.8
+ },
+ "cpn-2025-th-p0423.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.4
+ },
+ "cpn-2025-th-p0459.t0.1.txt": {
+  "api_secs": 4.9,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.4
+ },
+ "crc-2025-th-p0108.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.7
+ },
+ "crc-2025-th-p0397.t0.1.txt": {
+  "api_secs": 4.6,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.1
+ },
+ "crc-2025-th-p0409.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.9
+ },
+ "crc-2025-th-p0410.t0.1.txt": {
+  "api_secs": 5.2,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.8
+ },
+ "crc-2025-th-p0419.t0.1.txt": {
+  "api_secs": 4.1,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.6
+ },
+ "crc-2025-th-p0511.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 3.8
+ },
+ "delta-2025-th-p0013.t0.1.txt": {
+  "api_secs": 5.9,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 7.4
+ },
+ "delta-2025-th-p0020.t0.1.txt": {
+  "api_secs": 6.8,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 8.3
+ },
+ "delta-2025-th-p0247.t0.1.txt": {
+  "api_secs": 5.8,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 7.3
+ },
+ "delta-2025-th-p0264.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.7
+ },
+ "delta-2025-th-p0293.t0.1.txt": {
+  "api_secs": 4.8,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.3
+ },
+ "gpsc-2025-th-p0098.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.7
+ },
+ "gulf-2025-th-p0053.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 7.4
+ },
+ "gulf-2025-th-p0091.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 2.1
+ },
+ "hmpro-2025-th-p0214.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.2
+ },
+ "ivl-2025-th-p0146.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.7
+ },
+ "ivl-2025-th-p0205.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.6
+ },
+ "ktb-2025-th-p0234.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 3.3
+ },
+ "ktb-2025-th-p0245.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.6
+ },
+ "ktb-2025-th-p0248.t0.1.txt": {
+  "api_secs": 5.2,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.7
+ },
+ "ktb-2025-th-p0251.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.2
+ },
+ "ktb-2025-th-p0324.t0.1.txt": {
+  "api_secs": 5.2,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.8
+ },
+ "ktb-2025-th-p0342.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.9
+ },
+ "ktb-2025-th-p0394.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.7
+ },
+ "mtc-2025-th-p0174.t0.1.txt": {
+  "api_secs": 4.2,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.7
+ },
+ "mtc-2025-th-p0314.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 3.7
+ },
+ "osp-2025-th-p0195.t0.1.txt": {
+  "api_secs": 10.0,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 11.5
+ },
+ "osp-2025-th-p0227.t0.1.txt": {
+  "api_secs": 5.3,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.8
+ },
+ "osp-2025-th-p0280.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 3.8
+ },
+ "ptt-2025-th-p0059.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 8.1
+ },
+ "ptt-2025-th-p0429.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.8
+ },
+ "pttgc-2025-th-p0235.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.7
+ },
+ "ratch-2025-th-p0162.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.7
+ },
+ "ratch-2025-th-p0248.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.6
+ },
+ "scb-2025-th-p0025.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.6
+ },
+ "scb-2025-th-p0243.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.4
+ },
+ "scgp-2025-th-p0004.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.1
+ },
+ "scgp-2025-th-p0158.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 10.3
+ },
+ "scgp-2025-th-p0276.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.4
+ },
+ "scgp-2025-th-p0357.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 3.6
+ },
+ "tcap-2025-th-p0048.t0.1.txt": {
+  "api_secs": 4.8,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.3
+ },
+ "tcap-2025-th-p0260.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.7
+ },
+ "tcap-2025-th-p0263.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.8
+ },
+ "tcap-2025-th-p0379.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.4
+ },
+ "tcap-2025-th-p0424.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 3.0
+ },
+ "tcap-2025-th-p0443.t0.1.txt": {
+  "api_secs": 4.8,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.3
+ },
+ "tcap-2025-th-p0447.t0.1.txt": {
+  "api_secs": 3.8,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.3
+ },
+ "tcap-2025-th-p0472.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 4.9
+ },
+ "tcap-2025-th-p0491.t0.1.txt": {
+  "api_secs": 4.9,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 6.4
+ },
+ "tidlor-2025-th-p0069.t0.1.txt": {
+  "api_secs": 4.4,
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.9
+ },
+ "top-2025-th-p0242.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 5.9
+ },
+ "top-2025-th-p0269.t0.1.txt": {
+  "credits": 6.5,
+  "date": "2026-12-14",
+  "input": "pdf",
+  "secs": 7.0
+ }
+}

@@ -1,0 +1,71 @@
+<page_number>201</page_number>
+
+สายธุรกิจอื่น
+
+```mermaid
+flowchart TD
+    A["สายธุรกิจอื่น"]
+    A -->|"100%"| SCGCHTS["SCGCHTS"]
+    A -->|"100%"| SCGChemS["SCG Chem (S)"]
+    A -->|"100%"| SMH["SMH"]
+    A -->|"100%"| REPCO["REPCO"]
+    A -->|"100%"| RMT["RMT"]
+    SCGChemS -->|"100%"| TUBAN["TUBAN PETRO"]
+    SCGChemS -->|"100%"| SENFINorway["SENFI Norway"]
+    SENFINorway -->|"100%"| NornerAS["Norner AS"]
+    NornerAS -->|"100%"| NornerResearch["Norner Research"]
+    NornerResearch -->|"100%"| SCGNAS["SCGN AS"]
+    SCGNAS -->|"100%"| Xplore["Xplore"]
+    SCGCHTS -->|"70%"| SIRPLASTE["SIRPLASTE"]
+    SCGCHTS -->|"60%"| KRASRHV["KRAS RHV"]
+    KRASRHV -->|"75%"| REKS["REKS"]
+    KRASRHV -->|"100%"| KRASINVESTMENT["KRAS INVESTMENT"]
+    KRASINVESTMENT -->|"100%"| KRASASIA["KRAS ASIA"]
+    KRASASIA -->|"100%"| KRASBELGIUM["KRAS BELGIUM"]
+    KRASBELGIUM -->|"100%"| SENFIVentures["SENFI Ventures"]
+    NPS["NPS"] -->|"50%"| SCGCHTS
+    RIL1996["RIL 1996"] -->|"100%"| KRASRHV
+    KGVG["KGVG"] -->|"100%"| KRASGEMERT["KRAS GEMERT"]
+    KGVG -->|"100%"| KRASHVH["KRAS HVH"]
+    KGVG -->|"100%"| KRASPOLYMERS["KRAS POLYMERS"]
+    KGVG -->|"100%"| KRASRECYCLING["KRAS RECYCLING"]
+    SMH -->|"51%"| TPCS["TPCS"]
+    TPCS -->|"51%"| TPCH["TPCH"]
+    TPCH -->|"100%"| TPRD["TPRD"]
+    TPCH -->|"100%"| TPCJ["TPCJ"]
+    REPCO -->|"100%"| RNV["RNV"]
+    REPCO -->|"51%"| FLOWLAB["FLOWLAB"]
+    REPCO -->|"100%"| PROTECH["PROTECH"]
+    PROTECH -->|"100%"| TEXPLORE["TEXPLORE"]
+    TEXPLORE -->|"100%"| SENFIUK["SENFI UK"]
+    TEXPLORE -->|"100%"| SENFISWISS["SENFI SWISS"]
+    RMT -->|"77.65%"| CirPlas["CirPlas"]
+    RMT -->|"100%"| WTE["WTE"]
+    RMT -->|"51%"| KAT["KAT"]
+    VSCG["VSCG"] -->|"94.63%"| LSP["LSP"]
+    LSP -->|"5.37%"| VSCG
+    Chemtech["Chemtech"] -->|"100%"| VSCG
+```
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>RPL</td><td>บริษัทระยองไปป์ไลน์ จำกัด</td><td>TPC Vina</td><td>TPC Vina Plastic and Chemical Corporation Ltd.</td></tr>
+<tr><td>SCG Chem (S)</td><td>SCG Chemicals (Singapore) Pte. Ltd.</td><td>TPE</td><td>บริษัทไทยโพลิเอททีลีน จำกัด</td></tr>
+<tr><td>SCGC ICO</td><td>บริษัทเอสซีจีซี ไอโค พอลิเมอร์ จำกัด</td><td>TPR</td><td>บริษัททีพีซี เพสต์ เรซิน จำกัด</td></tr>
+<tr><td>SCGCHTS</td><td>SCG Chemicals Trading (Singapore) Pte. Ltd.</td><td>TPS</td><td>บริษัทโทเทิลแพลนท์เซอร์วิส จำกัด</td></tr>
+<tr><td>SCGN AS</td><td>SCGN AS</td><td>TUBAN PETRO</td><td>Tuban Petrochemicals Pte. Ltd.</td></tr>
+<tr><td>SENFI Norway</td><td>SENFI Norway AS</td><td>VSCG</td><td>บริษัทวีนา เอสซีจี เคมิคอลส์ จำกัด</td></tr>
+<tr><td>SENFI SWISS</td><td>SENFI Swiss GmbH</td><td>VTPC</td><td>Viet-Thai Plastchem Co., Ltd.</td></tr>
+<tr><td>SENFI UK</td><td>SENFI UK Limited</td><td>WTE</td><td>บริษัทดับเบิ้ลยู ที อี จำกัด</td></tr>
+<tr><td>SENFI Ventures</td><td>บริษัทเซนฟาย เวนเจอร์ส จำกัด</td><td>Xplore</td><td>Xplore S.R.L.</td></tr>
+<tr><td>SIRPLASTE</td><td>Sirplaste - Sociedade Industrial de Recuperados de Plástico, S.A.</td><td>TPCH</td><td>บริษัททีมพลาส เคมีคอล จำกัด</td></tr>
+<tr><td>SMH</td><td>บริษัทเอสเอ็มเอช จำกัด</td><td>TPCJ</td><td>Teamplas Chemical Japan Company Limited</td></tr>
+<tr><td>STPC</td><td>บริษัทสยาม ทีพีซี จำกัด</td><td>TPCS</td><td>บริษัททีมพลาส เซอร์คูลาร์ โซลูชันส์ จำกัด</td></tr>
+<tr><td>TEXPLORE</td><td>บริษัทเท็กซ์พลอร์ จำกัด</td><td>TPRD</td><td>บริษัททีมพลาส อาร์ แอนด์ ดี จำกัด</td></tr>
+<tr><td>TPC</td><td>บริษัทไทยพลาสติกและเคมีภัณฑ์ จำกัด (มหาชน)</td><td></td><td></td></tr>
+<tr><td>STPCS</td><td>Siam TPC (Singapore) Pte. Ltd.</td><td></td><td></td></tr>
+<tr><td>TPC - Indo</td><td>PT TPC Indo Plastic and Chemicals</td><td></td><td></td></tr>
+</table>
+
+หมายเหตุ
+บริษัทปูนซิเมนต์ไทย จำกัด (มหาชน) เป็นผู้ถือหุ้นบริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน) อยู่ที่สัดส่วนร้อยละ 100

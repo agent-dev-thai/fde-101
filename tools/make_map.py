@@ -16,7 +16,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 ROOT = Path(__file__).resolve().parent.parent
 
 # ตอนไหนสร้าง unit ไหน: เพิ่มบรรทัดเมื่อเขียนโพสต์ใหม่ (EP 00 = opener ยังไม่สร้างอะไร)
-EPISODES = {0: [], 1: [0, 1], 2: [2]}
+EPISODES = {0: [], 1: [0, 1], 2: [2, 3, 4]}
 
 # id: (ข้อความ, unit, x, y, w, h) · unit None = ของที่มีอยู่แล้ว ไม่ต้องสร้าง
 NODES = {

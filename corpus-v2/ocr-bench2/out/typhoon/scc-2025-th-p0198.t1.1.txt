@@ -1,0 +1,560 @@
+<page_number>199</page_number>
+
+# สายธุรกิจเยื่อและกระดาษ
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PPPC** (69.6%)
+    *   TPC (100%)
+        *   SFT (45%)
+            *   SFT1 (100%)
+            *   SFT2 (100%)
+            *   SFT3 (100%)
+            *   SFT4 (100%)
+            *   SFT5 (100%)
+            *   SFT6 (100%)
+            *   SFT7 (100%)
+            *   SFT8 (100%)
+            *   SHG(3) (25%)
+*   **TPC** (100%)
+    *   SFT (45%)
+        *   SFT1 (100%)
+        *   SFT2 (100%)
+        *   SFT3 (100%)
+        *   SFT4 (100%)
+        *   SFT5 (100%)
+        *   SFT6 (100%)
+        *   SFT7 (100%)
+        *   SFT8 (100%)
+        *   SHG(3) (25%)
+*   **SFT** (100%)
+    *   SFT1 (100%)
+    *   SFT2 (100%)
+    *   SFT3 (100%)
+    *   SFT4 (100%)
+    *   SFT5 (100%)
+    *   SFT6 (100%)
+    *   SFT7 (100%)
+    *   SFT8 (100%)
+    *   SHG(3) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **SPEC** (100%)
+*   **IVQ** (100%)
+    *   PACKWORKS(4) (31.5%)
+        *   SKIC INTER* (100%)
+            *   JORDAN (90.1%)
+                *   STP(2) (49%)
+*   **PEUTE** (100%)
+    *   PPR (100%)
+    *   PKR (100%)
+    *   PRI* (100%)
+        *   PTT (100%)
+            *   PUK (100%)
+                *   PRS (100%)
+                    *   ReUse SAS(2) (45%)
+            *   IP (100%)
+                *   PI* (100%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **EQUITABO** (100%)
+    *   Equilab Scientific, S.L.U. (SFT) (100%)
+        *   Bicappa Lab S.r.L. (SFT1) (100%)
+            *   BIPPPC (BICAPPA) (100%)
+                *   TPC (100%) (25%)
+                    *   SNP (100%) (25%)
+                        *   SFT (100%) (25%)
+                            *   SFT1 (100%) (25%)
+                                *   SFT2 (100%) (25%)
+                                    *   SFT3 (100%) (25%)
+                                        *   SFT4 (100%) (25%)
+                                            *   SFT5 (100%) (25%)
+                                                *   SFT6 (100%) (25%)
+                                                    *   SFT7 (100%) (25%)
+                                                        *   SFT8 (100%) (25%)
+                                                            *   SHG(3) (25%)
+*   **BICAPPA** (100%)
+    *   BIPPPC (BICAPPA) (100%)
+        *   TPC (100%) (25%)
+            *   SNP (100%) (25%)
+                *   SFT (100%) (25%)
+                    *   SFT1 (100%) (25%)
+                        *   SFT2 (100%) (25%)
+                            *   SFT3 (100%) (25%)
+                                *   SFT4 (100%) (25%)
+                                    *   SFT5 (100%) (25%)
+                                        *   SFT6 (100%) (25%)
+                                            *   SFT7 (100%) (25%)
+                                                *   SFT8 (100%) (25%)
+                                                    *   SHG(3) (25%)
+*   **PPR** (100%)
+    *   PUK (100%)
+        *   PRS (100%)
+            *   ReUse SAS(2) (45%)
+                *   IP (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **DTPM** (100%)
+    *   Duy Tan Long An Co., Ltd. (SFT) (100%)
+        *   DTPM (100%) (25%)
+            *   LPPM (UK) (100%) (25%)
+                *   LPPM (100%) (25%)
+                    *   UPPC (UPEC) (100%) (25%)
+                        *   UIEC (100%) (25%)
+                            *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+                                *   TPCS (TSCGPE) (100%) (25%)
+                                    *   IHP (100%) (25%)
+                                        *   Deltalab Global, S.L. (100%) (25%)
+                                            *   DELTALAB GLOBAL (100%) (25%)
+                                                *   KEYLAB (100%) (25%)
+                                        *   NIRCO (100%) (25%)
+                                            *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)
+    *   PIM (100%) (25%)
+        *   P&amp;S (P&amp;S Holdings Corporation*) (25%)
+            *   TPCS (TSCGPE) (100%) (25%)
+                *   IHP (100%) (25%)
+                    *   Deltalab Global, S.L. (100%) (25%)
+                        *   DELTALAB GLOBAL (100%) (25%)
+                            *   KEYLAB (100%) (25%)
+                    *   NIRCO (100%) (25%)
+                        *   ENFA (100%) (25%)
+
+## รายชื่อผู้ถือหุ้นและสัดส่วนการถือหุ้น
+
+*   **PIM** (100%)

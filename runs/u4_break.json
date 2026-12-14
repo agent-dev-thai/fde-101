@@ -1,0 +1,2700 @@
+{
+ "generated": "2026-12-14",
+ "evalset": "sessions/01-test-set/questions.tsv",
+ "n_chunks": 3893,
+ "lenient_rule": "หน้ามีข้อความ expected ตรงตัว (ยุบช่องว่าง, ไม่ติดตัวเลขหัวท้าย) หรือเป็นหน้าแฝดอีกภาษาของหน้าแบบนั้น",
+ "answer_key": {
+  "n_answerable": 25,
+  "distinct_gold_pages": 6,
+  "questions_per_gold_page": [
+   [
+    "bdms-th",
+    108,
+    7
+   ],
+   [
+    "bdms-en",
+    108,
+    7
+   ],
+   [
+    "bdms-en",
+    28,
+    5
+   ],
+   [
+    "ptt-en",
+    30,
+    4
+   ],
+   [
+    "ptt-en",
+    31,
+    1
+   ],
+   [
+    "bdms-th",
+    28,
+    1
+   ]
+  ],
+  "expected_on_gold_page": 25,
+  "expected_text_on_another_page": 22,
+  "another_answer_page_incl_twin": 25,
+  "another_answer_page_same_doc": 10,
+  "extra_answer_pages_total": 45,
+  "twin_check": {
+   "pages_with_expected_text": 63,
+   "twin_also_has_it": 56,
+   "note": "ที่ไม่ตรงคือวันที่/คำที่แปลแล้วเขียนคนละแบบ เช่น October 30, 1969 กับ 30 ตุลาคม 2512"
+  },
+  "per_question": [
+   {
+    "id": "q01",
+    "expected": "113,272.5",
+    "gold": [
+     "bdms-th",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      36
+     ],
+     [
+      "bdms-en",
+      108
+     ],
+     [
+      "bdms-th",
+      36
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q02",
+    "expected": "113,272.5",
+    "gold": [
+     "bdms-en",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      36
+     ],
+     [
+      "bdms-th",
+      36
+     ],
+     [
+      "bdms-th",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q03",
+    "expected": "107,513.7",
+    "gold": [
+     "bdms-th",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      36
+     ],
+     [
+      "bdms-en",
+      108
+     ],
+     [
+      "bdms-th",
+      36
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q04",
+    "expected": "107,513.7",
+    "gold": [
+     "bdms-en",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      36
+     ],
+     [
+      "bdms-th",
+      36
+     ],
+     [
+      "bdms-th",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q05",
+    "expected": "16,368.3",
+    "gold": [
+     "bdms-th",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      108
+     ],
+     [
+      "bdms-en",
+      109
+     ],
+     [
+      "bdms-th",
+      109
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q06",
+    "expected": "16,368.3",
+    "gold": [
+     "bdms-en",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      109
+     ],
+     [
+      "bdms-th",
+      108
+     ],
+     [
+      "bdms-th",
+      109
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q07",
+    "expected": "21,783.7",
+    "gold": [
+     "bdms-th",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q08",
+    "expected": "21,783.7",
+    "gold": [
+     "bdms-en",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-th",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q09",
+    "expected": "(356.6)",
+    "gold": [
+     "bdms-th",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q10",
+    "expected": "(356.6)",
+    "gold": [
+     "bdms-en",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-th",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q11",
+    "expected": "15,892.0",
+    "gold": [
+     "bdms-en",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-th",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q12",
+    "expected": "(3,694.2)",
+    "gold": [
+     "bdms-en",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-th",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q13",
+    "expected": "20,062.5",
+    "gold": [
+     "bdms-th",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      108
+     ],
+     [
+      "bdms-en",
+      110
+     ],
+     [
+      "bdms-th",
+      110
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q14",
+    "expected": "20,228.0",
+    "gold": [
+     "bdms-th",
+     108
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      108
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q15",
+    "expected": "386,219",
+    "gold": [
+     "ptt-en",
+     30
+    ],
+    "extra_pages_text": [
+     [
+      "ptt-th",
+      30
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q16",
+    "expected": "386,219",
+    "gold": [
+     "ptt-en",
+     30
+    ],
+    "extra_pages_text": [
+     [
+      "ptt-th",
+      30
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q17",
+    "expected": "34,637",
+    "gold": [
+     "ptt-en",
+     30
+    ],
+    "extra_pages_text": [
+     [
+      "ptt-th",
+      30
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q18",
+    "expected": "39,632",
+    "gold": [
+     "ptt-en",
+     30
+    ],
+    "extra_pages_text": [
+     [
+      "ptt-th",
+      30
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q19",
+    "expected": "11,987",
+    "gold": [
+     "ptt-en",
+     31
+    ],
+    "extra_pages_text": [
+     [
+      "ptt-th",
+      31
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q20",
+    "expected": "October 30, 1969",
+    "gold": [
+     "bdms-en",
+     28
+    ],
+    "extra_pages_text": [],
+    "extra_pages_twin": [
+     [
+      "bdms-th",
+      28
+     ]
+    ]
+   },
+   {
+    "id": "q21",
+    "expected": "2512",
+    "gold": [
+     "bdms-th",
+     28
+    ],
+    "extra_pages_text": [],
+    "extra_pages_twin": [
+     [
+      "bdms-en",
+      28
+     ]
+    ]
+   },
+   {
+    "id": "q22",
+    "expected": "60 hospitals",
+    "gold": [
+     "bdms-en",
+     28
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      94
+     ]
+    ],
+    "extra_pages_twin": [
+     [
+      "bdms-th",
+      28
+     ],
+     [
+      "bdms-th",
+      94
+     ]
+    ]
+   },
+   {
+    "id": "q23",
+    "expected": "1,758.22",
+    "gold": [
+     "bdms-en",
+     28
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      114
+     ],
+     [
+      "bdms-th",
+      28
+     ],
+     [
+      "bdms-th",
+      114
+     ]
+    ],
+    "extra_pages_twin": []
+   },
+   {
+    "id": "q24",
+    "expected": "October 2, 1991",
+    "gold": [
+     "bdms-en",
+     28
+    ],
+    "extra_pages_text": [],
+    "extra_pages_twin": [
+     [
+      "bdms-th",
+      28
+     ]
+    ]
+   },
+   {
+    "id": "q25",
+    "expected": "60 hospitals",
+    "gold": [
+     "bdms-en",
+     28
+    ],
+    "extra_pages_text": [
+     [
+      "bdms-en",
+      94
+     ]
+    ],
+    "extra_pages_twin": [
+     [
+      "bdms-th",
+      28
+     ],
+     [
+      "bdms-th",
+      94
+     ]
+    ]
+   }
+  ]
+ },
+ "random_floor": {
+  "pages": 862,
+  "picks": 5,
+  "formula": "1 - C(N-1,5)/C(N,5) = 5/N",
+  "expected_recall@5": 0.0058,
+  "chance_a_random_run_scores_0.00": 0.8646,
+  "expected_lenient_recall@5": 0.0162,
+  "runs/v1_random.json_recall@5": 0.0
+ },
+ "models": {
+  "paraphrase-multilingual-MiniLM-L12-v2": {
+   "recall@1": 0.04,
+   "by_lang@1": {
+    "q_lang=th": [
+     11,
+     0.0
+    ],
+    "q_lang=en": [
+     14,
+     0.0714
+    ],
+    "doc_lang=th": [
+     8,
+     0.0
+    ],
+    "doc_lang=en": [
+     17,
+     0.0588
+    ]
+   },
+   "recall@5": 0.08,
+   "by_lang@5": {
+    "q_lang=th": [
+     11,
+     0.0
+    ],
+    "q_lang=en": [
+     14,
+     0.1429
+    ],
+    "doc_lang=th": [
+     8,
+     0.0
+    ],
+    "doc_lang=en": [
+     17,
+     0.1176
+    ]
+   },
+   "recall@10": 0.16,
+   "by_lang@10": {
+    "q_lang=th": [
+     11,
+     0.0909
+    ],
+    "q_lang=en": [
+     14,
+     0.2143
+    ],
+    "doc_lang=th": [
+     8,
+     0.125
+    ],
+    "doc_lang=en": [
+     17,
+     0.1765
+    ]
+   },
+   "recall@20": 0.36,
+   "by_lang@20": {
+    "q_lang=th": [
+     11,
+     0.2727
+    ],
+    "q_lang=en": [
+     14,
+     0.4286
+    ],
+    "doc_lang=th": [
+     8,
+     0.375
+    ],
+    "doc_lang=en": [
+     17,
+     0.3529
+    ]
+   },
+   "recall@50": 0.6,
+   "by_lang@50": {
+    "q_lang=th": [
+     11,
+     0.6364
+    ],
+    "q_lang=en": [
+     14,
+     0.5714
+    ],
+    "doc_lang=th": [
+     8,
+     0.75
+    ],
+    "doc_lang=en": [
+     17,
+     0.5294
+    ]
+   },
+   "median_gold_chunk_rank": 42,
+   "hits@5": [
+    "q02",
+    "q19"
+   ],
+   "lenient_recall@5": 0.16,
+   "lenient_hits@5": [
+    "q02",
+    "q13",
+    "q19",
+    "q25"
+   ],
+   "lenient_only@5": {
+    "q13": [
+     [
+      "bdms-th",
+      110
+     ]
+    ],
+    "q25": [
+     [
+      "bdms-th",
+      94
+     ]
+    ]
+   },
+   "top5_same_as_runs_v2_vector": 25,
+   "truncation": {
+    "max_seq_length": 128,
+    "content_tokens_read": 126,
+    "how": "chunk ไทย/อังกฤษ = ตามภาษาของเล่ม; นับโทเคนไม่รวมตัวหัวท้าย; อ่านได้ = min(1, content_tokens_read / โทเคนของ chunk ความยาวกลางๆ)",
+    "chunks_th": {
+     "n": 2018,
+     "median_tokens": 475.0,
+     "max_tokens": 722,
+     "share_longer_than_max": 0.9559,
+     "share_read_of_median_chunk": 0.2653
+    },
+    "chunks_en": {
+     "n": 1875,
+     "median_tokens": 256,
+     "max_tokens": 417,
+     "share_longer_than_max": 0.9024,
+     "share_read_of_median_chunk": 0.4922
+    }
+   },
+   "per_question": [
+    {
+     "id": "q01",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 12,
+     "top5": [
+      [
+       "bdms-en",
+       90
+      ],
+      [
+       "ptt-th",
+       156
+      ],
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       135
+      ],
+      [
+       "bdms-en",
+       10
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q02",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 5,
+     "top5": [
+      [
+       "bdms-en",
+       90
+      ],
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       135
+      ],
+      [
+       "bdms-en",
+       109
+      ],
+      [
+       "bdms-en",
+       108
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "bdms-en",
+       108
+      ]
+     ]
+    },
+    {
+     "id": "q03",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 11,
+     "top5": [
+      [
+       "bdms-th",
+       10
+      ],
+      [
+       "bdms-th",
+       13
+      ],
+      [
+       "bdms-th",
+       109
+      ],
+      [
+       "bdms-th",
+       107
+      ],
+      [
+       "bdms-th",
+       111
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q04",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 14,
+     "top5": [
+      [
+       "bdms-th",
+       10
+      ],
+      [
+       "bdms-th",
+       9
+      ],
+      [
+       "bdms-en",
+       135
+      ],
+      [
+       "bdms-en",
+       9
+      ],
+      [
+       "bdms-en",
+       10
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q05",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 45,
+     "top5": [
+      [
+       "bdms-th",
+       60
+      ],
+      [
+       "ptt-th",
+       178
+      ],
+      [
+       "ptt-th",
+       156
+      ],
+      [
+       "ptt-th",
+       162
+      ],
+      [
+       "bdms-en",
+       90
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q06",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 42,
+     "top5": [
+      [
+       "bdms-en",
+       90
+      ],
+      [
+       "bdms-en",
+       135
+      ],
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-th",
+       74
+      ],
+      [
+       "bdms-th",
+       91
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q07",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 34,
+     "top5": [
+      [
+       "ptt-th",
+       156
+      ],
+      [
+       "bdms-en",
+       135
+      ],
+      [
+       "bdms-th",
+       78
+      ],
+      [
+       "bdms-th",
+       109
+      ],
+      [
+       "bdms-th",
+       107
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q08",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 52,
+     "top5": [
+      [
+       "bdms-th",
+       78
+      ],
+      [
+       "bdms-th",
+       91
+      ],
+      [
+       "bdms-th",
+       83
+      ],
+      [
+       "bdms-en",
+       71
+      ],
+      [
+       "bdms-en",
+       91
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q09",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 10,
+     "top5": [
+      [
+       "bdms-th",
+       112
+      ],
+      [
+       "bdms-th",
+       106
+      ],
+      [
+       "bdms-th",
+       109
+      ],
+      [
+       "bdms-th",
+       107
+      ],
+      [
+       "bdms-th",
+       111
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q10",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 111,
+     "top5": [
+      [
+       "bdms-th",
+       112
+      ],
+      [
+       "bdms-th",
+       106
+      ],
+      [
+       "bdms-th",
+       113
+      ],
+      [
+       "bdms-th",
+       110
+      ],
+      [
+       "bdms-en",
+       113
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q11",
+     "q_lang": "th",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 27,
+     "top5": [
+      [
+       "bdms-en",
+       100
+      ],
+      [
+       "bdms-en",
+       107
+      ],
+      [
+       "bdms-en",
+       16
+      ],
+      [
+       "ptt-en",
+       6
+      ],
+      [
+       "bdms-en",
+       107
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q12",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 13,
+     "top5": [
+      [
+       "bdms-th",
+       109
+      ],
+      [
+       "bdms-th",
+       110
+      ],
+      [
+       "bdms-en",
+       98
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-en",
+       95
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q13",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 53,
+     "top5": [
+      [
+       "bdms-th",
+       110
+      ],
+      [
+       "bdms-th",
+       109
+      ],
+      [
+       "ptt-en",
+       106
+      ],
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "ptt-th",
+       156
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "bdms-th",
+       110
+      ]
+     ]
+    },
+    {
+     "id": "q14",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 46,
+     "top5": [
+      [
+       "bdms-th",
+       60
+      ],
+      [
+       "bdms-en",
+       90
+      ],
+      [
+       "bdms-en",
+       135
+      ],
+      [
+       "ptt-th",
+       124
+      ],
+      [
+       "bdms-en",
+       95
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q15",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 42,
+     "top5": [
+      [
+       "ptt-en",
+       37
+      ],
+      [
+       "ptt-en",
+       103
+      ],
+      [
+       "ptt-en",
+       32
+      ],
+      [
+       "ptt-en",
+       37
+      ],
+      [
+       "ptt-en",
+       186
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q16",
+     "q_lang": "th",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 217,
+     "top5": [
+      [
+       "ptt-th",
+       115
+      ],
+      [
+       "ptt-th",
+       35
+      ],
+      [
+       "ptt-th",
+       40
+      ],
+      [
+       "ptt-th",
+       75
+      ],
+      [
+       "ptt-th",
+       35
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q17",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 73,
+     "top5": [
+      [
+       "ptt-en",
+       79
+      ],
+      [
+       "ptt-th",
+       6
+      ],
+      [
+       "ptt-en",
+       182
+      ],
+      [
+       "ptt-en",
+       64
+      ],
+      [
+       "ptt-en",
+       107
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q18",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 6,
+     "top5": [
+      [
+       "ptt-en",
+       31
+      ],
+      [
+       "ptt-en",
+       44
+      ],
+      [
+       "ptt-en",
+       37
+      ],
+      [
+       "ptt-en",
+       52
+      ],
+      [
+       "ptt-en",
+       186
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q19",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      31
+     ],
+     "gold_chunk_rank": 1,
+     "top5": [
+      [
+       "ptt-en",
+       31
+      ],
+      [
+       "ptt-en",
+       101
+      ],
+      [
+       "ptt-en",
+       24
+      ],
+      [
+       "ptt-en",
+       182
+      ],
+      [
+       "ptt-th",
+       6
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "ptt-en",
+       31
+      ]
+     ]
+    },
+    {
+     "id": "q20",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 71,
+     "top5": [
+      [
+       "bdms-en",
+       71
+      ],
+      [
+       "bdms-th",
+       64
+      ],
+      [
+       "bdms-en",
+       9
+      ],
+      [
+       "bdms-th",
+       9
+      ],
+      [
+       "bdms-th",
+       8
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q21",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      28
+     ],
+     "gold_chunk_rank": 154,
+     "top5": [
+      [
+       "bdms-en",
+       71
+      ],
+      [
+       "bdms-th",
+       64
+      ],
+      [
+       "bdms-th",
+       9
+      ],
+      [
+       "bdms-en",
+       9
+      ],
+      [
+       "bdms-th",
+       8
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q22",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 115,
+     "top5": [
+      [
+       "bdms-th",
+       10
+      ],
+      [
+       "bdms-th",
+       31
+      ],
+      [
+       "bdms-th",
+       32
+      ],
+      [
+       "bdms-th",
+       83
+      ],
+      [
+       "bdms-th",
+       9
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q23",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 230,
+     "top5": [
+      [
+       "bdms-th",
+       78
+      ],
+      [
+       "bdms-en",
+       71
+      ],
+      [
+       "bdms-th",
+       9
+      ],
+      [
+       "bdms-th",
+       83
+      ],
+      [
+       "bdms-en",
+       9
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q24",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 19,
+     "top5": [
+      [
+       "bdms-en",
+       148
+      ],
+      [
+       "ptt-en",
+       52
+      ],
+      [
+       "bdms-en",
+       65
+      ],
+      [
+       "ptt-th",
+       201
+      ],
+      [
+       "ptt-en",
+       36
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q25",
+     "q_lang": "th",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 138,
+     "top5": [
+      [
+       "bdms-th",
+       10
+      ],
+      [
+       "bdms-th",
+       31
+      ],
+      [
+       "bdms-th",
+       32
+      ],
+      [
+       "bdms-th",
+       94
+      ],
+      [
+       "bdms-th",
+       65
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "bdms-th",
+       94
+      ]
+     ]
+    }
+   ]
+  },
+  "BAAI/bge-m3": {
+   "recall@1": 0.0,
+   "by_lang@1": {
+    "q_lang=th": [
+     11,
+     0.0
+    ],
+    "q_lang=en": [
+     14,
+     0.0
+    ],
+    "doc_lang=th": [
+     8,
+     0.0
+    ],
+    "doc_lang=en": [
+     17,
+     0.0
+    ]
+   },
+   "recall@5": 0.08,
+   "by_lang@5": {
+    "q_lang=th": [
+     11,
+     0.0909
+    ],
+    "q_lang=en": [
+     14,
+     0.0714
+    ],
+    "doc_lang=th": [
+     8,
+     0.125
+    ],
+    "doc_lang=en": [
+     17,
+     0.0588
+    ]
+   },
+   "recall@10": 0.36,
+   "by_lang@10": {
+    "q_lang=th": [
+     11,
+     0.3636
+    ],
+    "q_lang=en": [
+     14,
+     0.3571
+    ],
+    "doc_lang=th": [
+     8,
+     0.5
+    ],
+    "doc_lang=en": [
+     17,
+     0.2941
+    ]
+   },
+   "recall@20": 0.52,
+   "by_lang@20": {
+    "q_lang=th": [
+     11,
+     0.5455
+    ],
+    "q_lang=en": [
+     14,
+     0.5
+    ],
+    "doc_lang=th": [
+     8,
+     0.75
+    ],
+    "doc_lang=en": [
+     17,
+     0.4118
+    ]
+   },
+   "recall@50": 0.8,
+   "by_lang@50": {
+    "q_lang=th": [
+     11,
+     0.9091
+    ],
+    "q_lang=en": [
+     14,
+     0.7143
+    ],
+    "doc_lang=th": [
+     8,
+     1.0
+    ],
+    "doc_lang=en": [
+     17,
+     0.7059
+    ]
+   },
+   "median_gold_chunk_rank": 20,
+   "hits@5": [
+    "q13",
+    "q19"
+   ],
+   "lenient_recall@5": 0.2,
+   "lenient_hits@5": [
+    "q05",
+    "q13",
+    "q19",
+    "q22",
+    "q25"
+   ],
+   "lenient_only@5": {
+    "q05": [
+     [
+      "bdms-th",
+      109
+     ]
+    ],
+    "q22": [
+     [
+      "bdms-en",
+      94
+     ],
+     [
+      "bdms-th",
+      94
+     ]
+    ],
+    "q25": [
+     [
+      "bdms-en",
+      94
+     ],
+     [
+      "bdms-th",
+      94
+     ]
+    ]
+   },
+   "truncation": {
+    "max_seq_length": 8192,
+    "content_tokens_read": 8190,
+    "how": "chunk ไทย/อังกฤษ = ตามภาษาของเล่ม; นับโทเคนไม่รวมตัวหัวท้าย; อ่านได้ = min(1, content_tokens_read / โทเคนของ chunk ความยาวกลางๆ)",
+    "chunks_th": {
+     "n": 2018,
+     "median_tokens": 475.0,
+     "max_tokens": 722,
+     "share_longer_than_max": 0.0,
+     "share_read_of_median_chunk": 1.0
+    },
+    "chunks_en": {
+     "n": 1875,
+     "median_tokens": 256,
+     "max_tokens": 417,
+     "share_longer_than_max": 0.0,
+     "share_read_of_median_chunk": 1.0
+    }
+   },
+   "per_question": [
+    {
+     "id": "q01",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 45,
+     "top5": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       94
+      ],
+      [
+       "bdms-th",
+       39
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-en",
+       95
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q02",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 70,
+     "top5": [
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-en",
+       30
+      ],
+      [
+       "bdms-th",
+       35
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q03",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 6,
+     "top5": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       39
+      ],
+      [
+       "bdms-th",
+       97
+      ],
+      [
+       "bdms-th",
+       94
+      ],
+      [
+       "bdms-th",
+       95
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q04",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 6,
+     "top5": [
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-en",
+       97
+      ],
+      [
+       "bdms-th",
+       94
+      ],
+      [
+       "bdms-en",
+       14
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q05",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 10,
+     "top5": [
+      [
+       "bdms-th",
+       99
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-th",
+       109
+      ],
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-en",
+       95
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "bdms-th",
+       109
+      ]
+     ]
+    },
+    {
+     "id": "q06",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 21,
+     "top5": [
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-en",
+       30
+      ],
+      [
+       "bdms-en",
+       99
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q07",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 20,
+     "top5": [
+      [
+       "bdms-th",
+       39
+      ],
+      [
+       "bdms-th",
+       6
+      ],
+      [
+       "bdms-th",
+       75
+      ],
+      [
+       "bdms-th",
+       93
+      ],
+      [
+       "bdms-en",
+       94
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q08",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 67,
+     "top5": [
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       97
+      ],
+      [
+       "bdms-en",
+       30
+      ],
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-en",
+       13
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q09",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 13,
+     "top5": [
+      [
+       "bdms-th",
+       110
+      ],
+      [
+       "bdms-th",
+       106
+      ],
+      [
+       "bdms-th",
+       111
+      ],
+      [
+       "bdms-th",
+       99
+      ],
+      [
+       "bdms-th",
+       105
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q10",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 140,
+     "top5": [
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-en",
+       30
+      ],
+      [
+       "bdms-en",
+       93
+      ],
+      [
+       "bdms-en",
+       34
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q11",
+     "q_lang": "th",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 112,
+     "top5": [
+      [
+       "bdms-en",
+       66
+      ],
+      [
+       "bdms-th",
+       39
+      ],
+      [
+       "bdms-th",
+       66
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-th",
+       94
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q12",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      108
+     ],
+     "gold_chunk_rank": 19,
+     "top5": [
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       97
+      ],
+      [
+       "bdms-en",
+       30
+      ],
+      [
+       "bdms-en",
+       110
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q13",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 5,
+     "top5": [
+      [
+       "bdms-th",
+       109
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-th",
+       99
+      ],
+      [
+       "bdms-en",
+       110
+      ],
+      [
+       "bdms-th",
+       108
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "bdms-en",
+       110
+      ],
+      [
+       "bdms-th",
+       108
+      ]
+     ]
+    },
+    {
+     "id": "q14",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      108
+     ],
+     "gold_chunk_rank": 9,
+     "top5": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       94
+      ],
+      [
+       "bdms-en",
+       13
+      ],
+      [
+       "bdms-th",
+       39
+      ],
+      [
+       "bdms-th",
+       99
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q15",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 9,
+     "top5": [
+      [
+       "ptt-en",
+       37
+      ],
+      [
+       "ptt-en",
+       36
+      ],
+      [
+       "ptt-en",
+       103
+      ],
+      [
+       "ptt-en",
+       37
+      ],
+      [
+       "ptt-en",
+       31
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q16",
+     "q_lang": "th",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 21,
+     "top5": [
+      [
+       "ptt-th",
+       6
+      ],
+      [
+       "ptt-th",
+       111
+      ],
+      [
+       "ptt-th",
+       112
+      ],
+      [
+       "ptt-th",
+       113
+      ],
+      [
+       "ptt-th",
+       102
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q17",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 8,
+     "top5": [
+      [
+       "ptt-en",
+       36
+      ],
+      [
+       "ptt-en",
+       31
+      ],
+      [
+       "ptt-en",
+       183
+      ],
+      [
+       "ptt-en",
+       102
+      ],
+      [
+       "ptt-en",
+       24
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q18",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      30
+     ],
+     "gold_chunk_rank": 18,
+     "top5": [
+      [
+       "ptt-en",
+       104
+      ],
+      [
+       "ptt-en",
+       46
+      ],
+      [
+       "ptt-en",
+       104
+      ],
+      [
+       "ptt-en",
+       102
+      ],
+      [
+       "ptt-en",
+       45
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q19",
+     "q_lang": "en",
+     "gold": [
+      "ptt-en",
+      31
+     ],
+     "gold_chunk_rank": 5,
+     "top5": [
+      [
+       "ptt-en",
+       114
+      ],
+      [
+       "ptt-en",
+       105
+      ],
+      [
+       "ptt-en",
+       36
+      ],
+      [
+       "ptt-en",
+       6
+      ],
+      [
+       "ptt-en",
+       31
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "ptt-en",
+       31
+      ]
+     ]
+    },
+    {
+     "id": "q20",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 66,
+     "top5": [
+      [
+       "bdms-th",
+       8
+      ],
+      [
+       "bdms-th",
+       71
+      ],
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-en",
+       71
+      ],
+      [
+       "bdms-th",
+       9
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q21",
+     "q_lang": "th",
+     "gold": [
+      "bdms-th",
+      28
+     ],
+     "gold_chunk_rank": 48,
+     "top5": [
+      [
+       "bdms-th",
+       8
+      ],
+      [
+       "bdms-th",
+       35
+      ],
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       39
+      ],
+      [
+       "bdms-th",
+       94
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q22",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 48,
+     "top5": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       94
+      ],
+      [
+       "bdms-en",
+       38
+      ],
+      [
+       "bdms-en",
+       32
+      ],
+      [
+       "bdms-th",
+       32
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       94
+      ]
+     ]
+    },
+    {
+     "id": "q23",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 46,
+     "top5": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       39
+      ],
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-th",
+       34
+      ],
+      [
+       "bdms-th",
+       35
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q24",
+     "q_lang": "en",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 9,
+     "top5": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-en",
+       95
+      ],
+      [
+       "bdms-en",
+       34
+      ],
+      [
+       "bdms-en",
+       65
+      ],
+      [
+       "bdms-th",
+       34
+      ]
+     ],
+     "lenient_pages": []
+    },
+    {
+     "id": "q25",
+     "q_lang": "th",
+     "gold": [
+      "bdms-en",
+      28
+     ],
+     "gold_chunk_rank": 31,
+     "top5": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       94
+      ],
+      [
+       "bdms-th",
+       32
+      ],
+      [
+       "bdms-th",
+       31
+      ],
+      [
+       "bdms-en",
+       38
+      ]
+     ],
+     "lenient_pages": [
+      [
+       "bdms-en",
+       94
+      ],
+      [
+       "bdms-th",
+       94
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "hits@5_overlap": {
+  "both": [
+   "q19"
+  ],
+  "only_paraphrase-multilingual-MiniLM-L12-v2": [
+   "q02"
+  ],
+  "only_BAAI/bge-m3": [
+   "q13"
+  ]
+ },
+ "examples_paraphrase-multilingual-MiniLM-L12-v2": [
+  {
+   "id": "q13",
+   "question": "กำไรก่อนค่าใช้จ่ายภาษีเงินได้ของ BDMS ปี 2568",
+   "gold": [
+    "bdms-th",
+    108
+   ],
+   "gold_chunk_rank": 53,
+   "top5": [
+    [
+     "bdms-th",
+     110
+    ],
+    [
+     "bdms-th",
+     109
+    ],
+    [
+     "ptt-en",
+     106
+    ],
+    [
+     "bdms-en",
+     95
+    ],
+    [
+     "ptt-th",
+     156
+    ]
+   ],
+   "first_text": "108 งบกระแสเงินสด สำหรับปสิ้นสุดวันที่ 31 ธันวาคม 2568 เปรียบเทียบ 3 ป 2566 2567 2568 ลานบาท ลานบาท ลานบาท กระแสเงินสดจากกิจกรรมดำเนินงาน กำไรกอนคาใชจายภาษีเงินได 18,652.1 20,331.3 20,062.5 ",
+   "gold_chunk_text": "106 งบกำไรขาดทุน สำหรับปสิ้นสุดวันที่ 31 ธันวาคม 2568 เปรียบเทียบ 3 ป 2566 (ปรับปรุงใหม) 2567 2568 รายได ลานบาท รอยละ ลานบาท รอยละ ลานบาท รอยละ รายไดคารักษาพยาบาล 97,076.9 95.0 103,575.4 9",
+   "reason": "ไม่ได้พลาดจริง: อันดับ 1 คืองบกระแสเงินสด (หน้า 110 ใน PDF) ซึ่งพิมพ์ 20,062.5 ตัวเดียวกันไว้ แต่เฉลยรับแค่หน้า 108 เฉลยแคบไป lenient นับข้อนี้"
+  },
+  {
+   "id": "q03",
+   "question": "รายได้ค่ารักษาพยาบาลของ BDMS ปี 2568",
+   "gold": [
+    "bdms-th",
+    108
+   ],
+   "gold_chunk_rank": 11,
+   "top5": [
+    [
+     "bdms-th",
+     10
+    ],
+    [
+     "bdms-th",
+     13
+    ],
+    [
+     "bdms-th",
+     109
+    ],
+    [
+     "bdms-th",
+     107
+    ],
+    [
+     "bdms-th",
+     111
+    ]
+   ],
+   "first_text": "8 บ ริ ษั ท ก รุ ง เ ท พ ดุ สิ ต เ ว ช ก า ร จํ า กั ด ( ม ห า ช น ) BDMS OVERVIEW ภาพรวม ภาพรวมธุกิจ ทางการเงิน รายได้รวม 60 + BDMS 113,272 โรงพยาบาล WELLNESS ลานบาท CLINIC Joint Commission Internat",
+   "gold_chunk_text": "106 งบกำไรขาดทุน สำหรับปสิ้นสุดวันที่ 31 ธันวาคม 2568 เปรียบเทียบ 3 ป 2566 (ปรับปรุงใหม) 2567 2568 รายได ลานบาท รอยละ ลานบาท รอยละ ลานบาท รอยละ รายไดคารักษาพยาบาล 97,076.9 95.0 103,575.4 9",
+   "reason": "หน้าสรุปภาพรวมต้นเล่ม มีคำว่า รายได้ กับ BDMS ครบ แต่ตัวเลขเป็นรายได้รวมปัดเศษ ไม่ใช่รายได้ค่ารักษาพยาบาล"
+  },
+  {
+   "id": "q09",
+   "question": "BDMS ต้นทุนทางการเงินปี 2568",
+   "gold": [
+    "bdms-th",
+    108
+   ],
+   "gold_chunk_rank": 10,
+   "top5": [
+    [
+     "bdms-th",
+     112
+    ],
+    [
+     "bdms-th",
+     106
+    ],
+    [
+     "bdms-th",
+     109
+    ],
+    [
+     "bdms-th",
+     107
+    ],
+    [
+     "bdms-th",
+     111
+    ]
+   ],
+   "first_text": "110 งบกระแสเงินสด สำหรับปสิ้นสุดวันที่ 31 ธันวาคม 2568 เปรียบเทียบ 3 ป (ตอ) 2566 2567 2568 ลานบาท ลานบาท ลานบาท กระแสเงินสดจากกิจกรรมลงทุน สินทรัพยทางการเงินหมุนเวียนอื่นลดลง (เพิ่มขึ้น) 639.2 ",
+   "gold_chunk_text": "106 งบกำไรขาดทุน สำหรับปสิ้นสุดวันที่ 31 ธันวาคม 2568 เปรียบเทียบ 3 ป 2566 (ปรับปรุงใหม) 2567 2568 รายได ลานบาท รอยละ ลานบาท รอยละ ลานบาท รอยละ รายไดคารักษาพยาบาล 97,076.9 95.0 103,575.4 9",
+   "reason": "งบการเงินชุดเดียวกันแต่ผิดตาราง: ได้งบกระแสเงินสด ปีเดียวกัน หัวตาราง 2566 2567 2568 หน้าตาเหมือนงบกำไรขาดทุนที่ถาม"
+  },
+  {
+   "id": "q10",
+   "question": "BDMS finance costs 2025",
+   "gold": [
+    "bdms-en",
+    108
+   ],
+   "gold_chunk_rank": 111,
+   "top5": [
+    [
+     "bdms-th",
+     112
+    ],
+    [
+     "bdms-th",
+     106
+    ],
+    [
+     "bdms-th",
+     113
+    ],
+    [
+     "bdms-th",
+     110
+    ],
+    [
+     "bdms-en",
+     113
+    ]
+   ],
+   "first_text": "110 งบกระแสเงินสด สำหรับปสิ้นสุดวันที่ 31 ธันวาคม 2568 เปรียบเทียบ 3 ป (ตอ) 2566 2567 2568 ลานบาท ลานบาท ลานบาท กระแสเงินสดจากกิจกรรมลงทุน สินทรัพยทางการเงินหมุนเวียนอื่นลดลง (เพิ่มขึ้น) 639.2 ",
+   "gold_chunk_text": "106 Comparative Income statements for 3 years 2023 (Restated) 2024 2025 Revenues MB % MB % MB % Revenues from hospital operations 97,076.9 95.0 103,575.4 94.7 107,513.7 94.9 Revenue from sales of good",
+   "reason": "ถามอังกฤษแต่ได้หน้าไทย 4 ใน 5 (งบกระแสเงินสดฉบับไทย) หน้าตารางตัวเลขสองภาษาคล้ายกัน จนโมเดลแยกไม่ออก หน้าเฉลยตกไปไกลมาก"
+  },
+  {
+   "id": "q16",
+   "question": "รายได้จากผลิตภัณฑ์ก๊าซรวมของ ปตท. ปี 2568",
+   "gold": [
+    "ptt-en",
+    30
+   ],
+   "gold_chunk_rank": 217,
+   "top5": [
+    [
+     "ptt-th",
+     115
+    ],
+    [
+     "ptt-th",
+     35
+    ],
+    [
+     "ptt-th",
+     40
+    ],
+    [
+     "ptt-th",
+     75
+    ],
+    [
+     "ptt-th",
+     35
+    ]
+   ],
+   "first_text": " 2567 จำานวน 28,563 ล้านหุน ้ และวันที่่� 31 ธุันวาคม่ • ส่วนที่ 3 หมายเหตุุ: 2568 จำานวน 28,403 ล้านหุ้น 1/ ม่่ก๊ารปรับปรุงจาก๊ที่่�เคยรายงานในงวดก๊่อ่น เนื�อ่งจาก๊ก๊ารปรับโครงสร้างก๊ารก๊ำาก๊ับดูแลบร",
+   "gold_chunk_text": "lights PTTC288A, PTTC289A, PTTC295A, PTTC307A, PTTC318A, PTTC329A, PTTC344A, PTTC357A, PTTC457A, and PTTC10DA, PTT Natural Gas Distribution Co., Ltd. (PTTNGD) 58.00 14,642 - 14,181 - 12,424 - complete",
+   "reason": "ถามไทย เฉลยอยู่ฉบับอังกฤษ: 5 อันดับแรกเป็นหน้าฉบับไทยของ ปตท. หมด และข้อความพัง (ก๊าร, ที่่�)"
+  },
+  {
+   "id": "q20",
+   "question": "When was BDMS established",
+   "gold": [
+    "bdms-en",
+    28
+   ],
+   "gold_chunk_rank": 71,
+   "top5": [
+    [
+     "bdms-en",
+     71
+    ],
+    [
+     "bdms-th",
+     64
+    ],
+    [
+     "bdms-en",
+     9
+    ],
+    [
+     "bdms-th",
+     9
+    ],
+    [
+     "bdms-th",
+     8
+    ]
+   ],
+   "first_text": ". BDMS has developed an intelligent medical resource management innovation known as “BURT: BDMS Utilization Review Technology”, an artiﬁcial intelligence system designed to manage medical resources ef",
+   "gold_chunk_text": "26 1 Structure and Business Operations 1.1 Policies and Business Overview Bangkok Dusit Medical Services Public Company Limited (\"the Company\") was established on October 30, 1969, under the name \"Ban",
+   "reason": "คำถามสั้น คำที่เด่นสุดคือ BDMS: ได้หน้าที่พูดชื่อ BDMS ซ้ำๆ (นวัตกรรม BURT) ทั้งที่ chunk เฉลยมีคำตอบอยู่ในประโยคแรก"
+  }
+ ]
+}

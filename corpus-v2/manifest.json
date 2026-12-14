@@ -1,0 +1,868 @@
+{
+  "docs": [
+    {
+      "id": "advanc-2025-th",
+      "ticker": "ADVANC",
+      "lang": "th",
+      "pages": 453,
+      "sha256": "6385741032f42f66908ed0228bcb0a1bc4d28f3308d8c3183685a66e477701f8",
+      "source_url": "https://weblink.set.or.th/dat/f56/0268E1N100320261940590803T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "advanc-2025-en",
+      "ticker": "ADVANC",
+      "lang": "en",
+      "pages": 444,
+      "sha256": "8e35011b5df70e6ca9543b24ee7bdca591aa52c60928dabd5855865a9c578f29",
+      "source_url": "https://weblink.set.or.th/dat/f56/0268E1N100320261943230261E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "aot-2025-th",
+      "ticker": "AOT",
+      "lang": "th",
+      "pages": 363,
+      "sha256": "7efd58bdd4208de12737491edca3664225cddea061847740d5add179c3a40680",
+      "source_url": "https://weblink.set.or.th/dat/f56/0765ONE291220251619080924T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "aot-2025-en",
+      "ticker": "AOT",
+      "lang": "en",
+      "pages": 371,
+      "sha256": "947dd4cf454c9e154f6f7e5aa2cc5442b126aa5a9d37db9908222d08ce457451",
+      "source_url": "https://weblink.set.or.th/dat/f56/0765ONE291220251620450584E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "awc-2025-th",
+      "ticker": "AWC",
+      "lang": "th",
+      "pages": 530,
+      "sha256": "5caf85d0622004fe05f46180f43dc7e80a28be0746c93fd33ba1972f303eaaf5",
+      "source_url": "https://weblink.set.or.th/dat/f56/1523ONE230320261351350552T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "awc-2025-en",
+      "ticker": "AWC",
+      "lang": "en",
+      "pages": 530,
+      "sha256": "d63d75bff8ce728c11b3cceb47abd2941662842f07c638cdd7e72d4a5d83fd9d",
+      "source_url": "https://weblink.set.or.th/dat/f56/1523ONE230320261351480350E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bbl-2025-th",
+      "ticker": "BBL",
+      "lang": "th",
+      "pages": 233,
+      "sha256": "8d03941f814c7e572e9790425abf96efd4f9da8a51a79217cc9e2d4971c6caeb",
+      "source_url": "https://weblink.set.or.th/dat/f56/0001ONE100320261919160086T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bbl-2025-en",
+      "ticker": "BBL",
+      "lang": "en",
+      "pages": 233,
+      "sha256": "bd7631c3f8c8e631ebbf0793e13fc20862a57a5a22c409bbd29f1bce058c8038",
+      "source_url": "https://weblink.set.or.th/dat/f56/0001ONE100320261925230679E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bcp-2025-th",
+      "ticker": "BCP",
+      "lang": "th",
+      "pages": 437,
+      "sha256": "8a1c72c3f9f9c7d8ef569fd138aa5de96e95440521c4ad95a31c7e0b8b26a5e8",
+      "source_url": "https://weblink.set.or.th/dat/f56/0420E1N190320262153340618T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bcp-2025-en",
+      "ticker": "BCP",
+      "lang": "en",
+      "pages": 427,
+      "sha256": "dcadb6ff70d6e2fd7955c50fecc060937dbb3893388b09b46eb52b192d839c98",
+      "source_url": "https://weblink.set.or.th/dat/f56/0420E1N190320262206130288E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bdms-2025-th",
+      "ticker": "BDMS",
+      "lang": "th",
+      "pages": 302,
+      "sha256": "5ecad30cd60fc80ddd53f89134e7c30e8de775786d3b17e9837a024bec5b1880",
+      "source_url": "https://weblink.set.or.th/dat/f56/0264ONE270320261453210139T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bdms-2025-en",
+      "ticker": "BDMS",
+      "lang": "en",
+      "pages": 302,
+      "sha256": "99ccca9aab2731fae06f144c0acfea70553a5e988434934eceb988e3617aac89",
+      "source_url": "https://weblink.set.or.th/dat/f56/0264ONE270320261459190552E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bem-2025-th",
+      "ticker": "BEM",
+      "lang": "th",
+      "pages": 366,
+      "sha256": "93693c5cc769b05df8495aa8ea2893c7a8d8048ef1488538c6cc5a3b923ec5f5",
+      "source_url": "https://weblink.set.or.th/dat/f56/1303E1N240320260855180438T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bem-2025-en",
+      "ticker": "BEM",
+      "lang": "en",
+      "pages": 393,
+      "sha256": "fed6b0590b384c2d85934d1133d886464460ed1a34597fd04e047376346f0319",
+      "source_url": "https://weblink.set.or.th/dat/f56/1303E1N240320260850560441E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bh-2025-th",
+      "ticker": "BH",
+      "lang": "th",
+      "pages": 382,
+      "sha256": "32c3d3c271ddc7ead2684e8183259d53b78a017619c9de1a384a253e2cd559d6",
+      "source_url": "https://weblink.set.or.th/dat/f56/0168ONE230320261649430991T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bh-2025-en",
+      "ticker": "BH",
+      "lang": "en",
+      "pages": 382,
+      "sha256": "43bc232e426d9d6e3c4efe28c8da3bd13eaa211000535905b94f66187288dc35",
+      "source_url": "https://weblink.set.or.th/dat/f56/0168ONE230320261656400556E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bjc-2025-th",
+      "ticker": "BJC",
+      "lang": "th",
+      "pages": 566,
+      "sha256": "b820af2d1950737448bc7f2fead76ca3262ac163a023365847681f5965e8fa87",
+      "source_url": "https://weblink.set.or.th/dat/f56/0002ONE310320262041440651T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "bjc-2025-en",
+      "ticker": "BJC",
+      "lang": "en",
+      "pages": 553,
+      "sha256": "825cca7590329b53f741ba402dda9dd089ad92e9279538f42c1a2d57f2aa1764",
+      "source_url": "https://weblink.set.or.th/dat/f56/0002ONE310320262047260139E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ccet-2025-th",
+      "ticker": "CCET",
+      "lang": "th",
+      "pages": 225,
+      "sha256": "e40153964893e1e2646e1372764de3181e71ba0bec944423e6ff070371fcbb40",
+      "source_url": "https://weblink.set.or.th/dat/f56/0639ONE310320261108040506T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ccet-2025-en",
+      "ticker": "CCET",
+      "lang": "en",
+      "pages": 223,
+      "sha256": "8d143fb1e39fc5f0e2264eb36d2ed83faf412f780a5e7f58d915f6ec1ca81575",
+      "source_url": "https://weblink.set.or.th/dat/f56/0639ONE310320261111300054E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "com7-2025-th",
+      "ticker": "COM7",
+      "lang": "th",
+      "pages": 392,
+      "sha256": "a44855823aa296680bad50e13688ffc94bd860d5dedbaa7d79403cbeb1b3b0e6",
+      "source_url": "https://weblink.set.or.th/dat/f56/1272E1N100320261809550887T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "com7-2025-en",
+      "ticker": "COM7",
+      "lang": "en",
+      "pages": 394,
+      "sha256": "5aacdf85a4f68be01942041d090df47ea0bbfc6134077924b749d3e4f6feadf4",
+      "source_url": "https://weblink.set.or.th/dat/f56/1272E1N100320261808160654E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "cpall-2025-th",
+      "ticker": "CPALL",
+      "lang": "th",
+      "pages": 546,
+      "sha256": "6003edc9d015a655b32d70ca0445134210c3b7d28c14539a4eb4d88b3018908f",
+      "source_url": "https://weblink.set.or.th/dat/f56/0737E1N260320261522390725T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "cpall-2025-en",
+      "ticker": "CPALL",
+      "lang": "en",
+      "pages": 562,
+      "sha256": "c7486f89d25452587ea9abb4e3a4c3bcb6b9265a0f864641ca43db570ecb99fc",
+      "source_url": "https://weblink.set.or.th/dat/f56/0737E1N260320261523300483E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "cpf-2025-th",
+      "ticker": "CPF",
+      "lang": "th",
+      "pages": 332,
+      "sha256": "d9180708a1a7072aeeb89b64e099d352ffd38b641c06fa5383b0ea022dc735db",
+      "source_url": "https://weblink.set.or.th/dat/f56/0101ONE260320261317330115T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "cpf-2025-en",
+      "ticker": "CPF",
+      "lang": "en",
+      "pages": 296,
+      "sha256": "0eae74cce9fdabf919ae35dce26685db9132376590e5718e2b7849c94edeea2b",
+      "source_url": "https://weblink.set.or.th/dat/f56/0101ONE260320261318380385E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "cpn-2025-th",
+      "ticker": "CPN",
+      "lang": "th",
+      "pages": 497,
+      "sha256": "2daef0440cb7d7f45e85ed7290d8ffd10f9c8e8d8c452abfce836de26f39c3a7",
+      "source_url": "https://weblink.set.or.th/dat/f56/0481E1N250320261722210280T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "cpn-2025-en",
+      "ticker": "CPN",
+      "lang": "en",
+      "pages": 487,
+      "sha256": "d2ce8c68460c6f50d2a631f29f85188a57b31a8e993c33d4a8e926feae24ccce",
+      "source_url": "https://weblink.set.or.th/dat/f56/0481E1N250320261721280231E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "crc-2025-th",
+      "ticker": "CRC",
+      "lang": "th",
+      "pages": 522,
+      "sha256": "1f4cc1de945f87f97a0d72b31e510c167d1047d29493a95e78c71e28e324bf57",
+      "source_url": "https://weblink.set.or.th/dat/f56/1559ONE130320261607530596T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "crc-2025-en",
+      "ticker": "CRC",
+      "lang": "en",
+      "pages": 517,
+      "sha256": "96f3f79517ee9ddb3ed0a01eb8da3f7e65112f699e99ab97b8d28795b465b13d",
+      "source_url": "https://weblink.set.or.th/dat/f56/1559ONE130320261607120652E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "delta-2025-th",
+      "ticker": "DELTA",
+      "lang": "th",
+      "pages": 340,
+      "sha256": "f9e8a1e7731decfae8762a480059ad857a28ea27d5eb9fa7a2ecde1196ef4004",
+      "source_url": "https://weblink.set.or.th/dat/f56/0528E1N300420261059460509T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "delta-2025-en",
+      "ticker": "DELTA",
+      "lang": "en",
+      "pages": 356,
+      "sha256": "3b2309e3a2c2b867d907a69d65909b1310ed1c73767be257a175f5850e9d4f40",
+      "source_url": "https://weblink.set.or.th/dat/f56/0528E1N300420261100260750E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "egco-2025-th",
+      "ticker": "EGCO",
+      "lang": "th",
+      "pages": 446,
+      "sha256": "536ce5baeeb942014396ba45564e8321bc977ab24272264ff4cd0cf9e6be5359",
+      "source_url": "https://weblink.set.or.th/dat/f56/0465ONE180320261625590352T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "egco-2025-en",
+      "ticker": "EGCO",
+      "lang": "en",
+      "pages": 428,
+      "sha256": "c84e54537fc5e7e9424542e8cd9774d248859ee7fed80a28e41b99499af55f18",
+      "source_url": "https://weblink.set.or.th/dat/f56/0465ONE180320261627400483E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "gpsc-2025-th",
+      "ticker": "GPSC",
+      "lang": "th",
+      "pages": 476,
+      "sha256": "c5d7b4b2f686f6f05b44c07f822d728c30bcf65a51d98f9455b9480af7b55d8d",
+      "source_url": "https://weblink.set.or.th/dat/f56/1258ONE090320261142470328T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "gpsc-2025-en",
+      "ticker": "GPSC",
+      "lang": "en",
+      "pages": 438,
+      "sha256": "a6eb6ff92e48d7a71045ecf288b0e2fbae1cf5ed7cf0cd90a6058df518aad710",
+      "source_url": "https://weblink.set.or.th/dat/f56/1258ONE090320261142270485E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "gulf-2025-th",
+      "ticker": "GULF",
+      "lang": "th",
+      "pages": 232,
+      "sha256": "010f79c06da4dbb6920e016906a7eee4f70aadb46794dee3e8bd3415832c1e0b",
+      "source_url": "https://weblink.set.or.th/dat/f56/2023ONE050320261956340770T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "gulf-2025-en",
+      "ticker": "GULF",
+      "lang": "en",
+      "pages": 220,
+      "sha256": "6802fdb29dc1709abbc324613d40fe21a206f204689341936b121e10aa832055",
+      "source_url": "https://weblink.set.or.th/dat/f56/2023ONE050320261957590867E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "hmpro-2025-th",
+      "ticker": "HMPRO",
+      "lang": "th",
+      "pages": 470,
+      "sha256": "530a01bed2ea5edb925cdf7ab50e3bddee1a2247ca19fe83d70c8318b0f955ab",
+      "source_url": "https://weblink.set.or.th/dat/f56/0661ONE170320261829080206T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "hmpro-2025-en",
+      "ticker": "HMPRO",
+      "lang": "en",
+      "pages": 466,
+      "sha256": "2971aaae9e66c197562568a7f65e58d532b3fecd836c5ae9a9273381e680666b",
+      "source_url": "https://weblink.set.or.th/dat/f56/0661ONE170320261829300715E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ivl-2025-th",
+      "ticker": "IVL",
+      "lang": "th",
+      "pages": 300,
+      "sha256": "89f57fac18d58ad5536474e4eaa2d1720701b92c0b28f5ed19bc0365c4867972",
+      "source_url": "https://weblink.set.or.th/dat/f56/1027ONE200320261303090934T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ivl-2025-en",
+      "ticker": "IVL",
+      "lang": "en",
+      "pages": 246,
+      "sha256": "2aab3e77eb76fd10808c90f874451d85b80c2b1215590a9b12607c672441da51",
+      "source_url": "https://weblink.set.or.th/dat/f56/1027ONE200320261303190524E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "kbank-2025-th",
+      "ticker": "KBANK",
+      "lang": "th",
+      "pages": 180,
+      "sha256": "5515ba1b5ee2c74e650efb8624fb5d96c63605abf507cf2ddb84ae347e92a85e",
+      "source_url": "https://weblink.set.or.th/dat/f56/0016ONE110320262030430891T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "kbank-2025-en",
+      "ticker": "KBANK",
+      "lang": "en",
+      "pages": 180,
+      "sha256": "5e69f9e232583ab4aa09bdcbff9158a826176119f6f17231bccac7dde292f23d",
+      "source_url": "https://weblink.set.or.th/dat/f56/0016ONE110320262031080727E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "kkp-2025-th",
+      "ticker": "KKP",
+      "lang": "th",
+      "pages": 444,
+      "sha256": "3d9a577776725ca4719a6cd7bcab02be3246a7e45188354e025663c63b5fbb6b",
+      "source_url": "https://weblink.set.or.th/dat/f56/0121ONE230320261628100078T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "kkp-2025-en",
+      "ticker": "KKP",
+      "lang": "en",
+      "pages": 444,
+      "sha256": "cb935925a026546b539bf81ec544f3b82ba4c73a3ef3ea4ca28f5a9195ef80fc",
+      "source_url": "https://weblink.set.or.th/dat/f56/0121ONE230320261630260927E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ktb-2025-th",
+      "ticker": "KTB",
+      "lang": "th",
+      "pages": 400,
+      "sha256": "e8a775aebb36225e106f8050b93634674685b2e7c7ba9d161fbf097ca748fdcb",
+      "source_url": "https://weblink.set.or.th/dat/f56/0150ONE050320262149000913T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ktb-2025-en",
+      "ticker": "KTB",
+      "lang": "en",
+      "pages": 400,
+      "sha256": "a485c9a5ad51c6ac8cfb38e8e4c59e438c11dee4027eacfb80220fc1bd739ab0",
+      "source_url": "https://weblink.set.or.th/dat/f56/0150ONE050320262149470350E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ktc-2025-th",
+      "ticker": "KTC",
+      "lang": "th",
+      "pages": 368,
+      "sha256": "ef65e3e5b1eced6b92d6c304f7d638dc7d5d61608c07ba901ef38eb399ba4734",
+      "source_url": "https://weblink.set.or.th/dat/f56/0689E1N270220261723070250T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ktc-2025-en",
+      "ticker": "KTC",
+      "lang": "en",
+      "pages": 402,
+      "sha256": "14873e7acc1323e1e27aab2d3c99265b689fdc73178c88ef82330567ea4a2362",
+      "source_url": "https://weblink.set.or.th/dat/f56/0689E1N270220261724020452E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "lh-2025-th",
+      "ticker": "LH",
+      "lang": "th",
+      "pages": 328,
+      "sha256": "e069568cbb8801f7eafa03750d7d207ea29872305b70944da9937a57b8ed1414",
+      "source_url": "https://weblink.set.or.th/dat/f56/0143E1N300320261626300009T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "mint-2025-th",
+      "ticker": "MINT",
+      "lang": "th",
+      "pages": 446,
+      "sha256": "e41e5e721ebe55a2ab76ea8b0abe4a95113fff9bb43557bd585647a29edb95ca",
+      "source_url": "https://weblink.set.or.th/dat/f56/0128ONE270320261218180617T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "mint-2025-en",
+      "ticker": "MINT",
+      "lang": "en",
+      "pages": 446,
+      "sha256": "0bd2e96463c1b0bd0283207bcc7c3389fbacd23bf5e28df4c1fe7f9870eb4b36",
+      "source_url": "https://weblink.set.or.th/dat/f56/0128ONE270320261219150140E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "mrdiyt-2025-th",
+      "ticker": "MRDIYT",
+      "lang": "th",
+      "pages": 254,
+      "sha256": "f4ccd336697ddcccf83e4ec9142d35b19aa607e7c855833401b1ba482636f9e0",
+      "source_url": "https://weblink.set.or.th/dat/f56/2018ONE310320261449400175T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "mrdiyt-2025-en",
+      "ticker": "MRDIYT",
+      "lang": "en",
+      "pages": 264,
+      "sha256": "142ad45a38ae76bc816d95e439d80121a9ea6a529044a3f9525cc00b926a5082",
+      "source_url": "https://weblink.set.or.th/dat/f56/2018ONE310320261450020728E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "mtc-2025-th",
+      "ticker": "MTC",
+      "lang": "th",
+      "pages": 326,
+      "sha256": "5c00e8b423ece47e6d461e09e23c92219c9b7d1ae94fb8c13f72737be571e914",
+      "source_url": "https://weblink.set.or.th/dat/f56/1225E1N180320262008300666T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "mtc-2025-en",
+      "ticker": "MTC",
+      "lang": "en",
+      "pages": 312,
+      "sha256": "deae112cefa577f9b5dce5b9ec8c6d94f0fd5d7084c2fd87cac9c168c05f8f5d",
+      "source_url": "https://weblink.set.or.th/dat/f56/1225E1N180320262010010657E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "or-2025-th",
+      "ticker": "OR",
+      "lang": "th",
+      "pages": 190,
+      "sha256": "32bb97c7dcb44beb5d6c2c3c9102df84853d122a7a421c478931a82f15f3b3da",
+      "source_url": "https://weblink.set.or.th/dat/f56/1601ONE090320262153250442T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "or-2025-en",
+      "ticker": "OR",
+      "lang": "en",
+      "pages": 191,
+      "sha256": "e9a19a241539d493ae8db298589ef0467627ed22b0cf3ad4aa21a8b395c52cb4",
+      "source_url": "https://weblink.set.or.th/dat/f56/1601ONE090320262152590610E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "osp-2025-th",
+      "ticker": "OSP",
+      "lang": "th",
+      "pages": 363,
+      "sha256": "6c3d347e07043f539ca88012455dbc0dce494df3d3039ad8b3fd4b1fa29f4198",
+      "source_url": "https://weblink.set.or.th/dat/f56/1450E1N270320261455240645T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "osp-2025-en",
+      "ticker": "OSP",
+      "lang": "en",
+      "pages": 361,
+      "sha256": "5401acfe7d9987d2dee0b24696c96d092c4db36b17c7bac5b7fc0a4e8f610a47",
+      "source_url": "https://weblink.set.or.th/dat/f56/1450E1N270320261459000247E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ptt-2025-th",
+      "ticker": "PTT",
+      "lang": "th",
+      "pages": 464,
+      "sha256": "d187160863381a6aa27e424388f64d5715c6728a3055a87405e2e53ce45c5191",
+      "source_url": "https://weblink.set.or.th/dat/f56/0646ONE120320262211000257T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ptt-2025-en",
+      "ticker": "PTT",
+      "lang": "en",
+      "pages": 464,
+      "sha256": "a7482f998217c9a7db787873bf9c4676bf30ed176d5546efe4bb5691f3049240",
+      "source_url": "https://weblink.set.or.th/dat/f56/0646ONE120320262215100764E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "pttep-2025-th",
+      "ticker": "PTTEP",
+      "lang": "th",
+      "pages": 553,
+      "sha256": "edfda9558612f5b32c3f2128990929755c4910e6ac14a0c4396a2af0dba7d637",
+      "source_url": "https://weblink.set.or.th/dat/f56/0355ONE270220261712080124T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "pttep-2025-en",
+      "ticker": "PTTEP",
+      "lang": "en",
+      "pages": 557,
+      "sha256": "862da44940989276358e7872a632dfa8f6181545cde1ed044482c9871d1957b7",
+      "source_url": "https://weblink.set.or.th/dat/f56/0355ONE270220261718420885E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "pttgc-2025-th",
+      "ticker": "PTTGC",
+      "lang": "th",
+      "pages": 446,
+      "sha256": "b54e62a3ecc8451037fe24c906509c5782eb3d26eecf76368eca4595d52928b9",
+      "source_url": "https://weblink.set.or.th/dat/f56/1074ONE050320261736380917T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "pttgc-2025-en",
+      "ticker": "PTTGC",
+      "lang": "en",
+      "pages": 412,
+      "sha256": "cf1c488dafa30b46138c0f3f83ec74b2f7c7549d97b7471409b68c9204c2a0d0",
+      "source_url": "https://weblink.set.or.th/dat/f56/1074ONE050320261738230589E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ratch-2025-th",
+      "ticker": "RATCH",
+      "lang": "th",
+      "pages": 452,
+      "sha256": "57f384b8ad4f53a45f48e50c0dba4d984d36f7f83ebcb3f6e34601e870668ac2",
+      "source_url": "https://weblink.set.or.th/dat/f56/0637ONE300320261117350745T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ratch-2025-en",
+      "ticker": "RATCH",
+      "lang": "en",
+      "pages": 432,
+      "sha256": "dc70b9b43c828fbb9b1f8a694ed86fc10ec04063ffc25b3d16792a8772321c81",
+      "source_url": "https://weblink.set.or.th/dat/f56/0637ONE300320261118450050E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "scb-2025-th",
+      "ticker": "SCB",
+      "lang": "th",
+      "pages": 391,
+      "sha256": "8e1ebf549868ded10dbbca41881b9121a82e66cb4711d66ad55ce4852408db67",
+      "source_url": "https://weblink.set.or.th/dat/f56/1706ONE090320262212170223T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "scb-2025-en",
+      "ticker": "SCB",
+      "lang": "en",
+      "pages": 362,
+      "sha256": "d9e86c0d2a00e7660bb3b6679d05566870e3d66601dbf075f5fdd127ce4c8e94",
+      "source_url": "https://weblink.set.or.th/dat/f56/1706ONE090320262211530010E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "scc-2025-th",
+      "ticker": "SCC",
+      "lang": "th",
+      "pages": 445,
+      "sha256": "f650732da42cf8bb73ef293c6a4bab1896025c8b029f909fda3580c717d6f8de",
+      "source_url": "https://weblink.set.or.th/dat/f56/0003ONE240220261642250003T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "scc-2025-en",
+      "ticker": "SCC",
+      "lang": "en",
+      "pages": 415,
+      "sha256": "bfdede923f62b04ec117f129f67caf486fe8cf750a252f1613f0134235ba53e7",
+      "source_url": "https://weblink.set.or.th/dat/f56/0003ONE240220261643310632E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "scgp-2025-th",
+      "ticker": "SCGP",
+      "lang": "th",
+      "pages": 396,
+      "sha256": "8c22a1dce01fec7dbdbd2a5aea5bb7cfa21b98d0608030b8d3c9299eeee93a60",
+      "source_url": "https://weblink.set.or.th/dat/f56/1580ONE230220260811410023T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "scgp-2025-en",
+      "ticker": "SCGP",
+      "lang": "en",
+      "pages": 372,
+      "sha256": "5d7ee298fdbca4e3a1aff60a53862e92e3d5a837126084be4b800f58c5a57931",
+      "source_url": "https://weblink.set.or.th/dat/f56/1580ONE020320260816160542E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tcap-2025-th",
+      "ticker": "TCAP",
+      "lang": "th",
+      "pages": 506,
+      "sha256": "3cf1558056a9a1330c6c552884b0cd194667a4cd42ac8390e925672429fe642e",
+      "source_url": "https://weblink.set.or.th/dat/f56/0083ONE240320261417300671T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tcap-2025-en",
+      "ticker": "TCAP",
+      "lang": "en",
+      "pages": 546,
+      "sha256": "d7dc48f3637d97c53195fc6c3bb5be74f25c54524dcea1ca5522a8abf0c18dae",
+      "source_url": "https://weblink.set.or.th/dat/f56/0083ONE240320261433280191E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tfg-2025-th",
+      "ticker": "TFG",
+      "lang": "th",
+      "pages": 266,
+      "sha256": "1f08cf9f522a891b5fd7d71ed2d711cacab778266b51e5dbe0722fe7a334ffe2",
+      "source_url": "https://weblink.set.or.th/dat/f56/1202ONE310320261522170634T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tfg-2025-en",
+      "ticker": "TFG",
+      "lang": "en",
+      "pages": 250,
+      "sha256": "415dd08bbb815acf974c066e23e85aa5552da2c91f5b048fd0d5df00d02805d5",
+      "source_url": "https://weblink.set.or.th/dat/f56/1202ONE310320261522360372E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "thai-2025-th",
+      "ticker": "THAI",
+      "lang": "th",
+      "pages": 217,
+      "sha256": "557c6e53ac5033af9a960ac00b14ad5c9f6d9734cdaafb12f905cb9fc6ef932b",
+      "source_url": "https://weblink.set.or.th/dat/f56/0245ONE140520260906500493T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tidlor-2025-th",
+      "ticker": "TIDLOR",
+      "lang": "th",
+      "pages": 332,
+      "sha256": "c71456fbcb938ad0e7013c83f146cd0caf023c005f1a7ba2ede77e1cc88e5419",
+      "source_url": "https://weblink.set.or.th/dat/f56/2027ONE270320262016490021T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tidlor-2025-en",
+      "ticker": "TIDLOR",
+      "lang": "en",
+      "pages": 299,
+      "sha256": "1b8f2fbb15ce40a071370cefc7a8a95188ffed956531e5de4b016bba1c4dd6e8",
+      "source_url": "https://weblink.set.or.th/dat/f56/2027ONE270320262017520247E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tisco-2025-th",
+      "ticker": "TISCO",
+      "lang": "th",
+      "pages": 366,
+      "sha256": "6be32c0c7c74e79fb4bc79da35f22586f0e35ecf23d3422e3b2a63ab5dbb8c58",
+      "source_url": "https://weblink.set.or.th/dat/f56/0999ONE240320261455400588T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tisco-2025-en",
+      "ticker": "TISCO",
+      "lang": "en",
+      "pages": 366,
+      "sha256": "f62493bf00762c97d428716e7321dbaa9a7cb35b8007e021823e391f88391f70",
+      "source_url": "https://weblink.set.or.th/dat/f56/0999ONE240320261326010623E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tli-2025-th",
+      "ticker": "TLI",
+      "lang": "th",
+      "pages": 446,
+      "sha256": "eed4d71d42b052e553e7adb467d3ead0c234920dca61fd62116ae76f850a470c",
+      "source_url": "https://weblink.set.or.th/dat/f56/1697ONE270320261342100483T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tli-2025-en",
+      "ticker": "TLI",
+      "lang": "en",
+      "pages": 386,
+      "sha256": "ecc56289c618ce938a7b00d7adbdc442aec349d4359b83c2c423d8503bd78f46",
+      "source_url": "https://weblink.set.or.th/dat/f56/1697ONE270320261342290033E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "top-2025-th",
+      "ticker": "TOP",
+      "lang": "th",
+      "pages": 389,
+      "sha256": "d325fd1d655ad0fe9989e9b2f8f374cb9029a44c25ca199190f6a35e2c285f53",
+      "source_url": "https://weblink.set.or.th/dat/f56/0796ONE250220261200130983T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "top-2025-en",
+      "ticker": "TOP",
+      "lang": "en",
+      "pages": 389,
+      "sha256": "7feec8fc180f7240276d62858c0e2c06dda733013001e01188e2a5c1c4372ef5",
+      "source_url": "https://weblink.set.or.th/dat/f56/0796ONE250220261308080770E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "true-2025-th",
+      "ticker": "TRUE",
+      "lang": "th",
+      "pages": 496,
+      "sha256": "efa4059cbfcd40e05b7e2e80291f5efdcf003b16e9155cf3689a15a544cf2724",
+      "source_url": "https://weblink.set.or.th/dat/f56/1756ONE270320262012270013T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "true-2025-en",
+      "ticker": "TRUE",
+      "lang": "en",
+      "pages": 413,
+      "sha256": "866267e27fb84f1550a2167c01a629d8460030e8580a6af67774dfd16515e4b2",
+      "source_url": "https://weblink.set.or.th/dat/f56/1756ONE270320262011160517E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ttb-2025-th",
+      "ticker": "TTB",
+      "lang": "th",
+      "pages": 364,
+      "sha256": "cdc8c47a3a7c78611866f390739bb7ca0ac560f1994c491d305e5f4b3c3305f4",
+      "source_url": "https://weblink.set.or.th/dat/f56/0068ONE230320261242060658T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "ttb-2025-en",
+      "ticker": "TTB",
+      "lang": "en",
+      "pages": 323,
+      "sha256": "d48f7de8e44a19b54c48d352238d6f7acca0d8e28569133579663bd254941d66",
+      "source_url": "https://weblink.set.or.th/dat/f56/0068ONE230320261243050029E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tu-2025-th",
+      "ticker": "TU",
+      "lang": "th",
+      "pages": 503,
+      "sha256": "40fc37816adfbc6a92d8574f2a53350f4223fea9b03e1854a5c9b420e0e27d0c",
+      "source_url": "https://weblink.set.or.th/dat/f56/0450E1N060320262124000367T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "tu-2025-en",
+      "ticker": "TU",
+      "lang": "en",
+      "pages": 478,
+      "sha256": "66a7e4e51798663bc3299d1ff665ef56baa560dc8214a1cbb63346ac9d429109",
+      "source_url": "https://weblink.set.or.th/dat/f56/0450E1N060320262122520842E.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "wha-2025-th",
+      "ticker": "WHA",
+      "lang": "th",
+      "pages": 474,
+      "sha256": "2abae90ff253b8d180e1c3d92e9aa8780470f5a95f51eeae3b23ae6c234e1290",
+      "source_url": "https://weblink.set.or.th/dat/f56/1107ONE270320261733120315T.zip",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "id": "wha-2025-en",
+      "ticker": "WHA",
+      "lang": "en",
+      "pages": 462,
+      "sha256": "0eb71b75bf73d39a97081918748fc314ac3e05eb6cf9e1bc8c57dbe8c86766cb",
+      "source_url": "https://weblink.set.or.th/dat/f56/1107ONE270320261733290551E.zip",
+      "retrieved_at": "2026-12-11"
+    }
+  ]
+}

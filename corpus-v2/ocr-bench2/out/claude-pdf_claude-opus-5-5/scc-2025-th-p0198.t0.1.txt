@@ -1,0 +1,213 @@
+198
+
+199
+
+**เอสซีจีพี ณ วันที่ 31 ธันวาคม 2568**
+
+# บริษัทเอสซีจี แพคเกจจิ้ง จำกัด (มหาชน)
+
+## สายธุรกิจบรรจุภัณฑแบบครบวงจร
+
+- 70% TCG
+  - 100% TCKK
+  - 100% TCRY
+  - 72% TWN
+  - 100% ORIENT
+  - 100% DYNA(1)
+    - 100% D-IN(1)
+  - 100% VCPC
+  - 97% PRIMACORR
+  - 99.9% INDORIS
+  - 99.9% INDOCORR
+  - 100% TCGS*
+    - 60% MYPAK (40%)
+    - 86.5% INTAN
+    - 86.5% BAHANA
+    - 86.5% RAPIPACK
+    - 94.1% SOVI
+- 100% SCGPS*
+  - 100% PPC
+- 51% SCGP-T*
+  - 75% CONIMEX
+- 100% SCGPRP*
+  - 100% VEXCEL
+  - 25% HPT(2)
+- 75% TCFP*
+  - 99.8% PREPACK
+  - 99.9% BATICO
+- 100% SCGPRS*
+  - 100% DUY TAN
+    - 100% DTLA
+    - 100% DTPM
+    - 100% DTBD
+    - 100% MATA
+- 100% SKIC
+  - 70% VKPC
+  - 87% SCGPSS* (13%)
+    - 39.9% FAJAR (59.9%)
+      - 100% DAP
+    - 100% GO-PAK
+      - 100% GPVN
+      - 100% GPPVN
+      - 100% GPI
+    - 68.3% IPP(3)
+    - 70% SPV
+    - 100% LPPM (UK)
+      - 100% LPPM (IE)
+- 16.8% / 58% UPPC
+  - 100% UIEC*(4)
+- 40% P&S*(2)
+- 98.2% TCP
+- 100% SCGPE
+- 100% IHP*
+  - 89.1% DELTALAB GLOBAL*
+    - 100% DELTALAB
+      - 100% KEYLAB
+      - 100% NIRCO
+      - 100% ENFA
+      - 100% EQUILABO
+      - 85% BICAPPA
+  - 26.5% / 63.5% VEM-TH
+
+## สายธุรกิจเยื่อและกระดาษ
+
+- 69.6% PPPC
+  - 100% TPC
+    - 45% SNP(2)
+    - 100% SFT
+      - 100% SFT1
+      - 100% SFT2
+      - 100% SFT3
+      - 100% SFT4
+      - 100% SFT5
+      - 100% SFT6
+      - 100% SFT7
+      - 100% SFT8
+      - 25% SHG(2)
+
+## ธุรกิจรีไซเคิลและหนวยงานสวนกลาง
+
+- 100% SPEC
+- 100% IVQ
+  - 31.5% PACKWORKS(2)
+- 100% SKIC INTER*
+  - 90.1% JORDAN
+- 49% STP(2)
+- 100% PEUTE*
+  - 100% PPR
+  - 100% PKR
+  - 100% PRI*
+    - 100% PPT
+    - 100% PUK
+    - 100% PRS
+    - 45% ReUse SAS(2)
+  - 100% PI*
+    - 100% IP
+
+<table>
+<tr><th>ชื่อยอ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>TCG</td><td>บริษัทกลุมสยามบรรจุภัณฑ จำกัด</td></tr>
+<tr><td>TCKK</td><td>บริษัทไทยคอนเทนเนอรขอนแกน จำกัด</td></tr>
+<tr><td>TCRY</td><td>บริษัทไทยคอนเทนเนอรระยอง จำกัด</td></tr>
+<tr><td>TWN</td><td>บริษัทตะวันนาบรรจุภัณฑ จำกัด</td></tr>
+<tr><td>ORIENT</td><td>บริษัทโอเรียนทคอนเทนเนอร จำกัด</td></tr>
+<tr><td>DYNA</td><td>บริษัทไดนา แพคส จำกัด (1)</td></tr>
+<tr><td>D-IN</td><td>บริษัทดี อิน แพค จำกัด (1)</td></tr>
+<tr><td>VCPC</td><td>Vina Corrugated Packaging Co., Ltd.</td></tr>
+<tr><td>PRIMACORR</td><td>PT Primacorr Mandiri</td></tr>
+<tr><td>INDORIS</td><td>PT Indoris Printingdo</td></tr>
+<tr><td>INDOCORR</td><td>PT Indocorr Packaging Cikarang</td></tr>
+<tr><td>TCGS</td><td>TCG Solutions Pte. Ltd.*</td></tr>
+<tr><td>SOVI</td><td>Bien Hoa Packaging Joint Stock Company</td></tr>
+<tr><td>INTAN</td><td>PT Indonesia Dirtajaya Aneka Industri Box</td></tr>
+<tr><td>BAHANA</td><td>PT Bahana Buana Box</td></tr>
+<tr><td>RAPIPACK</td><td>PT Rapipack Asritama</td></tr>
+<tr><td>MYPAK</td><td>PT Prokemas Adhikari Kreasi</td></tr>
+</table>
+
+<table>
+<tr><th>ชื่อยอ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>SCGPS</td><td>บริษัทเอสซีจีพี โซลูชั่น จำกัด *</td></tr>
+<tr><td>PPC</td><td>บริษัทพรีซิชั่น พริ้นท จำกัด</td></tr>
+<tr><td>SCGP-T</td><td>บริษัทเอสซีจีพี-ที พลาสติกส จำกัด *</td></tr>
+<tr><td>CONIMEX</td><td>บริษัทคอนิเมก จำกัด</td></tr>
+<tr><td>SCGPRP</td><td>บริษัทเอสซีจีพี รีจิด พลาสติกส จำกัด *</td></tr>
+<tr><td>VEXCEL</td><td>บริษัทเว็กซเซล แพ็ค จำกัด</td></tr>
+<tr><td>HPT</td><td>บริษัทโฮวะ แพ็คเกจจิ้ง (ประเทศไทย) จำกัด (2)</td></tr>
+<tr><td>TCFP</td><td>บริษัททีซี เฟล็กซิเบิ้ลแพคเกจจิ้ง จำกัด *</td></tr>
+<tr><td>PREPACK</td><td>บริษัทพรีแพค ประเทศไทย จำกัด</td></tr>
+<tr><td>BATICO</td><td>Tin Thanh Packing Joint Stock Company</td></tr>
+<tr><td>SCGPRS</td><td>SCGP Rigid Packaging Solutions Pte. Ltd. *</td></tr>
+<tr><td>DUY TAN</td><td>Duy Tan Plastics Manufacturing Corporation Joint Stock Company</td></tr>
+<tr><td>DTLA</td><td>Duy Tan Long An Co., Ltd.</td></tr>
+<tr><td>DTPM</td><td>Duy Tan Precision Mold Co., Ltd.</td></tr>
+<tr><td>DTBD</td><td>Duy Tan Binh Duong Plastics Co., Ltd.</td></tr>
+<tr><td>MATA</td><td>Mata Plastics Co., Ltd.</td></tr>
+<tr><td>SKIC</td><td>บริษัทสยามคราฟทอุตสาหกรรม จำกัด</td></tr>
+<tr><td>VKPC</td><td>Vina Kraft Paper Co., Ltd.</td></tr>
+<tr><td>SCGPSS</td><td>SCGP Solutions (Singapore) Pte., Ltd. *</td></tr>
+<tr><td>FAJAR</td><td>PT Fajar Surya Wisesa Tbk.<br>(บริษัทจดทะเบียนในตลาดหลักทรัพยประเทศอินโดนีเซีย)</td></tr>
+<tr><td>DAP</td><td>PT Dayasa Aria Prima</td></tr>
+<tr><td>GO-PAK</td><td>Go-Pak UK Limited</td></tr>
+<tr><td>GPVN</td><td>Go-Pak Vietnam Limited</td></tr>
+<tr><td>GPPVN</td><td>Go-Pak Paper Products Vietnam Co., Ltd.</td></tr>
+<tr><td>GPI</td><td>Go-Pak International Co., Ltd.</td></tr>
+<tr><td>IPP</td><td>Interpress Printers Sendirian Berhad (3)</td></tr>
+<tr><td>SPV</td><td>Starprint Vietnam Joint Stock Company</td></tr>
+<tr><td>LPPM (UK)</td><td>Law Print &amp; Packaging Management Limited</td></tr>
+<tr><td>LPPM (IE)</td><td>Law Print &amp; Packaging Management Limited</td></tr>
+<tr><td>VEM-TH</td><td>บริษัทวีอีเอ็ม (ไทยแลนด) จำกัด</td></tr>
+<tr><td>UPPC</td><td>United Pulp and Paper Co., Inc.</td></tr>
+<tr><td>UIEC</td><td>United Industrial Energy Corporation * (4)</td></tr>
+<tr><td>P&amp;S</td><td>P&amp;S Holdings Corporation * (2)</td></tr>
+<tr><td>TCP</td><td>บริษัทไทยเคนเปเปอร จำกัด (มหาชน)</td></tr>
+<tr><td>SCGPE</td><td>บริษัทเอสซีจี เปเปอร เอ็นเนอรยี่ จำกัด</td></tr>
+<tr><td>IHP</td><td>บริษัทอินเตอรเนชั่นแนล เฮลธแคร โปรดักส จำกัด *</td></tr>
+<tr><td>DELTALAB GLOBAL</td><td>Deltalab Global, S.L. *</td></tr>
+<tr><td>DELTALAB</td><td>Deltalab, S.L.</td></tr>
+<tr><td>KEYLAB</td><td>Keylab, S.L.U.</td></tr>
+<tr><td>NIRCO</td><td>Nirco, S.L.</td></tr>
+<tr><td>ENFA</td><td>Envases Farmaceuticos S.A.</td></tr>
+</table>
+
+<table>
+<tr><th>ชื่อยอ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>EQUILABO</td><td>Equilabo Scientific, S.L.U.</td></tr>
+<tr><td>BICAPPA</td><td>Bicappa Lab S.r.L.</td></tr>
+<tr><td>PPPC</td><td>บริษัทฟนิคซ พัลพ แอนด เพเพอร จำกัด (มหาชน)</td></tr>
+<tr><td>TPC</td><td>บริษัทผลิตภัณฑกระดาษไทย จำกัด</td></tr>
+<tr><td>SNP</td><td>บริษัทสยามนิปปอน อินดัสเตรียล เปเปอร จำกัด (2)</td></tr>
+<tr><td>SFT</td><td>บริษัทสยามฟอเรสทรี จำกัด</td></tr>
+<tr><td>SFT1</td><td>บริษัทสยามพนาเวศ จำกัด</td></tr>
+<tr><td>SFT2</td><td>บริษัทสวนปารังสฤษฎ จำกัด</td></tr>
+<tr><td>SFT3</td><td>บริษัทพนัสนิมิต จำกัด</td></tr>
+<tr><td>SFT4</td><td>บริษัทไทยพนาบูรณ จำกัด</td></tr>
+<tr><td>SFT5</td><td>บริษัทไทยพนาราม จำกัด</td></tr>
+<tr><td>SFT6</td><td>บริษัทไทยพนาดร จำกัด</td></tr>
+<tr><td>SFT7</td><td>บริษัทไทยพนาสณฑ จำกัด</td></tr>
+<tr><td>SFT8</td><td>บริษัทไทยวนภูมิ จำกัด</td></tr>
+<tr><td>SHG</td><td>บริษัทสหกรีน ฟอเรสท จำกัด (2)</td></tr>
+<tr><td>SPEC</td><td>บริษัทเอสซีจีพี เอ็คเซลเลนซ เทรนนิ่ง เซ็นเตอร จำกัด</td></tr>
+<tr><td>IVQ</td><td>บริษัทอินวีนิค จำกัด</td></tr>
+<tr><td>PACKWORKS</td><td>บริษัทแพ็คเวิรคส จำกัด (2)</td></tr>
+<tr><td>SKIC INTER</td><td>บริษัทเอสเคไอซี อินเตอรเนชั่นแนล จำกัด *</td></tr>
+<tr><td>JORDAN</td><td>Jordan Trading Inc.</td></tr>
+<tr><td>STP</td><td>บริษัทสยามทบพันแพคเกจจิ้ง จำกัด (2)</td></tr>
+<tr><td>PEUTE</td><td>Peute Recycling B.V. *</td></tr>
+<tr><td>PPR</td><td>Peute Papierrecycling B.V. P</td></tr>
+<tr><td>PKR</td><td>Peute Plasticrecycling B.V.</td></tr>
+<tr><td>PRI</td><td>Peute Recycling International B.V. *</td></tr>
+<tr><td>PPT</td><td>Peute Portugal, Unipessoal Lda</td></tr>
+<tr><td>PUK</td><td>Peute UK Limited</td></tr>
+<tr><td>PRS</td><td>Peute Recycling Spain S.L.</td></tr>
+<tr><td>-</td><td>ReUse SAS (2)</td></tr>
+<tr><td>PI</td><td>Peute Investments B.V. *</td></tr>
+<tr><td>IP</td><td>Infiniplast B.V.</td></tr>
+</table>
+
+**หมายเหตุ:** *Holding Company
+
+1. DYNA และ D-IN ไดดำเนินการโอนกิจการทั้งหมดใหแก ORIENT เมื่อวันที่ 1 พฤศจิกายน 2563 และไดจดทะเบียนเลิกบริษัทกับกรมพัฒนาธุรกิจการคา กระทรวงพาณิชย เมื่อวันที่ 22 ธันวาคม 2563 ปจจุบันอยูในระหวางการชำระบัญชี
+2. บริษัทรวม
+3. SCGPSS มีสิทธิออกเสียงใน IPP รวมทั้งสิ้นรอยละ 68.3 ของสิทธิออกเสียงทั้งหมดของ IPP เนื่องจากหุนบางสวนที่ SCGPSS ถือใน IPP เปนหุนบุริมสิทธิที่ไมมีสิทธิออกเสียง
+4. UIEC ไดจดทะเบียนหยุดดำเนินธุรกิจแลว เมื่อวันที่ 24 เมษายน 2540

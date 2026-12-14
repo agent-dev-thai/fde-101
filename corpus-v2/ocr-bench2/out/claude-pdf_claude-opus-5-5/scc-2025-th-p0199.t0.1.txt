@@ -1,0 +1,164 @@
+200
+
+201
+
+**เอสซีจี เคมิคอลส์ (เอสซีจีซี)** ณ วันที่ 31 ธันวาคม 2568
+
+## บริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน)
+
+### สายธุรกิจไวนิล
+
+- 99.81% TPC
+  - 7.1% ROC
+  - 70% TPC Vina
+  - 72.49% VTPC
+  - 100% NPI
+    - 100% NIT
+    - 60% NPIC
+    - 80% GNM
+    - 51% BNI
+    - 54.99% BMP
+      - 100% NBM
+  - 100% TPS
+    - 100% TPR
+      - 100% STPC
+        - 100% STPCS
+          - 100% TPC-Indo
+      - 100% Chemtech
+  - 5.37% LSP
+
+### สายธุรกิจโอเลฟินส์
+
+- 43.44% ROC
+  - 25% MTT
+  - 25% RPL
+- 65% MTT
+- 75% RPL
+- 87% SCGC ICO
+- 100% TPE
+  - 50% NPS
+  - 100% RIL 1996
+  - 54.73% MOC
+  - 100% VSCG
+    - 94.63% LSP
+
+### สายธุรกิจอื่น
+
+- 100% SCGCHTS
+  - 70% SIRPLASTE
+  - 60% KRAS RHV
+    - 100% KGVG
+      - 100% KRAS GEMERT
+      - 100% KRAS HVH
+      - 100% KRAS POLYMERS
+      - 100% KRAS RECYCLING
+    - 75% REKS
+    - 100% KRAS INVESTMENT
+    - 100% KRAS ASIA
+    - 100% KRAS BELGIUM
+- 100% SCG Chem (S)
+  - 100% TUBAN PETRO
+  - 100% SENFI Norway
+    - 100% Norner AS
+    - 100% Norner Research
+    - 100% SCGN AS
+    - 100% Xplore
+  - 100% SENFI Ventures
+- 100% SMH
+  - 51% TPCS
+  - 51% TPCH
+    - 100% TPRD
+    - 100% TPCJ
+  - 100% SENFI UK
+- 100% REPCO
+  - 100% RNV
+  - 51% FLOWLAB
+  - 100% PROTECH
+  - 100% TEXPLORE
+    - 100% SENFI SWISS
+- 100% RMT
+  - 77.65% CirPlas
+  - 100% WTE
+  - 51% KAT
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>BMP</td><td>Binh Minh Plastics Joint Stock Company<br>(บริษัทจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศเวียดนาม)</td></tr>
+<tr><td>BNI</td><td>PT Berjaya Nawaplastic Indonesia</td></tr>
+<tr><td>Chemtech</td><td>Chemtech Co., Ltd.</td></tr>
+<tr><td>CirPlas</td><td>บริษัทเซอร์คูลาร์ พลาส จำกัด</td></tr>
+<tr><td>FLOWLAB</td><td>บริษัทโฟลว์แล็บ แอนด์ เซอร์วิส จำกัด</td></tr>
+<tr><td>GNM</td><td>Grand Nawaplastic Myanmar Co., Ltd.</td></tr>
+<tr><td>KAT</td><td>บริษัทเคชั่น เพาเวอร์ จำกัด</td></tr>
+<tr><td>KRAS RHV</td><td>Recycling Holding Volendam B.V.</td></tr>
+<tr><td>KGVG</td><td>Krasgroup Vastgoed B.V.</td></tr>
+<tr><td>KRAS BELGIUM</td><td>Kras Belgium B.V.</td></tr>
+<tr><td>KRAS GEMERT</td><td>Kras Gemert B.V.</td></tr>
+<tr><td>KRAS HVH</td><td>Kras Hoek van Holland B.V.</td></tr>
+<tr><td>KRAS POLYMERS</td><td>Kras Polymers B.V.</td></tr>
+<tr><td>KRAS RECYCLING</td><td>Kras Recycling B.V.</td></tr>
+<tr><td>KRAS INVESTMENT</td><td>Kras Investments B.V.</td></tr>
+<tr><td>KRAS ASIA</td><td>Kras Asia Ltd.</td></tr>
+</table>
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>LSP</td><td>Long Son Petrochemicals Co., Ltd.</td></tr>
+<tr><td>MOC</td><td>บริษัทมาบตาพุดโอเลฟินส์ จำกัด</td></tr>
+<tr><td>MTT</td><td>บริษัทมาบตาพุด แท้งค์ เทอร์มินัล จำกัด</td></tr>
+<tr><td>NBM</td><td>North Binh Minh Plastics Limited Company</td></tr>
+<tr><td>NIT</td><td>บริษัทนวอินเตอร์เทค จำกัด</td></tr>
+<tr><td>Norner AS</td><td>Norner AS</td></tr>
+<tr><td>Norner Research</td><td>Norner Research AS</td></tr>
+<tr><td>NPI</td><td>บริษัทนวพลาสติกอุตสาหกรรม จำกัด</td></tr>
+<tr><td>NPIC</td><td>Nawaplastic (Cambodia) Co., Ltd.</td></tr>
+<tr><td>NPS</td><td>PT Nusantara Polymer Solutions</td></tr>
+<tr><td>PROTECH</td><td>บริษัทโปรเทค เอาท์ซอร์สซิ่ง จำกัด</td></tr>
+<tr><td>REKS</td><td>REKS L.L.C.</td></tr>
+<tr><td>REPCO</td><td>บริษัทระยองวิศวกรรมและซ่อมบำรุง จำกัด</td></tr>
+<tr><td>RIL 1996</td><td>บริษัทอาร์ ไอ แอล 1996 จำกัด</td></tr>
+<tr><td>RMT</td><td>บริษัทเร็ปโก้ เมนเทนแนนซ์ จำกัด</td></tr>
+<tr><td>RNV</td><td>REPCO NEX (Vietnam) Company Limited</td></tr>
+<tr><td>ROC</td><td>บริษัทระยองโอเลฟินส์ จำกัด</td></tr>
+</table>
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>RPL</td><td>บริษัทระยองไปป์ไลน์ จำกัด</td></tr>
+<tr><td>SCG Chem (S)</td><td>SCG Chemicals (Singapore) Pte. Ltd.</td></tr>
+<tr><td>SCGC ICO</td><td>บริษัทเอสซีจีซี ไอโค พอลิเมอร์ จำกัด</td></tr>
+<tr><td>SCGCHTS</td><td>SCG Chemicals Trading (Singapore) Pte. Ltd.</td></tr>
+<tr><td>SCGN AS</td><td>SCGN AS</td></tr>
+<tr><td>SENFI Norway</td><td>SENFI Norway AS</td></tr>
+<tr><td>SENFI SWISS</td><td>SENFI Swiss GmbH</td></tr>
+<tr><td>SENFI UK</td><td>SENFI UK Limited</td></tr>
+<tr><td>SENFI Ventures</td><td>บริษัทเซนฟาย เวนเจอร์ส จำกัด</td></tr>
+<tr><td>SIRPLASTE</td><td>Sirplaste - Sociedade Industrial<br>de Recuperados de Plástico, S.A.</td></tr>
+<tr><td>SMH</td><td>บริษัทเอสเอ็มเอช จำกัด</td></tr>
+<tr><td>STPC</td><td>บริษัทสยาม ทีพีซี จำกัด</td></tr>
+<tr><td>TEXPLORE</td><td>บริษัทเท็กซ์พลอร์ จำกัด</td></tr>
+<tr><td>TPC</td><td>บริษัทไทยพลาสติกและเคมีภัณฑ์ จำกัด (มหาชน)</td></tr>
+<tr><td>STPCS</td><td>Siam TPC (Singapore) Pte. Ltd.</td></tr>
+<tr><td>TPC - Indo</td><td>PT TPC Indo Plastic and Chemicals</td></tr>
+</table>
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>TPC Vina</td><td>TPC Vina Plastic and Chemical Corporation Ltd.</td></tr>
+<tr><td>TPE</td><td>บริษัทไทยโพลิเอททีลีน จำกัด</td></tr>
+<tr><td>TPR</td><td>บริษัททีพีซี เพสต์ เรซิน จำกัด</td></tr>
+<tr><td>TPS</td><td>บริษัทโทเทิลแพลนท์เซอร์วิส จำกัด</td></tr>
+<tr><td>TUBAN PETRO</td><td>Tuban Petrochemicals Pte. Ltd.</td></tr>
+<tr><td>VSCG</td><td>บริษัทวีนา เอสซีจี เคมิคอลส์ จำกัด</td></tr>
+<tr><td>VTPC</td><td>Viet-Thai Plastchem Co., Ltd.</td></tr>
+<tr><td>WTE</td><td>บริษัทดับเบิ้ลยู ที อี จำกัด</td></tr>
+<tr><td>Xplore</td><td>Xplore S.R.L.</td></tr>
+<tr><td>TPCH</td><td>บริษัททีมพลาส เคมิคอล จำกัด</td></tr>
+<tr><td>TPCJ</td><td>Teamplas Chemical Japan Company Limited</td></tr>
+<tr><td>TPCS</td><td>บริษัททีมพลาส เซอร์คูลาร์ โซลูชันส์ จำกัด</td></tr>
+<tr><td>TPRD</td><td>บริษัททีมพลาส อาร์ แอนด์ ดี จำกัด</td></tr>
+</table>
+
+หมายเหตุ
+บริษัทปูนซิเมนต์ไทย จำกัด (มหาชน) เป็นผู้ถือหุ้นบริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน)
+อยู่ที่สัดส่วนร้อยละ 100

@@ -7,13 +7,15 @@
 
 | วันที่ | เวอร์ชัน | เปลี่ยนอะไร | run | recall@5 |
 |---|---|---|---|---|
-| 2026-12-08 | v1_random | พื้น สุ่มคืน 5 หน้า ไม่มี retrieval — มีไว้พิสูจน์ว่าไม้บรรทัดทำงาน | `runs/v1_random.json` | ยังไม่รันบนคอร์ปัสจริง |
+| 2026-12-09 | v1_random | พื้น สุ่มคืน 5 หน้า ไม่มี retrieval — มีไว้พิสูจน์ว่าไม้บรรทัดทำงาน | `runs/v1_random.json` | 0.00 |
+| 2026-12-10 | v2_vector | chunk 1,200 ตัวอักษร + embed local `paraphrase-multilingual-MiniLM-L12-v2` + cosine numpy | `runs/v2_vector.json` | 0.08 (th 0.00 · en 0.12) |
+| 2026-12-14 | v2_vector + bge-m3 | เปลี่ยนอย่างเดียว: โมเดล embedding เป็น `BAAI/bge-m3` (รันใน `tools/u4_break.py`) | `runs/u4_break.json` | 0.08 (th 0.13 · en 0.06) |
 
 ## ยังไม่ได้ทำ
 
 เรียงตามที่วางไว้ ไม่ใช่คำมั่น ลำดับเปลี่ยนได้ถ้าตัวเลขบอกอย่างอื่น
 
-- `v2_vector` — chunk, embed, cosine, ไม่มี framework ไม่มี DB
+- ชุดคำถามที่สอง — กระจายหลายหน้ากว่า และรับคำตอบได้มากกว่าหนึ่งหน้า (ชุดแรกยังรายงานคู่กันไป)
 - `v3_hybrid` — keyword search + ตัดคำไทย ผสมกับ vector
 - `v4_rerank` — reranker ทับข้างบน
 - `v5_contextual` — เติม context ให้ทุก chunk

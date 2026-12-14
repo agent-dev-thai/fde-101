@@ -1,0 +1,140 @@
+200
+
+**เอสซีจี เคมิคอลส์ (เอสซีจีซี)** ณ วันที่ 31 ธันวาคม 2568
+
+**บริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน)**
+
+**สายธุรกิจไวนิล**
+
+99.81%
+
+TPC
+
+7.1%
+
+70%
+
+TPC Vina
+
+72.49%
+
+VTPC
+
+100%
+
+NPI
+
+100%
+
+TPS
+
+100%
+
+100%
+
+NIT
+
+TPR
+
+100%
+
+STPC
+
+100%
+
+STPCS
+
+100%
+
+TPC-Indo
+
+60%
+
+NPIC
+
+80%
+
+GNM
+
+51%
+
+BNI
+
+54.99%
+
+BMP
+
+100%
+
+NBM
+
+**สายธุรกิจโอเลฟินส์**
+
+43.44%
+
+ROC
+
+25%
+
+MTT
+
+65%
+
+25%
+
+RPL
+
+75%
+
+100%
+
+SCGC ICO
+
+87%
+
+TPE
+
+54.73%
+
+MOC
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>BMP</td><td>Binh Minh Plastics Joint Stock Company<br>(บริษัทจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศเวียดนาม)</td></tr>
+<tr><td>BNI</td><td>PT Berjaya Nawaplastic Indonesia</td></tr>
+<tr><td>Chemtech</td><td>Chemtech Co., Ltd.</td></tr>
+<tr><td>CirPlas</td><td>บริษัทเซอร์คูลาร์ พลาส จำกัด</td></tr>
+<tr><td>FLOWLAB</td><td>บริษัทโฟลว์แล็บ แอนด์ เซอร์วิส จำกัด</td></tr>
+<tr><td>GNM</td><td>Grand Nawaplastic Myanmar Co., Ltd.</td></tr>
+<tr><td>KAT</td><td>บริษัทเคชั่น เพาเวอร์ จำกัด</td></tr>
+<tr><td>KRAS RHV</td><td>Recycling Holding Volendam B.V.</td></tr>
+<tr><td>KGVG</td><td>Krasgroup Vastgoed B.V.</td></tr>
+<tr><td>KRAS BELGIUM</td><td>Kras Belgium B.V.</td></tr>
+<tr><td>KRAS GEMERT</td><td>Kras Gemert B.V.</td></tr>
+<tr><td>KRAS HVH</td><td>Kras Hoek van Holland B.V.</td></tr>
+<tr><td>KRAS POLYMERS</td><td>Kras Polymers B.V.</td></tr>
+<tr><td>KRAS RECYCLING</td><td>Kras Recycling B.V.</td></tr>
+<tr><td>KRAS INVESTMENT</td><td>Kras Investments B.V.</td></tr>
+<tr><td>KRAS ASIA</td><td>Kras Asia Ltd.</td></tr>
+</table>
+
+<table>
+<tr><th>ชื่อย่อ</th><th>ชื่อบริษัท</th></tr>
+<tr><td>LSP</td><td>Long Son Petrochemicals Co., Ltd.</td></tr>
+<tr><td>MOC</td><td>บริษัทมาบตาพุดโอเลฟินส์ จำกัด</td></tr>
+<tr><td>MTT</td><td>บริษัทมาบตาพุด แทงค์ เทอร์มินัล จำกัด</td></tr>
+<tr><td>NBM</td><td>North Binh Minh Plastics Limited Company</td></tr>
+<tr><td>NIT</td><td>บริษัทนวอินเตอร์เทค จำกัด</td></tr>
+<tr><td>Norner AS</td><td>Norner AS</td></tr>
+<tr><td>Norner Research</td><td>Norner Research AS</td></tr>
+<tr><td>NPI</td><td>บริษัทนวพลาสติกอุตสาหกรรม จำกัด</td></tr>
+<tr><td>NPIC</td><td>Nawaplastic (Cambodia) Co., Ltd.</td></tr>
+<tr><td>NPS</td><td>PT Nusantara Polymer Solutions</td></tr>
+<tr><td>PROTECH</td><td>บริษัทโปรเทค เอ้าท์ซอสซิ่ง จำกัด</td></tr>
+<tr><td>REKS</td><td>REKS L.L.C.</td></tr>
+<tr><td>REPCO</td><td>บริษัทระยองวิศวกรรมและซ่อมบำรุง จำกัด</td></tr>
+<tr><td>RIL 1996</td><td>บริษัทอาร์ ไอ แอล 1996 จำกัด</td></tr>
+<tr><td>RMT</td><td>บริษัทเร็ปโก เมนเทนแนนซ์ จำกัด</td></tr>
+<tr><td>RNV</td><td>REPCO NEX (Vietnam) Company Limited</td></tr>
+<tr><td>ROC</td><td>บริษัทระยองโอเลฟินส์ จำกัด</td></tr>
+</table>

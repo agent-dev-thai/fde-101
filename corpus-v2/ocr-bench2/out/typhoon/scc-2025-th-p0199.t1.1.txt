@@ -1,0 +1,91 @@
+<page_number>201</page_number>
+
+# สายธุรกิจอื่น
+
+<figure>
+แผนภาพแสดงโครงสร้างการถือหุ้นของบริษัทในกลุ่ม SCG โดยแบ่งเป็น 3 ส่วนหลักคือ "ซื้อบริษัท" (ซ้าย), "ซื้อธุรกิจ" (กลาง) และ "ซื้อบริษัท" (ขวา)
+ส่วน "ซื้อบริษัท" ประกอบด้วย:
+*   RPL: บริษัทพระยงค์โปลีไลน์ จำกัด
+*   SCG Chem (S): บริษัทเอสซีจีซี โฮลีเดย์ คอร์ปอเรชั่น จำกัด
+*   SCGC ICO: บริษัทเอสซีจีซี ไอโค พอลิเมอร์ จำกัด
+*   SCGCHTS: บริษัทเอสซีจีซี ไฮโดรเจน จำกัด
+*   SCGN AS: บริษัทเอสซีจีซี ไฮโดรเจน จำกัด
+*   SENFI Norway: บริษัท เอสเอฟี โนเวล จำกัด
+*   SENFI SWISS: บริษัท เอสเอฟี สวิส จำกัด
+*   SENFI UK: บริษัท เอสเอฟี อังกฤษ จำกัด
+*   SENFI Ventures: บริษัท เอสเอฟี เอ็นเนอร์จี จำกัด
+*   SIRPLASTE: Siriplast - Sociedad Industrial de Recuperados de Plástico, S.A.
+*   SMH: บริษัทเอสซีจีซี ไฮโดรเจน จำกัด
+*   STPC: บริษัท เอสทีพีซี จำกัด
+*   TEXPOLORE: บริษัท เอสทีพีซี จำกัด
+*   TPC: บริษัท เอสทีพีซี จำกัด
+*   STPCS: Siam TPC (Singapore) Pte. Ltd.
+*   TPC - Indo: PT TPC Indo Plastic and Chemicals
+
+ส่วน "ซื้อธุรกิจ" ประกอบด้วย:
+*   SCC Chem (S): บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   SENFI: บริษัท เอสเอฟี โนเวล จำกัด
+*   Norner AS: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   TPCS: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   TPCH: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   TPRD: บริษัท เอสเอฟี โนเวล จำกัด
+*   SCGN AS: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   TPCJ: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   Xplore: บริษัท เอสเอฟี โนเวล จำกัด
+
+ส่วน "ซื้อบริษัท" ประกอบด้วย:
+*   KGVG: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   REKS: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   Kras Cement: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   Kras HVD: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   Kras Asia: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   Kras Polymer: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+*   Kras Recycling: บริษัท เอสซีจีซี ไฮโดรเจน จำกัด
+
+ส่วน "ซื้อบริษัท" ประกอบด้วย:
+*   SCCGHTS: TPC Vina
+*   TUBAN PETRO: TPE
+*   SMH: TPR
+*   TPCS: TPS
+*   RMT: TPCS
+*   RNV: FLOWLAB
+*   CirPlas: WTE
+*   PROTECH: KAT
+*   TEXPLORE: TPCS
+*   SENFI UK: XPlore S.R.L.
+*   SENFI SWISS: TPC Vina
+</figure>
+
+**ซื้อบริษัท**
+*   RPL: บริษัทพระยงค์โปลีไลน์ จำกัด
+*   SCG Chem (S): บริษัทเอสซีจีซี ไฮโดรเจน จำกัด
+*   SCGC ICO: บริษัทเอสซีจีซี ไอโค พอลิเมอร์ จำกัด
+*   SCGCHTS: บริษัทเอสซีจีซี ไฮโดรเจน จำกัด
+*   SCGN AS: บริษัทเอสซีจีซี ไฮโดรเจน จำกัด
+*   SENFI Norway: บริษัท เอสเอฟี โนเวล จำกัด
+*   SENFI SWISS: บริษัท เอสเอฟี สวิส จำกัด
+*   SENFI UK: บริษัท เอสเอฟี อังกฤษ จำกัด
+*   SENFI Ventures: บริษัท เอสเอฟี เอ็นเนอร์จี จำกัด
+*   SIRPLASTE: Siriplast - Sociedad Industrial de Recuperados de Plástico, S.A.
+*   SMH: บริษัทเอสซีจีซี ไฮโดรเจน จำกัด
+*   STPC: บริษัท เอสทีพีซี จำกัด
+*   TEXPOLORE: บริษัท เอสทีพีซี จำกัด
+*   TPC: บริษัท เอสทีพีซี จำกัด
+*   STPCS: Siam TPC (Singapore) Pte. Ltd.
+*   TPC - Indo: PT TPC Indo Plastic and Chemicals
+
+**ซื้อบริษัท**
+*   SCCGHTS: TPC Vina
+*   TUBAN PETRO: TPE
+*   SMH: TPR
+*   TPCS: TPS
+*   RMT: TPCS
+*   RNV: FLOWLAB
+*   CirPlas: WTE
+*   PROTECH: KAT
+*   TEXPLORE: TPCS
+*   SENFI UK: XPlore S.R.L.
+*   SENFI SWISS: TPC Vina
+
+**หมายเหตุ**
+บริษัทปูนซิเมนต์ไทย จำกัด (มหาชน) เป็นผู้ถือหุ้นบริษัทเอสซีจี เคมิคอลส์ จำกัด (มหาชน) อยู่ที่สัดส่วนร้อยละ 100

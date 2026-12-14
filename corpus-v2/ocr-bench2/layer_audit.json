@@ -1,0 +1,76 @@
+{
+ "rule": "thai_letters >= 50 and (AM_SWAP + TONE_DROP + AM_AA hits) >= 3, on text with whitespace removed",
+ "docs": 49,
+ "text_pages": 17900,
+ "messy_says_ok": 4171,
+ "sixth": 2333,
+ "sixth_and_messy_ok": 339,
+ "by_doc": {
+  "bcp-2025-th": {
+   "messy_says_ok": 338,
+   "sixth": 117,
+   "sixth_and_messy_ok": 39
+  },
+  "bjc-2025-th": {
+   "messy_says_ok": 52,
+   "sixth": 134,
+   "sixth_and_messy_ok": 19
+  },
+  "com7-2025-th": {
+   "messy_says_ok": 295,
+   "sixth": 93,
+   "sixth_and_messy_ok": 19
+  },
+  "gpsc-2025-th": {
+   "messy_says_ok": 184,
+   "sixth": 357,
+   "sixth_and_messy_ok": 179
+  },
+  "hmpro-2025-th": {
+   "messy_says_ok": 9,
+   "sixth": 72,
+   "sixth_and_messy_ok": 7
+  },
+  "ktc-2025-th": {
+   "messy_says_ok": 284,
+   "sixth": 28,
+   "sixth_and_messy_ok": 4
+  },
+  "mint-2025-th": {
+   "messy_says_ok": 28,
+   "sixth": 32,
+   "sixth_and_messy_ok": 2
+  },
+  "mtc-2025-th": {
+   "messy_says_ok": 235,
+   "sixth": 92,
+   "sixth_and_messy_ok": 12
+  },
+  "pttgc-2025-th": {
+   "messy_says_ok": 19,
+   "sixth": 133,
+   "sixth_and_messy_ok": 8
+  },
+  "ratch-2025-th": {
+   "messy_says_ok": 30,
+   "sixth": 88,
+   "sixth_and_messy_ok": 25
+  },
+  "scc-2025-th": {
+   "messy_says_ok": 27,
+   "sixth": 112,
+   "sixth_and_messy_ok": 6
+  },
+  "scgp-2025-th": {
+   "messy_says_ok": 20,
+   "sixth": 137,
+   "sixth_and_messy_ok": 18
+  },
+  "tisco-2025-th": {
+   "messy_says_ok": 104,
+   "sixth": 139,
+   "sixth_and_messy_ok": 1
+  }
+ },
+ "docs_with_hidden_sixth": 13
+}

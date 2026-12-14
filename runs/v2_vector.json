@@ -1,0 +1,911 @@
+{
+  "run_id": "v2_vector",
+  "session": "bot.v2_vector",
+  "evalset_sha256": "33ead13077cd",
+  "date": "2026-12-10",
+  "retriever": "vector",
+  "config": {
+    "backend": "local",
+    "model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "chunk_chars": 1200,
+    "overlap": 150,
+    "store": "numpy-cosine"
+  },
+  "metrics": {
+    "k": 5,
+    "n": 25,
+    "recall@5": 0.08,
+    "by_lang": {
+      "q_lang=th": {
+        "n": 11,
+        "recall@5": 0.0
+      },
+      "q_lang=en": {
+        "n": 14,
+        "recall@5": 0.1429
+      },
+      "doc_lang=th": {
+        "n": 8,
+        "recall@5": 0.0
+      },
+      "doc_lang=en": {
+        "n": 17,
+        "recall@5": 0.1176
+      }
+    },
+    "by_scenario": {
+      "table": {
+        "n": 14,
+        "hit": 2,
+        "rate": 0.1429
+      },
+      "numeric": {
+        "n": 3,
+        "hit": 0,
+        "rate": 0.0
+      },
+      "cross_lang": {
+        "n": 3,
+        "hit": 0,
+        "rate": 0.0
+      },
+      "plain": {
+        "n": 5,
+        "hit": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-en",
+          90
+        ],
+        [
+          "ptt-th",
+          156
+        ],
+        [
+          "bdms-en",
+          95
+        ],
+        [
+          "bdms-en",
+          135
+        ],
+        [
+          "bdms-en",
+          10
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q02",
+      "hit": true,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-en",
+          90
+        ],
+        [
+          "bdms-en",
+          95
+        ],
+        [
+          "bdms-en",
+          135
+        ],
+        [
+          "bdms-en",
+          109
+        ],
+        [
+          "bdms-en",
+          108
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q03",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          10
+        ],
+        [
+          "bdms-th",
+          13
+        ],
+        [
+          "bdms-th",
+          109
+        ],
+        [
+          "bdms-th",
+          107
+        ],
+        [
+          "bdms-th",
+          111
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q04",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          10
+        ],
+        [
+          "bdms-th",
+          9
+        ],
+        [
+          "bdms-en",
+          135
+        ],
+        [
+          "bdms-en",
+          9
+        ],
+        [
+          "bdms-en",
+          10
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q05",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          60
+        ],
+        [
+          "ptt-th",
+          178
+        ],
+        [
+          "ptt-th",
+          156
+        ],
+        [
+          "ptt-th",
+          162
+        ],
+        [
+          "bdms-en",
+          90
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q06",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-en",
+          90
+        ],
+        [
+          "bdms-en",
+          135
+        ],
+        [
+          "bdms-en",
+          95
+        ],
+        [
+          "bdms-th",
+          74
+        ],
+        [
+          "bdms-th",
+          91
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q07",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "ptt-th",
+          156
+        ],
+        [
+          "bdms-en",
+          135
+        ],
+        [
+          "bdms-th",
+          78
+        ],
+        [
+          "bdms-th",
+          109
+        ],
+        [
+          "bdms-th",
+          107
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q08",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          78
+        ],
+        [
+          "bdms-th",
+          91
+        ],
+        [
+          "bdms-th",
+          83
+        ],
+        [
+          "bdms-en",
+          71
+        ],
+        [
+          "bdms-en",
+          91
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q09",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "numeric",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          112
+        ],
+        [
+          "bdms-th",
+          106
+        ],
+        [
+          "bdms-th",
+          109
+        ],
+        [
+          "bdms-th",
+          107
+        ],
+        [
+          "bdms-th",
+          111
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q10",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "numeric",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          112
+        ],
+        [
+          "bdms-th",
+          106
+        ],
+        [
+          "bdms-th",
+          113
+        ],
+        [
+          "bdms-th",
+          110
+        ],
+        [
+          "bdms-en",
+          113
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q11",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "en",
+      "scenario": "cross_lang",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-en",
+          100
+        ],
+        [
+          "bdms-en",
+          107
+        ],
+        [
+          "bdms-en",
+          16
+        ],
+        [
+          "ptt-en",
+          6
+        ],
+        [
+          "bdms-en",
+          107
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q12",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "numeric",
+      "gold": [
+        "bdms-en",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          109
+        ],
+        [
+          "bdms-th",
+          110
+        ],
+        [
+          "bdms-en",
+          98
+        ],
+        [
+          "bdms-en",
+          13
+        ],
+        [
+          "bdms-en",
+          95
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q13",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          110
+        ],
+        [
+          "bdms-th",
+          109
+        ],
+        [
+          "ptt-en",
+          106
+        ],
+        [
+          "bdms-en",
+          95
+        ],
+        [
+          "ptt-th",
+          156
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q14",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "table",
+      "gold": [
+        "bdms-th",
+        108
+      ],
+      "got": [
+        [
+          "bdms-th",
+          60
+        ],
+        [
+          "bdms-en",
+          90
+        ],
+        [
+          "bdms-en",
+          135
+        ],
+        [
+          "ptt-th",
+          124
+        ],
+        [
+          "bdms-en",
+          95
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q15",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "ptt-en",
+          37
+        ],
+        [
+          "ptt-en",
+          103
+        ],
+        [
+          "ptt-en",
+          32
+        ],
+        [
+          "ptt-en",
+          37
+        ],
+        [
+          "ptt-en",
+          186
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q16",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "en",
+      "scenario": "cross_lang",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "ptt-th",
+          115
+        ],
+        [
+          "ptt-th",
+          35
+        ],
+        [
+          "ptt-th",
+          40
+        ],
+        [
+          "ptt-th",
+          75
+        ],
+        [
+          "ptt-th",
+          35
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q17",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "ptt-en",
+          79
+        ],
+        [
+          "ptt-th",
+          6
+        ],
+        [
+          "ptt-en",
+          182
+        ],
+        [
+          "ptt-en",
+          64
+        ],
+        [
+          "ptt-en",
+          107
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q18",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        30
+      ],
+      "got": [
+        [
+          "ptt-en",
+          31
+        ],
+        [
+          "ptt-en",
+          44
+        ],
+        [
+          "ptt-en",
+          37
+        ],
+        [
+          "ptt-en",
+          52
+        ],
+        [
+          "ptt-en",
+          186
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q19",
+      "hit": true,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "table",
+      "gold": [
+        "ptt-en",
+        31
+      ],
+      "got": [
+        [
+          "ptt-en",
+          31
+        ],
+        [
+          "ptt-en",
+          101
+        ],
+        [
+          "ptt-en",
+          24
+        ],
+        [
+          "ptt-en",
+          182
+        ],
+        [
+          "ptt-th",
+          6
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q20",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-en",
+          71
+        ],
+        [
+          "bdms-th",
+          64
+        ],
+        [
+          "bdms-en",
+          9
+        ],
+        [
+          "bdms-th",
+          9
+        ],
+        [
+          "bdms-th",
+          8
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q21",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "th",
+      "scenario": "plain",
+      "gold": [
+        "bdms-th",
+        28
+      ],
+      "got": [
+        [
+          "bdms-en",
+          71
+        ],
+        [
+          "bdms-th",
+          64
+        ],
+        [
+          "bdms-th",
+          9
+        ],
+        [
+          "bdms-en",
+          9
+        ],
+        [
+          "bdms-th",
+          8
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q22",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-th",
+          10
+        ],
+        [
+          "bdms-th",
+          31
+        ],
+        [
+          "bdms-th",
+          32
+        ],
+        [
+          "bdms-th",
+          83
+        ],
+        [
+          "bdms-th",
+          9
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q23",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-th",
+          78
+        ],
+        [
+          "bdms-en",
+          71
+        ],
+        [
+          "bdms-th",
+          9
+        ],
+        [
+          "bdms-th",
+          83
+        ],
+        [
+          "bdms-en",
+          9
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q24",
+      "hit": false,
+      "q_lang": "en",
+      "doc_lang": "en",
+      "scenario": "plain",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-en",
+          148
+        ],
+        [
+          "ptt-en",
+          52
+        ],
+        [
+          "bdms-en",
+          65
+        ],
+        [
+          "ptt-th",
+          201
+        ],
+        [
+          "ptt-en",
+          36
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "q25",
+      "hit": false,
+      "q_lang": "th",
+      "doc_lang": "en",
+      "scenario": "cross_lang",
+      "gold": [
+        "bdms-en",
+        28
+      ],
+      "got": [
+        [
+          "bdms-th",
+          10
+        ],
+        [
+          "bdms-th",
+          31
+        ],
+        [
+          "bdms-th",
+          32
+        ],
+        [
+          "bdms-th",
+          94
+        ],
+        [
+          "bdms-th",
+          65
+        ]
+      ],
+      "note": ""
+    }
+  ]
+}
